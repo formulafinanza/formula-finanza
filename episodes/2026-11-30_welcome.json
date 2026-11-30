@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-30",
+  "series": "WELCOME TO GOLDMERE", "episode": 0, "title": "Welcome to Goldmere",
+  "mood": "billionaire", "hook_type": "story", "fictional": true, "pillar": "intro",
+  "characters": ["mia", "leo", "sam", "grant", "victor", "nadia"],
+  "cover_at": 1.2,
+  "scenes": [
+    {"set": "skyline", "camera": "push",
+     "title": {"kicker": "Money Behind presents", "big": "Goldmere", "sub": "a city that runs on money."},
+     "lines": [{"who": "narrator", "text": "This is Goldmere. A city that runs on money."}]},
+    {"set": "cafe", "camera": "push", "cast": [{"id": "mia", "expr": "confident"}],
+     "lines": [{"who": "narrator", "text": "Mia is betting everything she has on a tiny café."}]},
+    {"set": "office", "camera": "right", "cast": [{"id": "leo", "expr": "happy"}],
+     "lines": [{"who": "narrator", "text": "Leo just got his first real paycheck. He wants to look rich."}]},
+    {"set": "apartment", "camera": "left", "cast": [{"id": "sam", "expr": "thinking"}],
+     "lines": [{"who": "narrator", "text": "Sam lives on $1,200 a month. And a lot of apps."}]},
+    {"set": "tower", "camera": "rise", "cast": [{"id": "grant", "expr": "confident"}],
+     "lines": [{"who": "narrator", "text": "Grant owns twelve buildings. On paper."}]},
+    {"set": "boardroom", "camera": "push", "cast": [{"id": "victor", "expr": "stern"}],
+     "lines": [{"who": "narrator", "text": "Victor owns more. And owes nothing."}]},
+    {"set": "bank", "camera": "pull", "cast": [{"id": "nadia", "expr": "confident"}],
+     "lines": [{"who": "narrator", "text": "Nadia wants to beat the biggest bank in town."}]},
+    {"set": "void", "camera": "push",
+     "graphic": {"type": "list", "title": "One episode a day", "items": ["Fictional stories", "Real money lessons", "Numbers you can check"]},
+     "lines": [{"who": "narrator", "text": "Every story is fiction. Every lesson is real."}]},
+    {"type": "end", "set": "void", "camera": "still", "transition": "fade",
+     "next": {"kicker": "Episode 1 · tomorrow", "title": "The $40,000 <em>Café</em>"},
+     "lines": [{"who": "narrator", "text": "Episode one, tomorrow. Follow, so you don't miss it."}]}
+  ]
+}

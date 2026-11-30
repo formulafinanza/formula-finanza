@@ -1,0 +1,215 @@
+{
+  "_note": "Money Behind character bible (machine-readable). Every character is fictional. The renderer draws each one from these exact values, so looks never drift. Change a look only on purpose and log it in canon.md.",
+  "narrator": {
+    "name": "The Narrator",
+    "voice": "af_heart",
+    "on_screen": false
+  },
+  "mia": {
+    "name": "Mia Castellano",
+    "short": "Mia",
+    "age": 34,
+    "role": "Owner of the Ember & Bean cafe on Harbor Street",
+    "voice": "af_bella",
+    "look": {
+      "skin": "#C99A73",
+      "hair": "#8C3B1F",
+      "hair_style": "bun",
+      "iris": "#5E6B3A",
+      "outfit": "apron",
+      "top": "#EDE3CF",
+      "accent": "#2F5D46",
+      "acc": [
+        "hoops"
+      ],
+      "face": 0.96,
+      "jaw": 0.92,
+      "lip": "#A4473F"
+    },
+    "personality": "Meticulous, warm, stubborn. Tracks every dollar in her spreadsheet.",
+    "backstory": "Opened the cafe with $40,000 of savings and a small loan, using her grandmother's recipes.",
+    "strength": "Knows her margins.",
+    "weakness": "Afraid of debt, slow to delegate.",
+    "arc": "Season 1: decide whether to open a second location.",
+    "relationships": {
+      "grant": "her landlord",
+      "sam": "her weekend barista",
+      "nadia": "offers her a loan",
+      "victor": "possible investor"
+    },
+    "series": [
+      "THE RISE",
+      "THE DECISION"
+    ]
+  },
+  "sam": {
+    "name": "Sam Reyes",
+    "short": "Sam",
+    "age": 20,
+    "role": "Economics student living on $1,200 a month, weekend barista at Ember & Bean",
+    "voice": "am_puck",
+    "look": {
+      "skin": "#A9774F",
+      "hair": "#2A1C14",
+      "hair_style": "curly",
+      "iris": "#3B2A1E",
+      "outfit": "hoodie",
+      "top": "#2E5C9A",
+      "accent": "#E9E4DA",
+      "acc": [
+        "glasses"
+      ],
+      "face": 1.0,
+      "jaw": 0.95
+    },
+    "personality": "Curious, funny, impulsive with apps.",
+    "backstory": "First in his family at university. Carries a student loan.",
+    "strength": "Learns fast.",
+    "weakness": "Buy-now-pay-later habit and fear of missing out.",
+    "arc": "Season 1: from overdraft to his first emergency fund.",
+    "relationships": {
+      "mia": "his boss",
+      "leo": "friend from the same neighbourhood"
+    },
+    "series": [
+      "MONEY EXPLAINED",
+      "THE PSYCHOLOGY OF MONEY"
+    ]
+  },
+  "leo": {
+    "name": "Leo Brandt",
+    "short": "Leo",
+    "age": 24,
+    "role": "Junior analyst at Hale Capital",
+    "voice": "am_michael",
+    "look": {
+      "skin": "#EBC4A0",
+      "hair": "#C9A15E",
+      "hair_style": "sidepart",
+      "iris": "#4E7BA6",
+      "outfit": "blazer_tie",
+      "top": "#1F2D4D",
+      "accent": "#B08A3E",
+      "acc": [],
+      "face": 0.98,
+      "jaw": 1.0
+    },
+    "personality": "Ambitious, eager to please, good with numbers.",
+    "backstory": "Invested his first $200 from his first paycheck.",
+    "strength": "Disciplined with spreadsheets.",
+    "weakness": "Spends to look successful.",
+    "arc": "Season 1: compounding versus lifestyle creep; spots something in Grant's loan file.",
+    "relationships": {
+      "victor": "his boss",
+      "sam": "friend",
+      "grant": "a client file he reviews"
+    },
+    "series": [
+      "MONEY EXPLAINED",
+      "THE FALL"
+    ]
+  },
+  "victor": {
+    "name": "Victor Hale",
+    "short": "Victor",
+    "age": 63,
+    "role": "Founder of Hale Capital",
+    "voice": "bm_george",
+    "look": {
+      "skin": "#6E4A33",
+      "hair": "#C9C6C0",
+      "hair_style": "swept",
+      "iris": "#2E1E14",
+      "outfit": "suit_open",
+      "top": "#2B2B2E",
+      "accent": "#C9A54C",
+      "acc": [
+        "beard"
+      ],
+      "face": 1.02,
+      "jaw": 1.05
+    },
+    "personality": "Patient, calm, contrarian. Speaks little.",
+    "backstory": "Started on night shifts in a warehouse; bought his first building during a recession.",
+    "strength": "Always keeps cash.",
+    "weakness": "Cold; trusts no one.",
+    "arc": "Season 1: waits for the right moment to buy.",
+    "relationships": {
+      "leo": "his junior analyst",
+      "grant": "rival for twenty years",
+      "nadia": "she wants his investment"
+    },
+    "series": [
+      "THE BILLIONAIRE"
+    ]
+  },
+  "nadia": {
+    "name": "Nadia Kerr",
+    "short": "Nadia",
+    "age": 36,
+    "role": "Founder and CEO of Kestrel Pay, small-business lending",
+    "voice": "bf_emma",
+    "look": {
+      "skin": "#D9B48F",
+      "hair": "#1B1719",
+      "hair_style": "bob",
+      "iris": "#2A1B12",
+      "outfit": "blazer_top",
+      "top": "#3A3B40",
+      "accent": "#141416",
+      "acc": [
+        "geo_earrings"
+      ],
+      "face": 0.95,
+      "jaw": 0.9,
+      "lip": "#8E3B3B"
+    },
+    "personality": "Strategic, competitive, data-driven, blunt.",
+    "backstory": "Left a big bank after it turned down her mother's bakery loan.",
+    "strength": "Strategy.",
+    "weakness": "Growth at any cost.",
+    "arc": "Season 1: Kestrel Pay versus Crown Harbor Bank.",
+    "relationships": {
+      "mia": "offers her a loan",
+      "victor": "wants him as investor"
+    },
+    "series": [
+      "THE BUSINESS GAME",
+      "THE DECISION"
+    ]
+  },
+  "grant": {
+    "name": "Grant Whitlock",
+    "short": "Grant",
+    "age": 48,
+    "role": "Property developer, Whitlock Developments",
+    "voice": "am_fenrir",
+    "look": {
+      "skin": "#D29C76",
+      "hair": "#3A3633",
+      "hair_style": "slick",
+      "iris": "#5D6E7E",
+      "outfit": "suit_tie_loose",
+      "top": "#1C2A4A",
+      "accent": "#A3262A",
+      "acc": [
+        "temples"
+      ],
+      "face": 1.04,
+      "jaw": 1.08
+    },
+    "personality": "Charismatic, optimistic, overconfident.",
+    "backstory": "Built twelve buildings in the cheap-money years with floating-rate debt.",
+    "strength": "Sales.",
+    "weakness": "Debt and ego.",
+    "arc": "Season 1: THE FALL, from empire to auction.",
+    "relationships": {
+      "mia": "his tenant",
+      "victor": "rival for twenty years",
+      "leo": "reviews his loan file"
+    },
+    "series": [
+      "THE FALL"
+    ]
+  }
+}

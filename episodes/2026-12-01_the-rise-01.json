@@ -1,0 +1,258 @@
+{
+ "date": "2026-12-01",
+ "series": "THE RISE",
+ "episode": 1,
+ "title": "The $40,000 Café",
+ "mood": "rise",
+ "hook_type": "number",
+ "fictional": true,
+ "pillar": "A",
+ "characters": [
+  "mia",
+  "sam"
+ ],
+ "lesson": "Break-even: fixed costs divided by margin per unit",
+ "cover_at": 1.3,
+ "scenes": [
+  {
+   "set": "cafe",
+   "camera": "push",
+   "cast": [
+    {
+     "id": "mia",
+     "expr": "confident"
+    }
+   ],
+   "title": {
+    "kicker": "Goldmere · Harbor Street",
+    "big": "$40,000",
+    "sub": "and one shot."
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Mia had $40,000. And one shot."
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "camera": "left",
+   "cast": [
+    {
+     "id": "mia",
+     "expr": "worried"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "A tiny café on Harbor Street. Her grandmother's recipes. Every dollar she owned."
+    }
+   ]
+  },
+  {
+   "set": "cafe",
+   "camera": "push",
+   "cast": [
+    {
+     "id": "mia",
+     "expr": "thinking"
+    }
+   ],
+   "lines": [
+    {
+     "who": "mia",
+     "text": "Before I open that door, I need one number."
+    },
+    {
+     "who": "narrator",
+     "text": "Not sales. Her break-even point."
+    }
+   ]
+  },
+  {
+   "set": "cafe",
+   "camera": "still",
+   "cast": [
+    {
+     "id": "mia",
+     "expr": "thinking"
+    }
+   ],
+   "graphic": {
+    "type": "sheet",
+    "title": "Mia's spreadsheet",
+    "cols": [
+     "A",
+     "B"
+    ],
+    "rows": [
+     [
+      "Price per cup",
+      "$4.50"
+     ],
+     [
+      "Cost per cup",
+      "$1.35"
+     ],
+     [
+      "Margin",
+      "$3.15"
+     ]
+    ],
+    "formula": "=B1-B2",
+    "hl": [
+     2,
+     1
+    ],
+    "result": "$3.15 left from every cup"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Each cup sells for $4.50. Beans, milk and the cup cost $1.35."
+    },
+    {
+     "who": "narrator",
+     "text": "So every cup leaves $3.15."
+    }
+   ]
+  },
+  {
+   "set": "void",
+   "camera": "push",
+   "graphic": {
+    "type": "equation",
+    "title": "Fixed costs, every month",
+    "steps": [
+     "Rent, wages, power: <em>$9,450</em>",
+     "$9,450 ÷ $3.15 = <em>3,000 cups</em>",
+     "3,000 ÷ 30 days = <em>100 a day</em>"
+    ]
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Rent, wages and power: $9,450 a month."
+    },
+    {
+     "who": "narrator",
+     "text": "Divide by $3.15. That's 3,000 cups."
+    },
+    {
+     "who": "narrator",
+     "text": "One hundred cups a day, just to break even."
+    }
+   ]
+  },
+  {
+   "set": "cafe",
+   "camera": "pull",
+   "cast": [
+    {
+     "id": "mia",
+     "expr": "worried"
+    }
+   ],
+   "graphic": {
+    "type": "stat",
+    "value": 100,
+    "label": "cups a day before she earns a single dollar"
+   },
+   "lines": [
+    {
+     "who": "mia",
+     "text": "A hundred a day. Before I earn anything.",
+     "expr": "worried"
+    }
+   ]
+  },
+  {
+   "set": "cafe",
+   "camera": "right",
+   "cast": [
+    {
+     "id": "mia",
+     "expr": "worried"
+    },
+    {
+     "id": "sam",
+     "expr": "smile",
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "sam",
+     "text": "Sixty-two cups today, boss!"
+    },
+    {
+     "who": "narrator",
+     "text": "Thirty-eight short. About $120 lost, every single day.",
+     "expr": "sad"
+    }
+   ]
+  },
+  {
+   "set": "void",
+   "camera": "push",
+   "graphic": {
+    "type": "list",
+    "title": "The lesson",
+    "items": [
+     "Know your margin on each sale",
+     "Divide fixed costs by it",
+     "That's your daily target"
+    ]
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Break-even is not a guess. Fixed costs, divided by the margin on each sale."
+    },
+    {
+     "who": "narrator",
+     "text": "Know it before you open the door."
+    }
+   ]
+  },
+  {
+   "set": "cafe",
+   "camera": "push",
+   "cast": [
+    {
+     "id": "mia",
+     "expr": "confident"
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then Mia noticed something in her receipts."
+    },
+    {
+     "who": "mia",
+     "text": "It's not the coffee. It's the hour.",
+     "expr": "confident"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "set": "void",
+   "camera": "still",
+   "transition": "fade",
+   "next": {
+    "kicker": "THE RISE · Episode 2 tomorrow",
+    "title": "The Line Out the <em>Door</em>"
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Episode two, tomorrow. Follow, so you don't miss it."
+    }
+   ]
+  }
+ ]
+}

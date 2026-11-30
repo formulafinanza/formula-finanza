@@ -1,3 +1,3 @@
 {
-  "2026-12-01": {"type": "money", "format": "MONEY STORIES", "topic": "How Netflix beat Blockbuster", "note": "Planned on 2026-11-30. Verify every fact before publishing."}
+ "_note": "Optional one-off overrides by date (e.g. a topic change). The main plan is universe/season1.json."
 }

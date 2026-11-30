@@ -1,0 +1,175 @@
+{
+  "passed": true,
+  "duration": 60.07,
+  "loudness": -15.82,
+  "true_peak": -2.41,
+  "cover_offset_ms": 1300,
+  "checks": [
+    {
+      "name": "size 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "30 fps",
+      "ok": true,
+      "detail": "30.00"
+    },
+    {
+      "name": "duration 25-70 s",
+      "ok": true,
+      "detail": "60.1s"
+    },
+    {
+      "name": "audio track",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "loudness -16..-12 LUFS",
+      "ok": true,
+      "detail": "-15.8 LUFS"
+    },
+    {
+      "name": "true peak < -1 dB",
+      "ok": true,
+      "detail": "-2.4 dBTP"
+    },
+    {
+      "name": "every line voiced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "only bible characters",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "text inside safe zones",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "lines": [
+    {
+      "scene": 0,
+      "who": "narrator",
+      "text": "Mia had $40,000. And one shot.",
+      "spoken": "Mia had forty thousand dollars. And one shot.",
+      "sec": 2.71
+    },
+    {
+      "scene": 1,
+      "who": "narrator",
+      "text": "A tiny caf\u00e9 on Harbor Street. Her grandmother's recipes. Every dollar she owned.",
+      "spoken": "A tiny caf\u00e9 on Harbor Street. Her grandmother's recipes. Every dollar she owned.",
+      "sec": 4.84
+    },
+    {
+      "scene": 2,
+      "who": "mia",
+      "text": "Before I open that door, I need one number.",
+      "spoken": "Before I open that door, I need one number.",
+      "sec": 2.31
+    },
+    {
+      "scene": 2,
+      "who": "narrator",
+      "text": "Not sales. Her break-even point.",
+      "spoken": "Not sales. Her break-even point.",
+      "sec": 1.97
+    },
+    {
+      "scene": 3,
+      "who": "narrator",
+      "text": "Each cup sells for $4.50. Beans, milk and the cup cost $1.35.",
+      "spoken": "Each cup sells for four dollars and fifty cents. Beans, milk and the cup cost one dollar and thirty-five cents.",
+      "sec": 6.64
+    },
+    {
+      "scene": 3,
+      "who": "narrator",
+      "text": "So every cup leaves $3.15.",
+      "spoken": "So every cup leaves three dollars and fifteen cents.",
+      "sec": 2.55
+    },
+    {
+      "scene": 4,
+      "who": "narrator",
+      "text": "Rent, wages and power: $9,450 a month.",
+      "spoken": "Rent, wages and power: nine thousand, four hundred and fifty dollars a month.",
+      "sec": 4.58
+    },
+    {
+      "scene": 4,
+      "who": "narrator",
+      "text": "Divide by $3.15. That's 3,000 cups.",
+      "spoken": "Divide by three dollars and fifteen cents. That's three thousand cups.",
+      "sec": 3.82
+    },
+    {
+      "scene": 4,
+      "who": "narrator",
+      "text": "One hundred cups a day, just to break even.",
+      "spoken": "One hundred cups a day, just to break even.",
+      "sec": 2.5
+    },
+    {
+      "scene": 5,
+      "who": "mia",
+      "text": "A hundred a day. Before I earn anything.",
+      "spoken": "A hundred a day. Before I earn anything.",
+      "sec": 2.21
+    },
+    {
+      "scene": 6,
+      "who": "sam",
+      "text": "Sixty-two cups today, boss!",
+      "spoken": "Sixty-two cups today, boss!",
+      "sec": 1.5
+    },
+    {
+      "scene": 6,
+      "who": "narrator",
+      "text": "Thirty-eight short. About $120 lost, every single day.",
+      "spoken": "Thirty-eight short. About one hundred and twenty dollars lost, every single day.",
+      "sec": 4.28
+    },
+    {
+      "scene": 7,
+      "who": "narrator",
+      "text": "Break-even is not a guess. Fixed costs, divided by the margin on each sale.",
+      "spoken": "Break-even is not a guess. Fixed costs, divided by the margin on each sale.",
+      "sec": 4.58
+    },
+    {
+      "scene": 7,
+      "who": "narrator",
+      "text": "Know it before you open the door.",
+      "spoken": "Know it before you open the door.",
+      "sec": 1.49
+    },
+    {
+      "scene": 8,
+      "who": "narrator",
+      "text": "Then Mia noticed something in her receipts.",
+      "spoken": "Then Mia noticed something in her receipts.",
+      "sec": 1.83
+    },
+    {
+      "scene": 8,
+      "who": "mia",
+      "text": "It's not the coffee. It's the hour.",
+      "spoken": "It's not the coffee. It's the hour.",
+      "sec": 1.75
+    },
+    {
+      "scene": 9,
+      "who": "narrator",
+      "text": "Episode two, tomorrow. Follow, so you don't miss it.",
+      "spoken": "Episode two, tomorrow. Follow, so you don't miss it.",
+      "sec": 2.77
+    }
+  ]
+}

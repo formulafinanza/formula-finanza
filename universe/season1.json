@@ -1,0 +1,358 @@
+{
+ "_note": "Season 1 plan. The daily task follows it; it may change the angle or title if insights.md suggests it, never the date's series without a reason written in canon.md. After 2026-12-30 continue the same 10-day rotation (RISE, MONEY EXPLAINED, FALL, PSYCHOLOGY, DECISION, BEHIND THE NUMBERS, BILLIONAIRE, MONEY EXPLAINED, BUSINESS GAME, FALL) with new arcs.",
+ "rotation": [
+  "THE RISE",
+  "MONEY EXPLAINED",
+  "THE FALL",
+  "THE PSYCHOLOGY OF MONEY",
+  "THE DECISION",
+  "BEHIND THE NUMBERS",
+  "THE BILLIONAIRE",
+  "MONEY EXPLAINED",
+  "THE BUSINESS GAME",
+  "THE FALL"
+ ],
+ "episodes": {
+  "2026-12-01": {
+   "series": "THE RISE",
+   "episode": 1,
+   "title": "The $40,000 Café",
+   "characters": [
+    "mia",
+    "sam"
+   ],
+   "lesson": "Break-even: fixed costs / margin per unit",
+   "mood": "rise",
+   "pillar": "A"
+  },
+  "2026-12-02": {
+   "series": "MONEY EXPLAINED",
+   "episode": 1,
+   "title": "Leo's First $200",
+   "characters": [
+    "leo",
+    "sam"
+   ],
+   "lesson": "Compound interest: $200/month at a hypothetical 7% for 30 years = $72,000 paid in, about $244,000 at the end",
+   "mood": "explained",
+   "pillar": "B"
+  },
+  "2026-12-03": {
+   "series": "THE FALL",
+   "episode": 1,
+   "title": "The Man Who Borrowed the Skyline",
+   "characters": [
+    "grant",
+    "mia"
+   ],
+   "lesson": "Leverage: $10M building with $8M debt; value -15% -> equity -75%",
+   "mood": "fall",
+   "pillar": "A"
+  },
+  "2026-12-04": {
+   "series": "THE PSYCHOLOGY OF MONEY",
+   "episode": 1,
+   "title": "Sam and the Buy Now Button",
+   "characters": [
+    "sam"
+   ],
+   "lesson": "Present bias (hyperbolic discounting, Laibson 1997) and the 48-hour rule",
+   "mood": "psychology",
+   "pillar": "C"
+  },
+  "2026-12-05": {
+   "series": "THE DECISION",
+   "episode": 1,
+   "title": "The Second Location",
+   "characters": [
+    "mia",
+    "nadia"
+   ],
+   "lesson": "Cost of debt: $120,000 at 9% over 5 years = $2,491 a month, about $29,460 interest",
+   "mood": "decision",
+   "pillar": "A"
+  },
+  "2026-12-06": {
+   "series": "BEHIND THE NUMBERS",
+   "episode": 1,
+   "title": "How Netflix Beat Blockbuster",
+   "characters": [],
+   "lesson": "Subscription vs rental economics, documented facts only, no people named",
+   "mood": "numbers",
+   "pillar": "B"
+  },
+  "2026-12-07": {
+   "series": "THE BILLIONAIRE",
+   "episode": 1,
+   "title": "Victor's Only Rule",
+   "characters": [
+    "victor",
+    "leo"
+   ],
+   "lesson": "Liquidity as an option: after a 30% fall, $1M buys what cost $1.43M",
+   "mood": "billionaire",
+   "pillar": "A"
+  },
+  "2026-12-08": {
+   "series": "MONEY EXPLAINED",
+   "episode": 2,
+   "title": "Sam's $1,200 Month",
+   "characters": [
+    "sam"
+   ],
+   "lesson": "Emergency fund: $50 a week = $2,600 a year",
+   "mood": "explained",
+   "pillar": "B"
+  },
+  "2026-12-09": {
+   "series": "THE BUSINESS GAME",
+   "episode": 1,
+   "title": "The Free Card Reader",
+   "characters": [
+    "nadia",
+    "mia"
+   ],
+   "lesson": "Razor and blades: 0.4% of $30,000 monthly card sales = $120 per shop; $50 reader paid back in about 13 days",
+   "mood": "game",
+   "pillar": "C"
+  },
+  "2026-12-10": {
+   "series": "THE FALL",
+   "episode": 2,
+   "title": "The Rate Hike",
+   "characters": [
+    "grant",
+    "leo"
+   ],
+   "lesson": "Floating rate: $50M at benchmark + 2.5%; benchmark 1% -> 5% takes interest from $1.75M to $3.75M a year; anchor to the Fed's 2022-2023 hikes with the official source",
+   "mood": "fall",
+   "pillar": "A"
+  },
+  "2026-12-11": {
+   "series": "THE RISE",
+   "episode": 2,
+   "title": "The Line Out the Door",
+   "characters": [
+    "mia",
+    "sam"
+   ],
+   "lesson": "Pricing and peak hours: capacity, queues and price",
+   "mood": "rise",
+   "pillar": "A"
+  },
+  "2026-12-12": {
+   "series": "MONEY EXPLAINED",
+   "episode": 3,
+   "title": "Inflation Ate Sam's Raise",
+   "characters": [
+    "sam"
+   ],
+   "lesson": "Real vs nominal income",
+   "mood": "explained",
+   "pillar": "B"
+  },
+  "2026-12-13": {
+   "series": "THE FALL",
+   "episode": 3,
+   "title": "The Empty Floors",
+   "characters": [
+    "grant",
+    "victor"
+   ],
+   "lesson": "Cash flow vs profit; vacancies",
+   "mood": "fall",
+   "pillar": "A"
+  },
+  "2026-12-14": {
+   "series": "THE PSYCHOLOGY OF MONEY",
+   "episode": 2,
+   "title": "Leo's New Watch",
+   "characters": [
+    "leo"
+   ],
+   "lesson": "Lifestyle creep / hedonic adaptation",
+   "mood": "psychology",
+   "pillar": "C"
+  },
+  "2026-12-15": {
+   "series": "THE DECISION",
+   "episode": 2,
+   "title": "Nadia's Offer",
+   "characters": [
+    "mia",
+    "nadia"
+   ],
+   "lesson": "Debt vs equity: cost of giving up a share of the business",
+   "mood": "decision",
+   "pillar": "A"
+  },
+  "2026-12-16": {
+   "series": "BEHIND THE NUMBERS",
+   "episode": 2,
+   "title": "A real company from its official filings",
+   "characters": [],
+   "lesson": "Choose with official filings",
+   "mood": "numbers",
+   "pillar": "B"
+  },
+  "2026-12-17": {
+   "series": "THE BILLIONAIRE",
+   "episode": 2,
+   "title": "Victor Says No",
+   "characters": [
+    "victor",
+    "nadia"
+   ],
+   "lesson": "Opportunity cost",
+   "mood": "billionaire",
+   "pillar": "A"
+  },
+  "2026-12-18": {
+   "series": "MONEY EXPLAINED",
+   "episode": 4,
+   "title": "What a Credit Score Really Is",
+   "characters": [
+    "sam"
+   ],
+   "lesson": "How credit scores work (verify with official consumer-finance sources)",
+   "mood": "explained",
+   "pillar": "B"
+  },
+  "2026-12-19": {
+   "series": "THE BUSINESS GAME",
+   "episode": 2,
+   "title": "The Price War",
+   "characters": [
+    "nadia"
+   ],
+   "lesson": "Price wars and game theory",
+   "mood": "game",
+   "pillar": "C"
+  },
+  "2026-12-20": {
+   "series": "THE FALL",
+   "episode": 4,
+   "title": "The Auction",
+   "characters": [
+    "grant",
+    "victor",
+    "leo"
+   ],
+   "lesson": "Distressed sale; Victor buys the tower at a discount (arc finale)",
+   "mood": "fall",
+   "pillar": "A"
+  },
+  "2026-12-21": {
+   "series": "THE RISE",
+   "episode": 3,
+   "title": "Opening Day",
+   "characters": [
+    "mia",
+    "sam"
+   ],
+   "lesson": "Working capital",
+   "mood": "rise",
+   "pillar": "A"
+  },
+  "2026-12-22": {
+   "series": "MONEY EXPLAINED",
+   "episode": 5,
+   "title": "Assets vs Liabilities",
+   "characters": [
+    "leo",
+    "mia"
+   ],
+   "lesson": "Assets vs liabilities",
+   "mood": "explained",
+   "pillar": "B"
+  },
+  "2026-12-23": {
+   "series": "THE FALL",
+   "episode": 5,
+   "title": "What Grant Should Have Done",
+   "characters": [
+    "grant"
+   ],
+   "lesson": "Fixed vs floating, covenants, cash buffers",
+   "mood": "fall",
+   "pillar": "A"
+  },
+  "2026-12-24": {
+   "series": "THE PSYCHOLOGY OF MONEY",
+   "episode": 3,
+   "title": "The Sunk Cost Trap",
+   "characters": [
+    "grant",
+    "mia"
+   ],
+   "lesson": "Sunk cost fallacy",
+   "mood": "psychology",
+   "pillar": "C"
+  },
+  "2026-12-25": {
+   "series": "THE DECISION",
+   "episode": 3,
+   "title": "Sam's First Investment",
+   "characters": [
+    "sam",
+    "leo"
+   ],
+   "lesson": "Diversification vs single stock vs paying debt (no product advice)",
+   "mood": "decision",
+   "pillar": "A"
+  },
+  "2026-12-26": {
+   "series": "BEHIND THE NUMBERS",
+   "episode": 3,
+   "title": "A real company from its official filings",
+   "characters": [],
+   "lesson": "Choose with official filings",
+   "mood": "numbers",
+   "pillar": "B"
+  },
+  "2026-12-27": {
+   "series": "THE BILLIONAIRE",
+   "episode": 3,
+   "title": "The Tower",
+   "characters": [
+    "victor"
+   ],
+   "lesson": "Buying below value: margin of safety",
+   "mood": "billionaire",
+   "pillar": "A"
+  },
+  "2026-12-28": {
+   "series": "MONEY EXPLAINED",
+   "episode": 6,
+   "title": "Cash Flow Is Not Profit",
+   "characters": [
+    "mia"
+   ],
+   "lesson": "Cash flow vs profit",
+   "mood": "explained",
+   "pillar": "B"
+  },
+  "2026-12-29": {
+   "series": "THE BUSINESS GAME",
+   "episode": 3,
+   "title": "The Subscription",
+   "characters": [
+    "nadia"
+   ],
+   "lesson": "Recurring revenue and churn",
+   "mood": "game",
+   "pillar": "C"
+  },
+  "2026-12-30": {
+   "series": "THE FALL",
+   "episode": 6,
+   "title": "Starting Over",
+   "characters": [
+    "grant"
+   ],
+   "lesson": "Rebuilding after failure",
+   "mood": "fall",
+   "pillar": "A"
+  }
+ }
+}
