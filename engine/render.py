@@ -227,9 +227,9 @@ def page_html(ep, tl, bible):
             f'<div class="scene" id="s{sc["i"]}">'
             f'<div class="lay far"><svg viewBox="0 0 {SW} {SH}" width="{SW}" height="{SH}"><defs>{defs}</defs>{far}</svg></div>'
             f'<div class="lay mid"><svg viewBox="0 0 {SW} {SH}" width="{SW}" height="{SH}"><defs>{defs}</defs>{mid}</svg></div>'
-            f'<div class="lay castl">{"".join(h for z, h in cast_html if z != "small")}</div>'
+            f'<div class="lay castl">{"".join(h for z, h in cast_html if z != "small" and sc.get("layout") != "split")}</div>'
             f'<div class="lay near"><svg viewBox="0 0 {SW} {SH}" width="{SW}" height="{SH}"><defs>{defs}</defs>{near}</svg></div>'
-            f'<div class="lay castf">{"".join(h for z, h in cast_html if z == "small")}</div>'
+            f'<div class="lay castf">{"".join(h for z, h in cast_html if z == "small" or sc.get("layout") == "split")}</div>'
             f'<div class="shade"></div>{splith}{th}{gh}{endh}</div>')
 
     data = dict(total=tl["total"], subs=tl["subs"],
@@ -297,8 +297,8 @@ html,body{{width:{W}px;height:{H}px;background:#000;overflow:hidden}}
 #grain{{position:absolute;inset:-64px;background-image:url({noise_uri});opacity:.045;mix-blend-mode:overlay;pointer-events:none}}
 #flash{{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}}
 .split-div{{position:absolute;left:{W / 2 - 1}px;top:300px;width:3px;height:900px;background:linear-gradient({GOLD},transparent)}}
-.side{{position:absolute;top:300px;width:400px;font-family:Archivo;font-weight:800;font-stretch:85%;font-size:44px;letter-spacing:2px;color:{GOLD_L};text-align:center}}
-.side-l{{left:{W / 2 - 440}px}} .side-r{{left:{W / 2 + 40}px}}
+.side{{position:absolute;top:300px;width:340px;font-family:Archivo;font-weight:800;font-stretch:85%;font-size:44px;letter-spacing:2px;color:{GOLD_L};text-align:center}}
+.side-l{{left:{W / 2 - 380}px}} .side-r{{left:{W / 2 + 40}px}}
 .endcard{{position:absolute;left:70px;right:150px;top:470px;text-align:center}}
 .mono{{position:relative;width:260px;height:260px;margin:0 auto 60px;border:3px solid {GOLD};border-radius:50%}}
 .mono .b{{position:absolute;left:0;right:0;top:12px;font-family:Lora;font-size:210px;color:transparent;-webkit-text-stroke:3px #8A7236}}

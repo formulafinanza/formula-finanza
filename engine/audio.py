@@ -370,6 +370,12 @@ def mix(voice, music, effects, out_path, duck=0.6, amb=None):
     total = v * 1.0 + m * 0.42 * gain + e * 0.55 + a * 0.30
     raw = out_path.replace(".m4a", "_raw.wav")
     write_wav(raw, total / (np.abs(total).max() + 1e-9) * 0.9)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", "loudnorm=I=-14:TP=-2.5:LRA=11",
+    # two-pass loudness normalisation (accurate on short videos too)
+    r = subprocess.run(["ffmpeg", "-i", raw, "-af", "loudnorm=I=-14:TP=-2.5:LRA=11:print_format=json", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    m = json.loads(r[r.rindex("{"):r.rindex("}") + 1])
+    af = (f"loudnorm=I=-14:TP=-2.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:"
+          f"measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", af,
                     "-ar", "48000", "-c:a", "aac", "-b:a", "192k", out_path], check=True)
     return out_path

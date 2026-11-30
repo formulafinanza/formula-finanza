@@ -40,7 +40,11 @@
     "series": [
       "THE RISE",
       "THE DECISION"
-    ]
+    ],
+    "clothing": "Cream shirt, dark green apron, small gold hoops, auburn high bun",
+    "economic_situation": "Cafe losing money in its first weeks; $40,000 of savings invested plus a small loan",
+    "goal": "Reach break-even, then open a second location",
+    "money_relationship": "Afraid of debt; tracks every dollar"
   },
   "sam": {
     "name": "Sam Reyes",
@@ -74,7 +78,11 @@
     "series": [
       "MONEY EXPLAINED",
       "THE PSYCHOLOGY OF MONEY"
-    ]
+    ],
+    "clothing": "Blue hoodie, round glasses, curly dark hair",
+    "economic_situation": "$1,200 a month, student loan, no emergency fund",
+    "goal": "Get through the month without an overdraft",
+    "money_relationship": "Impulsive: buy-now-pay-later apps, fear of missing out"
   },
   "leo": {
     "name": "Leo Brandt",
@@ -107,7 +115,11 @@
     "series": [
       "MONEY EXPLAINED",
       "THE FALL"
-    ]
+    ],
+    "clothing": "Navy blazer, white shirt, slim gold tie, short side-parted blond hair",
+    "economic_situation": "First analyst salary; $200 invested",
+    "goal": "Build a career and look successful",
+    "money_relationship": "Disciplined in spreadsheets, weak in front of status"
   },
   "victor": {
     "name": "Victor Hale",
@@ -141,7 +153,11 @@
     },
     "series": [
       "THE BILLIONAIRE"
-    ]
+    ],
+    "clothing": "Charcoal suit, open-collar white shirt, gold pocket square, silver beard",
+    "economic_situation": "Very wealthy, large cash reserve, no debt",
+    "goal": "Buy when others are forced to sell",
+    "money_relationship": "Patient, cold, contrarian"
   },
   "nadia": {
     "name": "Nadia Kerr",
@@ -176,7 +192,11 @@
     "series": [
       "THE BUSINESS GAME",
       "THE DECISION"
-    ]
+    ],
+    "clothing": "Graphite blazer over a black top, gold geometric earrings, sleek black bob",
+    "economic_situation": "Growing startup that burns cash",
+    "goal": "Beat Crown Harbor Bank at small-business lending",
+    "money_relationship": "Strategic; growth at any cost"
   },
   "grant": {
     "name": "Grant Whitlock",
@@ -210,6 +230,34 @@
     },
     "series": [
       "THE FALL"
+    ],
+    "clothing": "Navy suit, loosened red tie, gold watch, slicked-back hair greying at the temples",
+    "economic_situation": "Twelve buildings, financed mostly with floating-rate debt",
+    "goal": "Build a thirteenth tower",
+    "money_relationship": "Optimistic, loves leverage, confuses value with wealth"
+  },
+  "_districts": {
+    "The Spire": [
+      "office",
+      "boardroom",
+      "bank"
+    ],
+    "Whitlock Row": [
+      "tower",
+      "site"
+    ],
+    "Harbor Street": [
+      "cafe",
+      "street"
+    ],
+    "North Quay": [
+      "loft"
+    ],
+    "Old Market": [
+      "apartment"
+    ],
+    "Gold Hill": [
+      "penthouse"
     ]
   }
 }
