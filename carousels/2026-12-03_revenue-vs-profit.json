@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03", "topic": "Revenue vs profit", "characters": ["mia"], "linked_episode": "2026-12-01_the-rise-01",
+  "slides": [
+    {"kind": "hook", "kicker": "Revenue vs profit", "title": "Her café made <em>$8,370</em>. She still lost money."},
+    {"kind": "text", "kicker": "The problem", "title": "Revenue is what comes in. Profit is what stays.", "body": "New owners celebrate the first number. The second one decides if the business survives."},
+    {"kind": "example", "kicker": "Mia's first month", "title": "62 cups a day at Ember & Bean", "char": "mia", "expr": "worried",
+     "rows": [["Sales: 1,860 cups × $4.50", "$8,370"], ["Cost of the cups: × $1.35", "−$2,511"], ["Rent, wages, power", "−$9,450"], ["Profit", "−$3,591", true]],
+     "note": "Fictional story, illustrative numbers. The maths is real."},
+    {"kind": "text", "kicker": "How it works", "title": "Profit = revenue − variable costs − fixed costs", "body": "Variable costs grow with every sale. Fixed costs arrive every month, even if nobody walks in."},
+    {"kind": "text", "kicker": "The common mistake", "title": "Chasing sales instead of margin", "body": "More customers only help if each sale leaves money after its own cost. Mia keeps <em>$3.15</em> from every cup."},
+    {"kind": "text", "kicker": "The lesson", "title": "Know your break-even before you open", "body": "$9,450 ÷ $3.15 = <em>3,000 cups</em> a month. About 100 a day. Below that, every day costs money."},
+    {"kind": "cta", "title": "Save this for your <em>first business.</em>", "body": "Send it to the friend who wants to open a café. Follow @moneybehindhq for a new Goldmere story every day."}
+  ]
+}

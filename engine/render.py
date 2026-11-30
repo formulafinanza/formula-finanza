@@ -85,7 +85,7 @@ def build_timeline(ep, bible, voice, workdir):
             for ws in word_times(chunk_words(ln["text"]), ls, d):
                 subs.append(dict(start=ws[0]["s"], end=ws[-1]["e"], label=label, words=ws))
             lt += d + GAP
-        dur = max(lt - GAP + TAIL, sc.get("min_sec", 0), 2.2 if sc.get("type") == "end" else 1.6)
+        dur = max(lt - GAP + TAIL + sc.get("hold", 0), sc.get("min_sec", 0), 2.2 if sc.get("type") == "end" else 1.6)
         end = start + dur
         g = sc.get("graphic")
         if g:
@@ -94,11 +94,15 @@ def build_timeline(ep, bible, voice, workdir):
                 events.append(("impact", start + g["at"]))
             if g["type"] == "stat":
                 events.append(("ding", start + g["at"] + g.get("dur", 1.3)))
+            if g["type"] == "compare":
+                events.append(("reveal", start + g["at"] + 1.1))
             if g["type"] in ("line",) and g.get("tone") == "red":
                 events.append(("riser", max(start, start + g["at"] - 0.2)))
         title = sc.get("title")
         if title and si == 0:
             events.append(("impact", start + 0.05))
+        if sc.get("type") == "end":
+            events.append(("outro", start + 0.1))
         if si > 0 and sc.get("transition", "whip") == "whip":
             events.append(("whoosh", start - 0.12))
         for fx in sc.get("sfx", []):
@@ -107,7 +111,7 @@ def build_timeline(ep, bible, voice, workdir):
         scenes.append(dict(i=si, start=round(start, 3), end=round(end, 3), camera=sc.get("camera", "push"),
                            transition=sc.get("transition", "whip" if si else "cut"), lines=lines, graphic=g,
                            title=title, set=sc.get("set", "void"), cast=sc.get("cast", []), type=sc.get("type", "story"),
-                           next=sc.get("next")))
+                           next=sc.get("next"), layout=sc.get("layout"), sides=sc.get("sides")))
         t = end
     return dict(total=round(t, 3), scenes=scenes, subs=subs), voice_track, events
 
@@ -181,7 +185,7 @@ def graphic_html(g, si):
 def page_html(ep, tl, bible):
     font_dir = os.path.join(REPO, "fonts")
     series = esc(ep["series"])
-    tag = f'{series} · EP {ep["episode"]}' if ep.get("episode") else series
+    tag = esc(ep["label"]) if ep.get("label") else (f'{series} · EP {ep["episode"]}' if ep.get("episode") else series)
     disclaimer = "Fictional story · Real finance" if ep.get("fictional", True) else "Real companies · Official data"
     rng = np.random.default_rng(5)
     noise = (rng.random((256, 256)) * 255).astype(np.uint8)
@@ -201,7 +205,7 @@ def page_html(ep, tl, bible):
             exprs = list(dict.fromkeys(exprs))
             variants = "".join(f'<div class="var" data-e="{e}">{character_svg(c["id"], e, uid=f"s{sc["i"]}c{ci}{e}", bible=bible, flip=c.get("flip", False))}</div>' for e in exprs)
             pos = c.get("pos") or ("center" if n == 1 else ("left" if ci == 0 else "right"))
-            size = "small" if has_g else ("duo" if n > 1 else "solo")
+            size = "duo" if sc.get("layout") == "split" else ("small" if has_g else ("duo" if n > 1 else "solo"))
             cast_html.append((size, f'<div class="cast {size} {pos}" data-id="{c["id"]}" data-def="{exprs[0]}">{variants}</div>'))
         gh = graphic_html(sc["graphic"], sc["i"]) if sc["graphic"] else ""
         th = ""
@@ -209,6 +213,10 @@ def page_html(ep, tl, bible):
             T = sc["title"]
             th = (f'<div class="title" data-s="{sc["i"]}">' + (f'<div class="t-k">{rich(T["kicker"])}</div>' if T.get("kicker") else "")
                   + f'<div class="t-b">{rich(T.get("big", ""))}</div>' + (f'<div class="t-s">{rich(T["sub"])}</div>' if T.get("sub") else "") + '</div>')
+        splith = ""
+        if sc.get("layout") == "split":
+            L, R = (sc.get("sides") or ["", ""])[:2]
+            splith = (f'<div class="split-div"></div><div class="side side-l">{rich(L)}</div><div class="side side-r">{rich(R)}</div>')
         endh = ""
         if sc["type"] == "end":
             nx = sc.get("next") or {}
@@ -222,7 +230,7 @@ def page_html(ep, tl, bible):
             f'<div class="lay castl">{"".join(h for z, h in cast_html if z != "small")}</div>'
             f'<div class="lay near"><svg viewBox="0 0 {SW} {SH}" width="{SW}" height="{SH}"><defs>{defs}</defs>{near}</svg></div>'
             f'<div class="lay castf">{"".join(h for z, h in cast_html if z == "small")}</div>'
-            f'<div class="shade"></div>{th}{gh}{endh}</div>')
+            f'<div class="shade"></div>{splith}{th}{gh}{endh}</div>')
 
     data = dict(total=tl["total"], subs=tl["subs"],
                 scenes=[dict(i=s["i"], start=s["start"], end=s["end"], camera=s["camera"], transition=s["transition"],
@@ -288,6 +296,9 @@ html,body{{width:{W}px;height:{H}px;background:#000;overflow:hidden}}
 #subtxt .w{{opacity:.92}} #subtxt .on{{color:{GOLD_L};opacity:1}}
 #grain{{position:absolute;inset:-64px;background-image:url({noise_uri});opacity:.045;mix-blend-mode:overlay;pointer-events:none}}
 #flash{{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}}
+.split-div{{position:absolute;left:{W / 2 - 1}px;top:300px;width:3px;height:900px;background:linear-gradient({GOLD},transparent)}}
+.side{{position:absolute;top:300px;width:400px;font-family:Archivo;font-weight:800;font-stretch:85%;font-size:44px;letter-spacing:2px;color:{GOLD_L};text-align:center}}
+.side-l{{left:{W / 2 - 440}px}} .side-r{{left:{W / 2 + 40}px}}
 .endcard{{position:absolute;left:70px;right:150px;top:470px;text-align:center}}
 .mono{{position:relative;width:260px;height:260px;margin:0 auto 60px;border:3px solid {GOLD};border-radius:50%}}
 .mono .b{{position:absolute;left:0;right:0;top:12px;font-family:Lora;font-size:210px;color:transparent;-webkit-text-stroke:3px #8A7236}}
@@ -308,7 +319,10 @@ function cam(s, p, lay, k){
   const e = easeIO(p); let sc=1, tx=0, ty=0;
   if (s.camera==='push') sc = 1 + .075*e; else if (s.camera==='pull') sc = 1.075 - .075*e;
   else if (s.camera==='left') {tx = 34 - 68*e; sc=1.04;} else if (s.camera==='right') {tx = -34 + 68*e; sc=1.04;}
-  else if (s.camera==='rise') {ty = 30 - 60*e; sc=1.04;} else sc = 1 + .02*e;
+  else if (s.camera==='rise') {ty = 30 - 60*e; sc=1.04;}
+  else if (s.camera==='punch') { const lt = p*(s.end-s.start); sc = 1 + .12*ease(lt/.18) + .03*e; }
+  else if (s.camera==='slow') sc = 1 + .035*easeIO(p);
+  else sc = 1 + .02*e;
   lay.style.transform = `translate(${tx*k}px,${ty*k}px) scale(${1+(sc-1)*k})`;
 }
 function setTime(t){
@@ -379,7 +393,7 @@ function setTime(t){
   const endFade = TL.total - t; document.getElementById('flash').style.opacity = endFade < .35 ? (1-endFade/.35)*.9 : 0;
 }
 function qcBoxes(){
-  const out = []; const sel = ['#sub','#tag','#disc','.scene[style*="block"] .card','.scene[style*="block"] .title','.scene[style*="block"] .endcard','.scene[style*="block"] .g-stamp'];
+  const out = []; const sel = ['#sub','#tag','#disc','.scene[style*="block"] .card','.scene[style*="block"] .title','.scene[style*="block"] .endcard','.scene[style*="block"] .g-stamp','.scene[style*="block"] .side'];
   for (const q of sel){ document.querySelectorAll(q).forEach(e => { if (!e.offsetParent && e.id!=='sub') return; const r = e.getBoundingClientRect();
     if (r.width===0) return;
     const over = [...e.querySelectorAll('*')].some(c => c.scrollWidth > c.clientWidth + 2 && getComputedStyle(c).overflow==='hidden');
@@ -462,7 +476,12 @@ def run(ep_path, outdir):
     fx = np.zeros(n)
     for name, at in events:
         audio.place(fx, audio.sfx(name, seed=int(at * 10)), max(0.0, at))
-    audio_path = audio.mix(vbuf, music, fx, os.path.join(outdir, "audio.m4a"))
+    amb = np.zeros(n)
+    for sc in tl["scenes"]:
+        kind = audio.AMBIENCE.get(sc["set"])
+        if kind:
+            audio.place(amb, audio.ambience(kind, sc["end"] - sc["start"] + 0.3, seed=sc["i"]), max(0.0, sc["start"] - 0.15))
+    audio_path = audio.mix(vbuf, music, fx, os.path.join(outdir, "audio.m4a"), amb=amb)
 
     page = os.path.join(outdir, "page.html")
     open(page, "w").write(page_html(ep, tl, bible))
@@ -503,7 +522,7 @@ def run(ep_path, outdir):
     num, den = (int(x) for x in vs["r_frame_rate"].split("/"))
     checks.append(("size 1080x1920", vs["width"] == W and vs["height"] == H, f'{vs["width"]}x{vs["height"]}'))
     checks.append(("30 fps", abs(num / den - FPS) < 0.01, f"{num / den:.2f}"))
-    checks.append(("duration 25-70 s", 25 <= dur <= 70, f"{dur:.1f}s"))
+    checks.append(("duration 25-90 s", 25 <= dur <= 90, f"{dur:.1f}s"))
     checks.append(("audio track", has_audio, ""))
     li, tp = loudness(final)
     checks.append(("loudness -16..-12 LUFS", -16 <= li <= -12, f"{li:.1f} LUFS"))

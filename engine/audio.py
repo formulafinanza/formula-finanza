@@ -286,7 +286,63 @@ def sfx(kind, seed=0):
         place(out, sfx("tick", 1) * 1.5, 0)
         place(out, bell(2637.0, 0.9) * 0.4, 0.06)
         return out
+    if kind == "reveal":  # upward shimmer for a reveal
+        out = np.zeros(int(1.6 * SR))
+        for i, n in enumerate([84, 88, 91, 96]):
+            place(out, bell(midi(n), 1.2) * 0.16, i * 0.05)
+        place(out, sfx("whoosh", seed) * 0.35, 0.0)
+        return reverb(out, 1.6, 0.3)
+    if kind == "suspense":  # low swell before a decision
+        k = int(1.8 * SR)
+        t = np.arange(k) / SR
+        sub = np.sin(2 * np.pi * 55 * t) * 0.5 + np.sin(2 * np.pi * 82.4 * t) * 0.25
+        noise = lowpass(rng.standard_normal(k), 900) * 0.4
+        return (sub + noise) * (t / t[-1]) ** 1.6 * 0.6
+    if kind == "outro":  # descending gold chime: the brand signature in reverse
+        out = np.zeros(int(2.6 * SR))
+        for i, n in enumerate([85, 80, 77, 73]):
+            place(out, bell(midi(n), 2.0) * (0.22 + i * 0.03), i * 0.12)
+        place(out, sfx("impact", seed) * 0.25, 0.4)
+        return reverb(out, 2.2, 0.35)
     return np.zeros(10)
+
+
+# ---------------- ambience (one bed per location) ----------------
+AMBIENCE = {"skyline": "city", "site": "city", "tower": "city", "street": "rain", "office": "office", "boardroom": "office",
+            "bank": "office", "loft": "office", "cafe": "room", "apartment": "room", "penthouse": "room", "void": None}
+
+
+def ambience(kind, dur, seed=0):
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR)
+    if not kind or n <= 0:
+        return np.zeros(max(n, 1))
+    if kind == "city":  # distant traffic rumble with passing swells
+        base = lowpass(np.cumsum(rng.standard_normal(n)) / 400, 250)
+        base = base / (np.abs(base).max() + 1e-9) * 0.5
+        for _ in range(max(1, int(dur / 4))):
+            k = int(rng.uniform(2.0, 3.5) * SR)
+            swell = lowpass(rng.standard_normal(k), 700) * np.sin(np.linspace(0, np.pi, k)) ** 2 * 0.25
+            place(base, swell, rng.uniform(0, max(0.1, dur - 2)))
+        out = base
+    elif kind == "rain":
+        out = rng.standard_normal(n)
+        X = np.fft.rfft(out); f = np.fft.rfftfreq(n, 1 / SR)
+        X *= np.clip((f - 1500) / 3000, 0, 1) * np.exp(-f / 9000)
+        out = np.fft.irfft(X, n) * 0.6
+    elif kind == "office":  # air conditioning hum and the odd keystroke
+        t = np.arange(n) / SR
+        out = lowpass(rng.standard_normal(n), 1800) * 0.18 + np.sin(2 * np.pi * 60 * t) * 0.03
+        for _ in range(int(dur * 1.2)):
+            place(out, sfx("tick", int(rng.integers(1000))) * 0.10, rng.uniform(0, dur))
+    else:  # room tone with soft clinks (cafe, apartment, penthouse)
+        out = lowpass(rng.standard_normal(n), 1200) * 0.16
+        for _ in range(max(1, int(dur / 5))):
+            place(out, bell(rng.uniform(2400, 3400), 0.5) * 0.05, rng.uniform(0, dur))
+    fade = min(int(0.3 * SR), n // 3)
+    out[:fade] *= np.linspace(0, 1, fade)
+    out[-fade:] *= np.linspace(1, 0, fade)
+    return out / (np.abs(out).max() + 1e-9) * 0.35
 
 
 # ---------------- mix ----------------
@@ -295,7 +351,7 @@ def write_wav(path, sig):
     sf.write(path, np.clip(sig, -1, 1).astype(np.float32), SR)
 
 
-def mix(voice, music, effects, out_path, duck=0.6):
+def mix(voice, music, effects, out_path, duck=0.6, amb=None):
     n = max(len(voice), len(music), len(effects))
     v = np.zeros(n); v[:len(voice)] = voice
     m = np.zeros(n); m[:len(music)] = music
@@ -308,7 +364,10 @@ def mix(voice, music, effects, out_path, duck=0.6):
     ker = np.ones(12) / 12
     act = np.convolve(act, ker, mode="same").clip(0, 1)
     gain = 1 - duck * np.repeat(act, hop)[:n]
-    total = v * 1.0 + m * 0.42 * gain + e * 0.55
+    a = np.zeros(n)
+    if amb is not None:
+        a[:min(n, len(amb))] = amb[:n]
+    total = v * 1.0 + m * 0.42 * gain + e * 0.55 + a * 0.30
     raw = out_path.replace(".m4a", "_raw.wav")
     write_wav(raw, total / (np.abs(total).max() + 1e-9) * 0.9)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", "loudnorm=I=-14:TP=-2.5:LRA=11",

@@ -158,6 +158,38 @@ def layers(name, seed=7):
         near = (f'<rect x="0" y="1520" width="{W}" height="700" fill="url(#road)"/>'
                 + "".join(f'<rect x="{rng.randint(0, W)}" y="{1560 + rng.randint(0, 400)}" width="{rng.randint(40, 160)}" height="4" fill="{rng.choice([GOLD_L, "#C2553F"])}" '
                           f'opacity="{0.1 + 0.2 * rng.random():.2f}"/>' for _ in range(40)) + rain)
+    elif name == "penthouse":  # Gold Hill
+        d2, f2, m2, n2 = _skyline_core(rng, 1500)
+        defs = d2 + ('<linearGradient id="pfloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A1714"/>'
+                     '<stop offset="1" stop-color="#050404"/></linearGradient>')
+        far = (f'<rect width="{W}" height="{H}" fill="#07070A"/><g transform="translate(0 300) scale(1 0.8)" opacity=".9">{f2}{m2}</g>'
+               + "".join(f'<rect x="{x}" y="120" width="14" height="1400" fill="#0B0B0D"/>' for x in (0, 396, 792, 1174)))
+        mid = (f'<rect x="0" y="0" width="{W}" height="130" fill="#0A090B"/>' + _glow(594, 150, 520, GOLD_L, 0.20, "chand")
+               + f'<path d="M594 0 V110" stroke="{GOLD_D}" stroke-width="4"/>'
+               + "".join(f'<circle cx="{594 + 120 * __import__("math").cos(a / 6 * 6.283):.0f}" cy="{150 + 26 * __import__("math").sin(a / 6 * 6.283):.0f}" r="9" fill="{GOLD_L}"/>' for a in range(6))
+               + f'<ellipse cx="594" cy="150" rx="130" ry="30" fill="none" stroke="{GOLD}" stroke-width="5"/>')
+        near = (f'<rect x="0" y="1500" width="{W}" height="700" fill="url(#pfloor)"/><rect x="0" y="1500" width="{W}" height="5" fill="{GOLD_D}"/>'
+                f'<path d="M60 1500 Q60 1380 180 1380 L500 1380 Q560 1380 560 1440 L560 1500Z" fill="#1E1B19"/>'
+                f'<rect x="760" y="1420" width="300" height="20" rx="10" fill="#2A2622"/><rect x="900" y="1440" width="20" height="60" fill="#2A2622"/>'
+                f'<path d="M840 1420 l14 -60 l14 60Z" fill="{GOLD_L}" opacity=".55"/>')
+    elif name == "loft":  # North Quay startup
+        defs = ('<linearGradient id="brick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B1210"/>'
+                '<stop offset="1" stop-color="#0A0706"/></linearGradient>')
+        bricks = "".join(f'<rect x="{(c * 120 + (60 if r % 2 else 0)) - 60}" y="{r * 46}" width="112" height="40" fill="#2A1914" opacity="{0.35 + 0.35 * rng.random():.2f}"/>'
+                         for r in range(0, 32) for c in range(0, 11))
+        far = (f'<rect width="{W}" height="{H}" fill="url(#brick)"/>{bricks}'
+               f'<rect x="80" y="330" width="460" height="640" fill="#0B1322"/>'
+               + "".join(f'<path d="M80 {y} h460" stroke="#151515" stroke-width="10"/>' for y in (490, 650, 810))
+               + "".join(f'<path d="M{x} 330 v640" stroke="#151515" stroke-width="10"/>' for x in (233, 386))
+               + f'<rect x="80" y="330" width="460" height="640" fill="none" stroke="#151515" stroke-width="18"/>'
+               f'<text x="860" y="520" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="60" letter-spacing="6" fill="{GOLD_L}" opacity=".9">KESTREL PAY</text>'
+               + _glow(860, 500, 320, GOLD, 0.16, "neon"))
+        mid = "".join(f'<line x1="{x}" y1="0" x2="{x}" y2="{y}" stroke="#2A2420" stroke-width="3"/><circle cx="{x}" cy="{y + 14}" r="14" fill="#FFD9A0"/>'
+                      + _glow(x, y + 14, 160, "#F2B865", 0.30, f"bulb{i}") for i, (x, y) in enumerate([(200, 220), (420, 300), (700, 240), (960, 310)]))
+        mid += (f'<rect x="640" y="700" width="440" height="300" rx="8" fill="#E9E4DA" opacity=".10" stroke="#E9E4DA" stroke-opacity=".25" stroke-width="4"/>'
+                f'<polyline points="670,960 740,920 810,930 880,860 950,880 1040,760" stroke="{GOLD}" stroke-width="6" fill="none"/>')
+        near = (f'<rect x="0" y="1480" width="{W}" height="700" fill="#141012"/><rect x="0" y="1480" width="{W}" height="6" fill="{GOLD_D}" opacity=".7"/>'
+                + "".join(f'<path d="M{x} 1480 L{x + 40} 1330 L{x + 280} 1330 L{x + 320} 1480Z" fill="#1C1F26"/>' + _glow(x + 160, 1400, 220, "#8FA9E0", 0.16, f"lt{x}") for x in (80, 760)))
     else:  # void: the explainer room
         defs = ('<radialGradient id="vd" cx="0.5" cy="0.42" r="0.75"><stop offset="0" stop-color="#17140C"/>'
                 '<stop offset="1" stop-color="#000"/></radialGradient>')
@@ -177,7 +209,7 @@ def build(name, seed=7):
             f'<defs>{defs}</defs><g class="L-far">{far}</g><g class="L-mid">{mid}</g><g class="L-near">{near}</g></svg>')
 
 
-SETS = ["cafe", "skyline", "site", "tower", "office", "boardroom", "apartment", "bank", "street", "void"]
+SETS = ["cafe", "skyline", "site", "tower", "office", "boardroom", "apartment", "bank", "street", "penthouse", "loft", "void"]
 
 if __name__ == "__main__":
     html = ['<html><head><style>@font-face{font-family:Lora;src:url(../fonts/Lora.ttf)}@font-face{font-family:Archivo;src:url(../fonts/Archivo.ttf)}</style></head>'
