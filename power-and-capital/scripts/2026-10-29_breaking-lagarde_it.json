@@ -15,12 +15,27 @@
   ],
   "headline": "Lagarde lascerà la BCE il 7 febbraio 2027",
   "hooks": [
-    "Ultim'ora: Christine Lagarde lascerà la BCE in anticipo.",
     "La BCE cambierà presidente prima del previsto.",
+    "Lagarde lascia la BCE in anticipo.",
     "Chi guida i tassi di 21 paesi lascerà a febbraio."
   ],
   "hook": 0,
   "scenes": [
+    {
+      "graphic": {
+        "type": "hook",
+        "kicker": "Banca centrale europea",
+        "src": [
+          "ecb_lagarde",
+          "teleborsa_lagarde"
+        ]
+      },
+      "lines": [
+        {
+          "text": "La *BCE* cambierà presidente *prima del previsto*."
+        }
+      ]
+    },
     {
       "layer": "fatti",
       "graphic": {
@@ -36,10 +51,7 @@
       },
       "lines": [
         {
-          "text": "Ultim'ora dalla BCE."
-        },
-        {
-          "text": "Christine Lagarde lascerà la presidenza il 7 febbraio 2027."
+          "text": "Christine Lagarde lascerà il 7 febbraio 2027."
         },
         {
           "text": "Il suo mandato scadeva a ottobre 2027."
@@ -140,7 +152,7 @@
       "type": "end",
       "lines": [
         {
-          "text": "Le fonti sono nella descrizione."
+          "text": "Te lo aspettavi? Scrivilo nei commenti."
         },
         {
           "text": "Aggiornamenti stasera nel Daily Recap."
@@ -176,5 +188,16 @@
     "total": 94,
     "note": "Rischio alto (notizia che può muovere i mercati): va in bozza e aspetta l'approvazione di Matteo."
   },
-  "brand": "power-and-capital"
+  "brand": "power-and-capital",
+  "hook_technique": "rivelazione inaspettata",
+  "closing": "domanda",
+  "hook_review": {
+    "cattura": true,
+    "motivo_3s": true,
+    "specifico": true,
+    "curiosita": true,
+    "nulla_di_superfluo": true,
+    "fonti_verificate": true,
+    "finale": true
+  }
 }

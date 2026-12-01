@@ -14,19 +14,15 @@
   ],
   "headline": "Oil just had its worst month since 2020",
   "hooks": [
-    "Oil just had its worst month since March 2020. So why are Europe's energy bills still rising?",
-    "Four stories that explain Monday's economy.",
-    "Wall Street bounced today. November still ended in the red."
+    "Oil just lost almost 21% in a month. So why are Europe's energy bills still climbing?",
+    "Wall Street bounced today. November still ended in the red.",
+    "Oil's worst month since March 2020."
   ],
   "hook": 0,
   "scenes": [
     {
-      "layer": "fatti",
       "graphic": {
-        "type": "headline",
-        "kicker": "The day in four stories",
-        "big": "Oil just had its worst month since 2020.",
-        "sub": "So why are Europe's energy bills still rising?",
+        "type": "hook",
         "src": [
           "cnbc_nov30",
           "istat_nov26"
@@ -34,14 +30,10 @@
       },
       "lines": [
         {
-          "text": "Oil just had its worst month since March 2020.",
-          "say": "Oil just had its worst month since March twenty twenty."
+          "text": "Oil just lost almost *21%* in a month."
         },
         {
-          "text": "So why are energy bills in Europe still climbing?"
-        },
-        {
-          "text": "Here's Monday, in four stories."
+          "text": "So why are Europe's energy bills still *climbing*?"
         }
       ]
     },
@@ -59,7 +51,8 @@
       },
       "lines": [
         {
-          "text": "First, oil. Crude finished November down almost 21%."
+          "text": "Crude's worst month since March 2020.",
+          "say": "Crude's worst month since March twenty twenty."
         },
         {
           "text": "Forecasters, including the International Energy Agency, see a supply surplus ahead."
@@ -232,10 +225,10 @@
       "type": "end",
       "lines": [
         {
-          "text": "Sources are in the caption."
+          "text": "Have your bills come down yet? Tell me in the comments."
         },
         {
-          "text": "See you tomorrow morning for the Daily Brief."
+          "text": "Tomorrow morning, the Daily Brief."
         }
       ]
     }
@@ -270,5 +263,16 @@
     "total": 93,
     "note": "Accuracy -1: istat.it and CNBC read via search index; confirmed elsewhere."
   },
-  "brand": "power-and-capital"
+  "brand": "power-and-capital",
+  "hook_technique": "contrasto",
+  "closing": "domanda",
+  "hook_review": {
+    "cattura": true,
+    "motivo_3s": true,
+    "specifico": true,
+    "curiosita": true,
+    "nulla_di_superfluo": true,
+    "fonti_verificate": true,
+    "finale": true
+  }
 }

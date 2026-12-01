@@ -15,12 +15,28 @@
   ],
   "headline": "Lagarde will leave the ECB on 7 February 2027",
   "hooks": [
-    "Breaking: Christine Lagarde is leaving the ECB early.",
-    "The ECB will change president sooner than planned.",
+    "The ECB will lose its president early.",
+    "Christine Lagarde is leaving the ECB ahead of schedule.",
     "The woman who sets rates for 21 countries is stepping down."
   ],
   "hook": 0,
   "scenes": [
+    {
+      "graphic": {
+        "type": "hook",
+        "kicker": "European Central Bank",
+        "src": [
+          "ecb_lagarde",
+          "teleborsa_lagarde"
+        ]
+      },
+      "lines": [
+        {
+          "text": "The *ECB* will lose its president *early*.",
+          "say": "The E C B will lose its president early."
+        }
+      ]
+    },
     {
       "layer": "fatti",
       "graphic": {
@@ -36,11 +52,8 @@
       },
       "lines": [
         {
-          "text": "Breaking from the European Central Bank."
-        },
-        {
-          "text": "Christine Lagarde will step down as president on February 7, 2027.",
-          "say": "Christine Lagarde will step down as president on February seventh, twenty twenty-seven."
+          "text": "Christine Lagarde will step down on February 7, 2027.",
+          "say": "Christine Lagarde will step down on February seventh, twenty twenty-seven."
         },
         {
           "text": "Her term was due to end in October 2027.",
@@ -140,7 +153,7 @@
       "type": "end",
       "lines": [
         {
-          "text": "Sources are in the caption."
+          "text": "Did you see this coming? Tell me in the comments."
         },
         {
           "text": "More in tonight's Daily Recap."
@@ -176,5 +189,16 @@
     "total": 95,
     "note": "High risk (market-sensitive): draft only, needs Matteo's approval."
   },
-  "brand": "power-and-capital"
+  "brand": "power-and-capital",
+  "hook_technique": "rivelazione inaspettata",
+  "closing": "domanda",
+  "hook_review": {
+    "cattura": true,
+    "motivo_3s": true,
+    "specifico": true,
+    "curiosita": true,
+    "nulla_di_superfluo": true,
+    "fonti_verificate": true,
+    "finale": true
+  }
 }

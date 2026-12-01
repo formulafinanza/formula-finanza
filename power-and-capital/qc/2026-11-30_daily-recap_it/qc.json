@@ -4,9 +4,9 @@
   "edition": "it",
   "show": "THE DAILY RECAP",
   "risk": "low",
-  "duration": 83.77,
-  "loudness": -15.14,
-  "true_peak": -1.85,
+  "duration": 84.63,
+  "loudness": -15.2,
+  "true_peak": -2.11,
   "cover_offset_ms": 1200,
   "checks": [
     {
@@ -22,7 +22,7 @@
     {
       "name": "duration 60-95 s",
       "ok": true,
-      "detail": "83.8s"
+      "detail": "84.6s"
     },
     {
       "name": "audio track",
@@ -32,12 +32,12 @@
     {
       "name": "loudness -16..-12 LUFS",
       "ok": true,
-      "detail": "-15.1 LUFS"
+      "detail": "-15.2 LUFS"
     },
     {
       "name": "true peak < -1 dB",
       "ok": true,
-      "detail": "-1.9 dBTP"
+      "detail": "-2.1 dBTP"
     },
     {
       "name": "every line voiced",
@@ -72,10 +72,45 @@
     {
       "name": "single language (it)",
       "ok": true,
-      "detail": "it=99 en=11"
+      "detail": "it=95 en=9"
     },
     {
       "name": "scenarios worded as uncertain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opens with a kinetic hook scene that cites a source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first sentence ends within ~3 s",
+      "ok": true,
+      "detail": "2.744 s"
+    },
+    {
+      "name": "no greeting, channel intro or generic opener",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hook technique declared",
+      "ok": true,
+      "detail": "contrasto"
+    },
+    {
+      "name": "opening technique differs from the previous video",
+      "ok": true,
+      "detail": "previous: rivelazione inaspettata"
+    },
+    {
+      "name": "closing: memorable line, question or call to comment",
+      "ok": true,
+      "detail": "domanda"
+    },
+    {
+      "name": "hook review passed (7 questions)",
       "ok": true,
       "detail": ""
     },
@@ -106,24 +141,17 @@
   "lines": [
     {
       "scene": 0,
-      "layer": "fatti",
-      "text": "Il petrolio chiude il calo mensile più forte da marzo 2020.",
-      "spoken": "Il petrolio chiude il calo mensile più forte da marzo duemilaventi.",
-      "sec": 3.78
+      "layer": null,
+      "text": "Il petrolio perde quasi il 21%.",
+      "spoken": "Il petrolio perde quasi il ventuno per cento.",
+      "sec": 2.64
     },
     {
       "scene": 0,
-      "layer": "fatti",
-      "text": "Eppure in Italia l'energia costa sempre di più.",
-      "spoken": "Eppure in Italia l'energia costa sempre di più.",
-      "sec": 2.6
-    },
-    {
-      "scene": 0,
-      "layer": "fatti",
-      "text": "Ecco la giornata in quattro notizie.",
-      "spoken": "Ecco la giornata in quattro notizie.",
-      "sec": 2.13
+      "layer": null,
+      "text": "Ma in Italia l'energia costa il 32% in più.",
+      "spoken": "Ma in Italia l'energia costa il trentadue per cento in più.",
+      "sec": 3.4
     },
     {
       "scene": 1,
@@ -254,9 +282,16 @@
     {
       "scene": 10,
       "layer": null,
-      "text": "Fonti in descrizione. Domattina, il Daily Brief.",
-      "spoken": "Fonti in descrizione. Domattina, il Daily Brief.",
-      "sec": 2.77
+      "text": "E le tue bollette, sono già scese? Scrivilo nei commenti.",
+      "spoken": "E le tue bollette, sono già scese? Scrivilo nei commenti.",
+      "sec": 3.26
+    },
+    {
+      "scene": 10,
+      "layer": null,
+      "text": "Domattina alle 7:45, il Daily Brief.",
+      "spoken": "Domattina alle sette e quarantacinque, il Daily Brief.",
+      "sec": 3.09
     }
   ]
 }

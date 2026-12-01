@@ -14,19 +14,15 @@
   ],
   "headline": "Il petrolio crolla, le bollette no",
   "hooks": [
-    "Il petrolio chiude il mese peggiore dal 2020. Le bollette, invece, salgono ancora.",
-    "Perché il petrolio scende e in Italia l'energia costa sempre di più?",
-    "Quattro notizie per capire la giornata economica di oggi."
+    "Il petrolio perde quasi il 21%. Ma in Italia l'energia costa il 32% in più.",
+    "Perché il petrolio scende e le bollette no?",
+    "Novembre: il mese peggiore del petrolio dal 2020."
   ],
   "hook": 0,
   "scenes": [
     {
-      "layer": "fatti",
       "graphic": {
-        "type": "headline",
-        "kicker": "La giornata in quattro notizie",
-        "big": "Il petrolio crolla. Le bollette no.",
-        "sub": "Cosa è successo oggi, e perché ti riguarda.",
+        "type": "hook",
         "src": [
           "cnbc_nov30",
           "istat_nov26"
@@ -34,13 +30,10 @@
       },
       "lines": [
         {
-          "text": "Il petrolio chiude il calo mensile più forte da marzo 2020."
+          "text": "Il petrolio perde quasi il *21%*."
         },
         {
-          "text": "Eppure in Italia l'energia costa sempre di più."
-        },
-        {
-          "text": "Ecco la giornata in quattro notizie."
+          "text": "Ma in Italia l'energia costa il *32%* in più."
         }
       ]
     },
@@ -312,7 +305,10 @@
       "type": "end",
       "lines": [
         {
-          "text": "Fonti in descrizione. Domattina, il Daily Brief."
+          "text": "E le tue bollette, sono già scese? Scrivilo nei commenti."
+        },
+        {
+          "text": "Domattina alle 7:45, il Daily Brief."
         }
       ]
     }
@@ -348,5 +344,16 @@
     "total": 91,
     "note": "Accuratezza -1: due fonti lette solo dall'indice di ricerca (istat.it e CNBC), confermate da altre testate."
   },
-  "brand": "power-and-capital"
+  "brand": "power-and-capital",
+  "hook_technique": "contrasto",
+  "closing": "domanda",
+  "hook_review": {
+    "cattura": true,
+    "motivo_3s": true,
+    "specifico": true,
+    "curiosita": true,
+    "nulla_di_superfluo": true,
+    "fonti_verificate": true,
+    "finale": true
+  }
 }

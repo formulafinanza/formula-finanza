@@ -4,9 +4,9 @@
   "edition": "it",
   "show": "BREAKING NOW",
   "risk": "high",
-  "duration": 32.27,
+  "duration": 33.17,
   "loudness": -14.69,
-  "true_peak": -2.41,
+  "true_peak": -2.34,
   "cover_offset_ms": 1200,
   "checks": [
     {
@@ -22,7 +22,7 @@
     {
       "name": "duration 20-45 s",
       "ok": true,
-      "detail": "32.3s"
+      "detail": "33.2s"
     },
     {
       "name": "audio track",
@@ -37,7 +37,7 @@
     {
       "name": "true peak < -1 dB",
       "ok": true,
-      "detail": "-2.4 dBTP"
+      "detail": "-2.3 dBTP"
     },
     {
       "name": "every line voiced",
@@ -72,10 +72,45 @@
     {
       "name": "single language (it)",
       "ok": true,
-      "detail": "it=36 en=0"
+      "detail": "it=35 en=0"
     },
     {
       "name": "scenarios worded as uncertain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opens with a kinetic hook scene that cites a source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first sentence ends within ~3 s",
+      "ok": true,
+      "detail": "2.829 s"
+    },
+    {
+      "name": "no greeting, channel intro or generic opener",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hook technique declared",
+      "ok": true,
+      "detail": "rivelazione inaspettata"
+    },
+    {
+      "name": "opening technique differs from the previous video",
+      "ok": true,
+      "detail": "previous: -"
+    },
+    {
+      "name": "closing: memorable line, question or call to comment",
+      "ok": true,
+      "detail": "domanda"
+    },
+    {
+      "name": "hook review passed (7 questions)",
       "ok": true,
       "detail": ""
     },
@@ -106,62 +141,62 @@
   "lines": [
     {
       "scene": 0,
-      "layer": "fatti",
-      "text": "Ultim'ora dalla BCE.",
-      "spoken": "Ultim'ora dalla Bi Ci E.",
-      "sec": 1.61
+      "layer": null,
+      "text": "La BCE cambierà presidente prima del previsto.",
+      "spoken": "La Bi Ci E cambierà presidente prima del previsto.",
+      "sec": 2.73
     },
     {
-      "scene": 0,
+      "scene": 1,
       "layer": "fatti",
-      "text": "Christine Lagarde lascerà la presidenza il 7 febbraio 2027.",
-      "spoken": "Christine Lagarde lascerà la presidenza il sette febbraio duemilaventisette.",
-      "sec": 4.13
+      "text": "Christine Lagarde lascerà il 7 febbraio 2027.",
+      "spoken": "Christine Lagarde lascerà il sette febbraio duemilaventisette.",
+      "sec": 3.42
     },
     {
-      "scene": 0,
+      "scene": 1,
       "layer": "fatti",
       "text": "Il suo mandato scadeva a ottobre 2027.",
       "spoken": "Il suo mandato scadeva a ottobre duemilaventisette.",
       "sec": 2.78
     },
     {
-      "scene": 1,
+      "scene": 2,
       "layer": "fatti",
       "text": "Lo ha comunicato oggi al Consiglio direttivo e al presidente del Consiglio europeo.",
       "spoken": "Lo ha comunicato oggi al Consiglio direttivo e al presidente del Consiglio europeo.",
       "sec": 4.44
     },
     {
-      "scene": 1,
+      "scene": 2,
       "layer": "fatti",
       "text": "Il successore lo nominerà il Consiglio europeo.",
       "spoken": "Il successore lo nominerà il Consiglio europeo.",
       "sec": 2.53
     },
     {
-      "scene": 2,
+      "scene": 3,
       "layer": "fatti",
       "text": "Chi prenderà il suo posto guiderà i tassi di 21 paesi, Italia compresa.",
       "spoken": "Chi prenderà il suo posto guiderà i tassi di ventuno paesi, Italia compresa.",
       "sec": 3.98
     },
     {
-      "scene": 3,
+      "scene": 4,
       "layer": "fatti",
       "text": "Oggi la BCE ha anche lasciato i tassi fermi: depositi al 2,50%.",
       "spoken": "Oggi la Bi Ci E ha anche lasciato i tassi fermi: depositi al due virgola cinquanta per cento.",
       "sec": 4.94
     },
     {
-      "scene": 4,
+      "scene": 5,
       "layer": null,
-      "text": "Le fonti sono nella descrizione.",
-      "spoken": "Le fonti sono nella descrizione.",
-      "sec": 1.91
+      "text": "Te lo aspettavi? Scrivilo nei commenti.",
+      "spoken": "Te lo aspettavi? Scrivilo nei commenti.",
+      "sec": 2.16
     },
     {
-      "scene": 4,
+      "scene": 5,
       "layer": null,
       "text": "Aggiornamenti stasera nel Daily Recap.",
       "spoken": "Aggiornamenti stasera nel Daily Recap.",

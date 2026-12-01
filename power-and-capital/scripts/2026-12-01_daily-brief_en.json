@@ -14,31 +14,27 @@
   ],
   "headline": "Today Europe gets its inflation number",
   "hooks": [
-    "At 11:00 CET, the number the ECB has waited a month for.",
-    "Today Europe gets its inflation number. Here's why it matters.",
-    "Four things to know before your day starts."
+    "Will variable-rate mortgages get pricier again? Part of the answer lands today at 11:00.",
+    "4%: double what the ECB wants.",
+    "At 11:00 CET, the number the ECB has waited a month for."
   ],
-  "hook": 1,
+  "hook": 0,
   "scenes": [
     {
-      "layer": "fatti",
       "graphic": {
-        "type": "headline",
-        "kicker": "What to know this morning",
-        "big": "Today Europe gets its inflation number.",
-        "sub": "The figure the ECB is waiting for before 17 December.",
+        "type": "hook",
         "src": [
           "radiocor_dec1",
-          "ecb_cal"
+          "ecb_mp261029"
         ]
       },
       "lines": [
         {
-          "text": "Good morning. At 11:00 Central European Time, the euro area gets its most important number of the week:",
-          "say": "Good morning. At eleven, Central European Time, the euro area gets its most important number of the week:"
+          "text": "Will variable-rate *mortgages* get pricier again?"
         },
         {
-          "text": "inflation."
+          "text": "Part of the answer lands today at *11:00*.",
+          "say": "Part of the answer lands today at eleven."
         }
       ]
     },
@@ -55,10 +51,11 @@
       },
       "lines": [
         {
-          "text": "In October it was 4%: double the ECB's 2% target."
+          "text": "At 11:00 CET, Eurostat publishes euro-area inflation.",
+          "say": "At eleven, Central European Time, Eurostat publishes euro area inflation."
         },
         {
-          "text": "A year earlier, it was 2.1%."
+          "text": "In October it was 4%: double the ECB's 2% target."
         }
       ]
     },
@@ -213,7 +210,7 @@
           "text": "If inflation falls, the ECB could pause."
         },
         {
-          "text": "If it holds or rises, a December hike becomes more likely."
+          "text": "If it holds or rises, a December hike becomes more likely, and variable-rate mortgages could cost more."
         }
       ]
     },
@@ -221,10 +218,10 @@
       "type": "end",
       "lines": [
         {
-          "text": "Tonight, the Daily Recap."
+          "text": "Will inflation fall or rise at 11? Tell me in the comments."
         },
         {
-          "text": "Sources are in the caption."
+          "text": "Tonight, the Daily Recap."
         }
       ]
     }
@@ -260,5 +257,16 @@
     "total": 94,
     "note": ""
   },
-  "brand": "power-and-capital"
+  "brand": "power-and-capital",
+  "hook_technique": "domanda provocatoria",
+  "closing": "domanda",
+  "hook_review": {
+    "cattura": true,
+    "motivo_3s": true,
+    "specifico": true,
+    "curiosita": true,
+    "nulla_di_superfluo": true,
+    "fonti_verificate": true,
+    "finale": true
+  }
 }

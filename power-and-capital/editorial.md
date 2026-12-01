@@ -40,6 +40,28 @@ Deals: buyer, seller, value, financing, rationale, regulatory conditions, shareh
 CEO changes: what is officially confirmed, the company's position, documented context, governance, what is unknown.
 Geopolitics: the verified development, actors, economic dimension, impact on energy/trade/financial stability, what is uncertain.
 
+## Hook e struttura (mandatory for every video, from 1 December 2026)
+
+Matteo's rule: first capture attention, then tell the news. Every video opens with a hook; never with the news read flat.
+
+**Phase 1 — Hook (0–3 s).** The first sentence ends within about 3 seconds and gives a concrete reason to keep watching. No greeting, no page presentation, no generic intro ("Buongiorno", "Oggi parliamo di…", "Ecco le ultime notizie", "Ecco la giornata", "Ultim'ora", "Good morning", "Here are…"). Use at least one technique and declare it in `hook_technique`:
+- `frase ad effetto` — a strong, true statement that creates curiosity;
+- `domanda provocatoria` — a question the viewer wants answered;
+- `numero sorprendente` — a verified figure that makes people stop;
+- `rivelazione inaspettata` — a detail most people do not know;
+- `contrasto` — two facts that seem incompatible;
+- `conseguenza diretta` — why this touches the viewer's money, job or life.
+
+Build it for this story: analyse the news, find its most surprising or important detail, pick the technique that fits, write an original sentence. Never invent, exaggerate a number or promise what the video does not deliver: curiosity, not clickbait. Never reuse the previous video's technique (the QC checks it).
+
+**Phase 2 — Context (3–8 s):** what happened, who, where. **Phase 3 — Development (8–25 s):** the key facts, simple and fast. **Phase 4 — Value (25–35 s):** why it matters, consequences, what the viewer should know. **Phase 5 — Closing:** a memorable line, a pertinent question or an invitation to comment (`closing`: `frase`, `domanda` or `commento`), then the next appointment. Length follows the news: never stretch a video.
+
+**Writing.** Short, punchy sentences; natural journalistic voice; high pace without sounding artificial; no academic constructions; every sentence has a job (capture, inform, keep attention); change rhythm and add a relevant detail every few seconds.
+
+**On screen.** The opening scene is a `hook` graphic: the hook sentence appears word by word, in sync with the voice, with a punch-in camera; mark the key words with `*asterisks*` (numbers are highlighted automatically) — in the hook and in the subtitles they turn gold. Visual change at every scene (3–8 s). Real people's photos, logos and third-party footage are not used; images are maps, charts, documents and kinetic type.
+
+**Check before publishing** (`hook_review`, all must be true, otherwise rewrite and re-render): `cattura` (does the first sentence really grab attention?), `motivo_3s` (is there a concrete reason to keep watching within 3 s?), `specifico` (is the opening specific to this story?), `curiosita` (does the video keep curiosity high?), `nulla_di_superfluo` (no superfluous parts), `fonti_verificate` (verified facts, reliable sources), `finale` (does the ending leave something to the viewer?). The renderer's QC also blocks: no hook scene, first sentence ending after ~3.6 s, banned openers, missing or repeated technique, missing closing.
+
 ## Formats
 
 | Format | Use | Length |
@@ -102,7 +124,7 @@ Graphite `#16181C`, white `#F4F4F2`, gold only as a thin thread `#B8963E`, red `
 
 ## Package per video
 
-Headline · three hooks with the selected one · script with layers · voiceover · storyboard (the episode JSON) · on-screen text · subtitles · sound · caption · hashtags · CTA · sources · publication status. Caption ends with "Fonti: …" (principal sources, with links where practical) and "Non è consulenza finanziaria." for market topics. Hashtags: 3–5, Italian, specific (#economia #BCE #inflazione…), no generic spam.
+Hook technique and three hooks with the selected one · script with layers · voiceover · storyboard (the episode JSON) · on-screen text · subtitles · sound · caption · hashtags · CTA · sources · publication status. Caption ends with "Fonti: …" (principal sources, with links where practical) and "Non è consulenza finanziaria." for market topics. Hashtags: 3–5, Italian, specific (#economia #BCE #inflazione…), no generic spam.
 
 ## Corrections
 

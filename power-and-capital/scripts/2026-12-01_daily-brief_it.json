@@ -14,30 +14,26 @@
   ],
   "headline": "Oggi l'Europa misura la sua inflazione",
   "hooks": [
-    "Alle 11 esce il numero che la BCE aspetta da un mese.",
-    "Oggi l'Europa misura la sua inflazione: ecco perché conta.",
-    "Quattro cose da sapere prima di iniziare la giornata."
+    "Le rate dei mutui variabili saliranno ancora? Una parte della risposta arriva oggi alle 11.",
+    "4%: il doppio di quanto vorrebbe la BCE.",
+    "Alle 11 esce il numero che la BCE aspetta da un mese."
   ],
   "hook": 0,
   "scenes": [
     {
-      "layer": "fatti",
       "graphic": {
-        "type": "headline",
-        "kicker": "Cosa sapere stamattina",
-        "big": "Oggi l'Europa misura la sua inflazione.",
-        "sub": "Il dato che la BCE aspetta prima del 17 dicembre.",
+        "type": "hook",
         "src": [
           "radiocor_dec1",
-          "ecb_cal"
+          "ecb_mp261029"
         ]
       },
       "lines": [
         {
-          "text": "Buongiorno. Oggi alle 11 esce il numero più atteso della settimana:"
+          "text": "Le rate dei *mutui* variabili saliranno ancora?"
         },
         {
-          "text": "l'inflazione dell'area euro."
+          "text": "Una parte della risposta arriva oggi alle *11*."
         }
       ]
     },
@@ -56,10 +52,10 @@
       },
       "lines": [
         {
-          "text": "A ottobre era al 4%: il doppio dell'obiettivo della BCE, che è il 2%."
+          "text": "Alle 11 Eurostat pubblica l'inflazione dell'area euro."
         },
         {
-          "text": "Un anno prima era al 2,1%."
+          "text": "A ottobre era al 4%: il doppio dell'obiettivo della BCE."
         }
       ]
     },
@@ -213,7 +209,7 @@
           "text": "Se l'inflazione scende, la BCE potrebbe prendersi una pausa."
         },
         {
-          "text": "Se resta al 4% o sale, un nuovo rialzo diventa più probabile."
+          "text": "Se resta al 4% o sale, un nuovo rialzo diventa più probabile, e i mutui variabili potrebbero costare di più."
         }
       ]
     },
@@ -221,10 +217,10 @@
       "type": "end",
       "lines": [
         {
-          "text": "Stasera, il Daily Recap con tutto quello che è successo."
+          "text": "Secondo te alle 11 l'inflazione scende o sale? Scrivilo nei commenti."
         },
         {
-          "text": "Le fonti sono nella descrizione."
+          "text": "Stasera alle 20:30, il Daily Recap."
         }
       ]
     }
@@ -260,5 +256,16 @@
     "total": 93,
     "note": ""
   },
-  "brand": "power-and-capital"
+  "brand": "power-and-capital",
+  "hook_technique": "domanda provocatoria",
+  "closing": "domanda",
+  "hook_review": {
+    "cattura": true,
+    "motivo_3s": true,
+    "specifico": true,
+    "curiosita": true,
+    "nulla_di_superfluo": true,
+    "fonti_verificate": true,
+    "finale": true
+  }
 }

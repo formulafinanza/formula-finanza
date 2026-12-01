@@ -53,6 +53,10 @@ def speakable(text):
         if mult:
             return f"{number(m.group(2))} {MULT[mult]} di {cur}"
         return f"{number(m.group(2))} {cur}"
+    def clock(m):
+        h, mi = int(m.group(1)), int(m.group(2))
+        return _int(str(h)) + ("" if mi == 0 else " e " + _int(str(mi)))
+    t = re.sub(r"\b([01]?\d|2[0-3])[:.]([0-5]\d)\b(?!\s?%)", clock, t)
     t = re.sub(r"([€$])\s?(" + num + r")(?:\s?(mld|mln|bn|M)\b)?", money, t)
     # amounts followed by the currency word stay words: "2,5 miliardi di euro"
     t = re.sub(r"([+\-−]?)(" + num + r")\s?%", lambda m: f"{sign(m.group(1))}{number(m.group(2))} per cento", t)

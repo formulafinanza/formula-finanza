@@ -4,9 +4,9 @@
   "edition": "en",
   "show": "THE DAILY BRIEF",
   "risk": "low",
-  "duration": 54.6,
+  "duration": 59.33,
   "loudness": -14.97,
-  "true_peak": -2.25,
+  "true_peak": -2.19,
   "cover_offset_ms": 1200,
   "checks": [
     {
@@ -22,7 +22,7 @@
     {
       "name": "duration 45-90 s",
       "ok": true,
-      "detail": "54.6s"
+      "detail": "59.3s"
     },
     {
       "name": "audio track",
@@ -72,10 +72,45 @@
     {
       "name": "single language (en)",
       "ok": true,
-      "detail": "it=0 en=55"
+      "detail": "it=0 en=46"
     },
     {
       "name": "scenarios worded as uncertain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opens with a kinetic hook scene that cites a source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first sentence ends within ~3 s",
+      "ok": true,
+      "detail": "2.736 s"
+    },
+    {
+      "name": "no greeting, channel intro or generic opener",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hook technique declared",
+      "ok": true,
+      "detail": "domanda provocatoria"
+    },
+    {
+      "name": "opening technique differs from the previous video",
+      "ok": true,
+      "detail": "previous: contrasto"
+    },
+    {
+      "name": "closing: memorable line, question or call to comment",
+      "ok": true,
+      "detail": "domanda"
+    },
+    {
+      "name": "hook review passed (7 questions)",
       "ok": true,
       "detail": ""
     },
@@ -106,17 +141,24 @@
   "lines": [
     {
       "scene": 0,
-      "layer": "fatti",
-      "text": "Good morning. At 11:00 Central European Time, the euro area gets its most important number of the week:",
-      "spoken": "Good morning. At eleven, Central European Time, the euro area gets its most important number of the week:",
-      "sec": 6.19
+      "layer": null,
+      "text": "Will variable-rate mortgages get pricier again?",
+      "spoken": "Will variable-rate mortgages get pricier again?",
+      "sec": 2.64
     },
     {
       "scene": 0,
+      "layer": null,
+      "text": "Part of the answer lands today at 11:00.",
+      "spoken": "Part of the answer lands today at eleven.",
+      "sec": 2.32
+    },
+    {
+      "scene": 1,
       "layer": "fatti",
-      "text": "inflation.",
-      "spoken": "inflation.",
-      "sec": 1.03
+      "text": "At 11:00 CET, Eurostat publishes euro-area inflation.",
+      "spoken": "At eleven, Central European Time, Eurostat publishes euro area inflation.",
+      "sec": 4.91
     },
     {
       "scene": 1,
@@ -124,13 +166,6 @@
       "text": "In October it was 4%: double the ECB's 2% target.",
       "spoken": "In October it was four percent: double the ECB's two percent target.",
       "sec": 4.1
-    },
-    {
-      "scene": 1,
-      "layer": "fatti",
-      "text": "A year earlier, it was 2.1%.",
-      "spoken": "A year earlier, it was two point one percent.",
-      "sec": 2.42
     },
     {
       "scene": 2,
@@ -198,9 +233,16 @@
     {
       "scene": 6,
       "layer": "scenari",
-      "text": "If it holds or rises, a December hike becomes more likely.",
-      "spoken": "If it holds or rises, a December hike becomes more likely.",
-      "sec": 3.56
+      "text": "If it holds or rises, a December hike becomes more likely, and variable-rate mortgages could cost more.",
+      "spoken": "If it holds or rises, a December hike becomes more likely, and variable-rate mortgages could cost more.",
+      "sec": 6.2
+    },
+    {
+      "scene": 7,
+      "layer": null,
+      "text": "Will inflation fall or rise at 11? Tell me in the comments.",
+      "spoken": "Will inflation fall or rise at eleven? Tell me in the comments.",
+      "sec": 3.65
     },
     {
       "scene": 7,
@@ -208,13 +250,6 @@
       "text": "Tonight, the Daily Recap.",
       "spoken": "Tonight, the Daily Recap.",
       "sec": 1.51
-    },
-    {
-      "scene": 7,
-      "layer": null,
-      "text": "Sources are in the caption.",
-      "spoken": "Sources are in the caption.",
-      "sec": 1.52
     }
   ]
 }

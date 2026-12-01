@@ -88,23 +88,42 @@ def esc(s):
 # ---------------------------------------------------------------- timeline
 def build_timeline(ep, voice):
     lang = ep["edition"]
+    hooked = (ep["scenes"][0].get("graphic") or {}).get("type") == "hook"
     scenes, vtrack, subs, events = [], [], [], [("sting_alert" if ep.get("breaking") else "sting_open", 0.0)]
+    if hooked:
+        events.append(("impact", 0.02))
     t = 0.0
     for si, sc in enumerate(ep["scenes"]):
         start = t
-        lt = LEAD if si else 0.35
+        lt = LEAD if si else (0.1 if hooked else 0.35)
         lines = []
+        is_hook = (sc.get("graphic") or {}).get("type") == "hook"
+        hook_words = []
         for ln in sc.get("lines", []):
             ln = {"text": ln} if isinstance(ln, str) else ln
-            spoken = ln.get("say") or speakable(ln["text"], lang)
+            raw = ln["text"]
+            toks = raw.split()
+            keys = {i for i, tk in enumerate(toks) if "*" in tk}
+            clean = " ".join(tk.replace("*", "") for tk in toks)
+            spoken = ln.get("say") or speakable(clean, lang)
             v = ln.get("voice", sc.get("voice", ep["voice"]))
             sig = voice.say(spoken, v, speed=ln.get("speed", sc.get("speed", ep.get("speed", 1.0))))
             d = len(sig) / audio.SR
             ls = start + lt
             vtrack.append((ls, sig))
-            lines.append(dict(start=round(ls, 3), end=round(ls + d, 3), text=ln["text"], spoken=spoken, dur=round(d, 2)))
-            for ws in word_times(chunk_words(ln["text"], max_chars=22, max_words=4), ls, d):
-                subs.append(dict(start=ws[0]["s"], end=ws[-1]["e"], label="", words=ws))
+            lines.append(dict(start=round(ls, 3), end=round(ls + d, 3), text=clean, spoken=spoken, dur=round(d, 2)))
+            idx = 0
+            for ws in word_times(chunk_words(clean, max_chars=22, max_words=4), ls, d):
+                for w in ws:
+                    if idx in keys or re.search(r"\d", w["w"]):
+                        w["k"] = 1
+                    idx += 1
+                if is_hook:
+                    if hook_words and ws is not None and idx - len(ws) == 0:
+                        ws[0]["br"] = 1          # each hook sentence starts on its own line
+                    hook_words.extend(ws)
+                else:
+                    subs.append(dict(start=ws[0]["s"], end=ws[-1]["e"], label="", words=ws))
             lt += d + GAP
         dur = max(lt - GAP + TAIL + sc.get("hold", 0), sc.get("min_sec", 0), 3.2 if sc.get("type") == "end" else 1.8)
         end = start + dur
@@ -112,6 +131,9 @@ def build_timeline(ep, voice):
         if g:
             g = dict(g)
             g.setdefault("at", 0.25)
+            if is_hook:
+                g["at"] = 0.0
+                g["words"] = hook_words
             ty = g["type"]
             if ty == "stat":
                 events.append(("ding", start + g["at"] + g.get("dur", 1.2)))
@@ -131,7 +153,8 @@ def build_timeline(ep, voice):
         if sc.get("type") == "end":
             events.append(("sting_end", start + 0.15))
         scenes.append(dict(i=si, start=round(start, 3), end=round(end, 3), layer=sc.get("layer"), chapter=sc.get("chapter"),
-                           graphic=g, type=sc.get("type", "story"), lines=lines, camera=sc.get("camera", "push")))
+                           graphic=g, type=sc.get("type", "story"), lines=lines,
+                           camera=sc.get("camera", "punch" if is_hook else "push")))
         t = end
     return dict(total=round(t, 3), scenes=scenes, subs=subs), vtrack, events
 
@@ -159,6 +182,11 @@ def graphic_html(g, si, research, lang):
     src = src_line(g, research, lang)
     head = f'<div class="g-title">{esc(g["title"])}</div>' if g.get("title") else ""
     tone = C["red"] if g.get("tone") == "red" else C["white"]
+    if t == "hook":
+        k = f'<div class="hk-k">{esc(g["kicker"])}</div>' if g.get("kicker") else ""
+        words = "".join(("<br>" if w.get("br") else "") + f'<span class="hw{" key" if w.get("k") else ""}" data-i="{i}">{esc(w["w"])}</span> '
+                        for i, w in enumerate(g.get("words", [])))
+        return f'<div class="gfx g-hook" data-g="{si}">{k}<div class="hk-t">{words}</div>{src}</div>'
     if t == "headline":
         k = f'<div class="hl-k">{esc(g["kicker"])}</div>' if g.get("kicker") else ""
         sub = f'<div class="hl-s">{esc(g["sub"])}</div>' if g.get("sub") else ""
@@ -238,6 +266,9 @@ html,body{width:${W}px;height:${H}px;background:$graphite;overflow:hidden}
 .g-title{font-family:'Source Serif 4';font-weight:560;font-size:58px;line-height:1.12;margin-bottom:30px;color:$white}
 .src{margin-top:30px;font-size:28px;color:$muted;font-weight:500;line-height:1.3}
 .g-hl{top:360px}
+.hk-k{font-family:Plex;font-weight:600;font-size:34px;color:$accent_l;letter-spacing:1px;margin-bottom:24px}
+.hk-t{font-family:'Source Serif 4';font-weight:660;font-size:118px;line-height:1.04;letter-spacing:-1.5px;color:$white}
+.hk-t .hw{display:inline-block;opacity:0} .hk-t .key{color:$accent_l}
 .hl-k{font-family:Plex;font-weight:600;font-size:34px;color:$accent_l;letter-spacing:1px;margin-bottom:22px}
 .hl-b{font-family:'Source Serif 4';font-weight:640;font-size:118px;line-height:1.02;letter-spacing:-1.5px;color:$white}
 .hl-rule{height:4px;width:0;background:$accent;margin:34px 0 26px}
@@ -289,7 +320,7 @@ html,body{width:${W}px;height:${H}px;background:$graphite;overflow:hidden}
 .ec-cta{display:inline-block;margin-top:40px;font-weight:600;font-size:36px;border:3px solid $white;padding:16px 36px}
 #sub{position:absolute;left:70px;right:140px;top:1232px;text-align:left}
 #subtxt{font-family:Plex;font-weight:700;font-size:70px;line-height:1.08;color:$white;text-shadow:0 4px 18px rgba(0,0,0,.85),0 0 3px #000}
-#subtxt .w{opacity:.9} #subtxt .on{color:$accent_l;opacity:1}
+#subtxt .w{opacity:.92} #subtxt .key{color:$accent_l} #subtxt .on{opacity:1;text-decoration:underline;text-decoration-color:$accent;text-decoration-thickness:7px;text-underline-offset:12px}
 #grain{position:absolute;inset:-64px;background-image:url($noise);opacity:.04;mix-blend-mode:overlay}
 #fade{position:absolute;inset:0;background:#000;opacity:0}
 """)
@@ -303,8 +334,12 @@ function fmt(v, dec){ let s = Math.abs(v).toFixed(dec); let [a,b] = s.split('.')
   a = a.replace(/\B(?=(\d{3})+(?!\d))/g,','); return (v<0?'−':'')+a+(b?'.'+b:''); }
 const scenesEl = TL.scenes.map(s => document.getElementById('s'+s.i));
 const subTxt = document.getElementById('subtxt'); let lastSub = -1;
-function fitHeadlines(){ document.querySelectorAll('.hl-b').forEach(e=>{ let fs = 104; while (e.scrollHeight > 600 && fs > 64){ fs -= 4; e.style.fontSize = fs+'px'; } }); }
+function fitHeadlines(){ document.querySelectorAll('.hl-b').forEach(e=>{ let fs = 104; while (e.scrollHeight > 600 && fs > 64){ fs -= 4; e.style.fontSize = fs+'px'; } });
+  document.querySelectorAll('.hk-t').forEach(e=>{ let fs = 118; while (e.scrollHeight > 640 && fs > 64){ fs -= 4; e.style.fontSize = fs+'px'; } }); }
+function fitIn(el, b, room){ el.querySelectorAll('.hl-b').forEach(e=>{ let fs = parseFloat(getComputedStyle(e).fontSize); while ((e.scrollHeight > 600 || b.offsetHeight > room) && fs > 64){ fs -= 4; e.style.fontSize = fs+'px'; } });
+  el.querySelectorAll('.hk-t').forEach(e=>{ let fs = parseFloat(getComputedStyle(e).fontSize); while ((e.scrollHeight > 640 || b.offsetHeight > room) && fs > 64){ fs -= 4; e.style.fontSize = fs+'px'; } }); }
 function place(el){ if (el.dataset.placed) return; const b = el.querySelector('.gfx') || el.querySelector('.endcard'); if (!b) return;
+  fitIn(el, b, 1180 - 372 - 16);
   const top0 = 372, bottom = 1180, h = b.offsetHeight; const top = top0 + Math.max(0, (bottom - top0 - h) * 0.42);
   b.style.top = top + 'px'; const ly = el.querySelector('.layer'); if (ly) ly.style.top = (top - 58) + 'px'; el.dataset.placed = 1; }
 function setTime(t){
@@ -314,7 +349,7 @@ function setTime(t){
   const lt = t - s.start, dur = s.end - s.start, p = lt/dur;
   // background drift and gentle push on content
   document.getElementById('bg').style.transform = `translateX(${-t*2.2}px) scale(${1+.0006*t})`;
-  const push = s.camera==='still' ? 1 : 1 + .025*easeIO(p);
+  const push = s.camera==='still' ? 1 : (s.camera==='punch' ? 1.07 - .07*ease(lt/.4) + .015*easeIO(p) : 1 + .025*easeIO(p));
   el.style.transform = `scale(${push})`; el.style.transformOrigin = '30% 35%';
   const q0 = ease(lt/.35); el.style.opacity = si===0 ? 1 : .25 + .75*q0;
   // chapter strip
@@ -326,6 +361,9 @@ function setTime(t){
   if (g && ge){
     const gl = lt - g.at, inq = ease(gl/.4);
     ge.style.opacity = inq; ge.style.transform = `translateY(${(1-inq)*36}px)`;
+    if (g.type==='hook'){ ge.style.opacity = 1; ge.style.transform = 'none';
+      ge.querySelectorAll('.hw').forEach(sp=>{ const w = g.words[+sp.dataset.i]; const q = ease((t - w.s + .06)/.14);
+        sp.style.opacity = q; sp.style.transform = `translateY(${(1-q)*22}px)`; }); }
     if (g.type==='headline'){ const r = ge.querySelector('.hl-rule'); r.style.width = (easeIO((gl-.25)/.6)*240)+'px';
       const sb = ge.querySelector('.hl-s'); if (sb) sb.style.opacity = ease((gl-.55)/.4); }
     if (g.type==='stat'){ const n = ge.querySelector('.st-n'); const q = easeIO((gl-.1)/(g.dur||1.2));
@@ -347,7 +385,7 @@ function setTime(t){
   const ec = el.querySelector('.endcard'); if (ec){ const q = ease((lt-.1)/.5); ec.style.opacity = q; ec.style.transform = `translateY(${(1-q)*24}px)`; }
   let k = -1; for (let i=0;i<TL.subs.length;i++){ const sb = TL.subs[i]; if (t >= sb.start-.04 && t < sb.end+.12){ k = i; } }
   if (k!==lastSub){ lastSub = k; if (k<0){ subTxt.innerHTML=''; }
-    else { const sb = TL.subs[k]; subTxt.innerHTML = sb.words.map((w,i)=>`<span class="w">${w.w}</span>`).join(' '); } }
+    else { const sb = TL.subs[k]; subTxt.innerHTML = sb.words.map((w,i)=>`<span class="w${w.k?' key':''}">${w.w}</span>`).join(' '); } }
   if (k>=0){ const sb = TL.subs[k]; subTxt.querySelectorAll('.w').forEach((sp,i)=>{ const w = sb.words[i]; sp.classList.toggle('on', t>=w.s-.03 && t<w.e+.05); }); }
   document.getElementById('grain').style.backgroundPosition = `${(Math.floor(t*10)*73)%256}px ${(Math.floor(t*10)*151)%256}px`;
   const endFade = TL.total - t; document.getElementById('fade').style.opacity = endFade < .35 ? (1-endFade/.35)*.9 : 0;
@@ -474,6 +512,46 @@ def editorial_checks(ep, research, tl):
     unhedged = [f"scene {i}" for i, sc in enumerate(ep["scenes"]) if sc.get("layer") == "scenari" and not re.search(
         hedge, " ".join((l if isinstance(l, str) else l["text"]) for l in sc.get("lines", [])).lower() + " " + json.dumps(sc.get("graphic") or {}, ensure_ascii=False).lower())]
     checks.append(("scenarios worded as uncertain", not unhedged, "; ".join(unhedged)))
+    # hook and structure (editorial.md, "Hook e struttura")
+    first = ep["scenes"][0]
+    fg = first.get("graphic") or {}
+    checks.append(("opens with a kinetic hook scene that cites a source", fg.get("type") == "hook" and bool(fg.get("src")), ""))
+    l0 = tl["scenes"][0]["lines"][0] if tl["scenes"][0]["lines"] else None
+    checks.append(("first sentence ends within ~3 s", bool(l0) and l0["end"] <= 3.6, f'{l0["end"] if l0 else "-"} s'))
+    banned = {"it": ["buongiorno", "buonasera", "ciao", "benvenut", "oggi parliamo", "ecco le ultime notizie", "ecco la giornata",
+                     "in questo video", "ultim'ora", "le notizie di oggi"],
+              "en": ["good morning", "good evening", "hello", "hi everyone", "welcome", "today we", "here are", "here's",
+                     "in this video", "breaking from", "breaking news", "today's news"]}[lang]
+    opening = " ".join(l["text"] for l in tl["scenes"][0]["lines"]).lower()
+    hit = [b for b in banned if opening.startswith(b) or (" " + b) in (" " + opening)]
+    checks.append(("no greeting, channel intro or generic opener", not hit, ", ".join(hit)))
+    techniques = {"frase ad effetto", "domanda provocatoria", "numero sorprendente", "rivelazione inaspettata", "contrasto", "conseguenza diretta"}
+    tech = ep.get("hook_technique")
+    checks.append(("hook technique declared", tech in techniques, str(tech)))
+    order = {"THE DAILY BRIEF": 1, "BREAKING NOW": 2, "THE DAILY RECAP": 3}
+    me = (ep["date"], order.get(ep["show"], 9))
+    prev = None
+    sd = os.path.join(PC, "scripts")
+    for f in os.listdir(sd):
+        try:
+            o = json.load(open(os.path.join(sd, f)))
+        except Exception:
+            continue
+        if o.get("edition") != lang or not o.get("hook_technique"):
+            continue
+        k = (o.get("date", ""), order.get(o.get("show"), 9))
+        if k < me and (prev is None or k > prev[0]):
+            prev = (k, o["hook_technique"])
+    checks.append(("opening technique differs from the previous video", prev is None or prev[1] != tech, f"previous: {prev[1] if prev else '-'}"))
+    end = [sc for sc in ep["scenes"] if sc.get("type") == "end"]
+    end_text = " ".join((l if isinstance(l, str) else l["text"]) for sc in end for l in sc.get("lines", []))
+    clo = ep.get("closing")
+    checks.append(("closing: memorable line, question or call to comment", clo in ("frase", "domanda", "commento") and bool(end_text)
+                   and (clo != "domanda" or "?" in end_text), str(clo)))
+    review = ep.get("hook_review") or {}
+    keys = ["cattura", "motivo_3s", "specifico", "curiosita", "nulla_di_superfluo", "fonti_verificate", "finale"]
+    missing_r = [k for k in keys if review.get(k) is not True]
+    checks.append(("hook review passed (7 questions)", not missing_r, ", ".join(missing_r)))
     # no Money Behind universe
     mb = json.load(open(os.path.join(REPO, "universe", "characters.json")))
     names = set()

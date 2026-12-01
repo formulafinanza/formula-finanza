@@ -4,9 +4,9 @@
   "edition": "it",
   "show": "THE DAILY BRIEF",
   "risk": "low",
-  "duration": 56.93,
-  "loudness": -14.58,
-  "true_peak": -2.43,
+  "duration": 60.07,
+  "loudness": -14.53,
+  "true_peak": -2.22,
   "cover_offset_ms": 1200,
   "checks": [
     {
@@ -22,7 +22,7 @@
     {
       "name": "duration 45-90 s",
       "ok": true,
-      "detail": "56.9s"
+      "detail": "60.1s"
     },
     {
       "name": "audio track",
@@ -32,12 +32,12 @@
     {
       "name": "loudness -16..-12 LUFS",
       "ok": true,
-      "detail": "-14.6 LUFS"
+      "detail": "-14.5 LUFS"
     },
     {
       "name": "true peak < -1 dB",
       "ok": true,
-      "detail": "-2.4 dBTP"
+      "detail": "-2.2 dBTP"
     },
     {
       "name": "every line voiced",
@@ -72,10 +72,45 @@
     {
       "name": "single language (it)",
       "ok": true,
-      "detail": "it=69 en=6"
+      "detail": "it=58 en=6"
     },
     {
       "name": "scenarios worded as uncertain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opens with a kinetic hook scene that cites a source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first sentence ends within ~3 s",
+      "ok": true,
+      "detail": "2.612 s"
+    },
+    {
+      "name": "no greeting, channel intro or generic opener",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hook technique declared",
+      "ok": true,
+      "detail": "domanda provocatoria"
+    },
+    {
+      "name": "opening technique differs from the previous video",
+      "ok": true,
+      "detail": "previous: contrasto"
+    },
+    {
+      "name": "closing: memorable line, question or call to comment",
+      "ok": true,
+      "detail": "domanda"
+    },
+    {
+      "name": "hook review passed (7 questions)",
       "ok": true,
       "detail": ""
     },
@@ -106,31 +141,31 @@
   "lines": [
     {
       "scene": 0,
-      "layer": "fatti",
-      "text": "Buongiorno. Oggi alle 11 esce il numero più atteso della settimana:",
-      "spoken": "Buongiorno. Oggi alle undici esce il numero più atteso della settimana:",
-      "sec": 3.73
+      "layer": null,
+      "text": "Le rate dei mutui variabili saliranno ancora?",
+      "spoken": "Le rate dei mutui variabili saliranno ancora?",
+      "sec": 2.51
     },
     {
       "scene": 0,
-      "layer": "fatti",
-      "text": "l'inflazione dell'area euro.",
-      "spoken": "l'inflazione dell'area euro.",
-      "sec": 1.82
+      "layer": null,
+      "text": "Una parte della risposta arriva oggi alle 11.",
+      "spoken": "Una parte della risposta arriva oggi alle undici.",
+      "sec": 2.8
     },
     {
       "scene": 1,
       "layer": "fatti",
-      "text": "A ottobre era al 4%: il doppio dell'obiettivo della BCE, che è il 2%.",
-      "spoken": "A ottobre era al quattro per cento: il doppio dell'obiettivo della Bi Ci E, che è il due per cento.",
-      "sec": 4.78
+      "text": "Alle 11 Eurostat pubblica l'inflazione dell'area euro.",
+      "spoken": "Alle undici Eurostat pubblica l'inflazione dell'area euro.",
+      "sec": 3.19
     },
     {
       "scene": 1,
       "layer": "fatti",
-      "text": "Un anno prima era al 2,1%.",
-      "spoken": "Un anno prima era al due virgola uno per cento.",
-      "sec": 2.46
+      "text": "A ottobre era al 4%: il doppio dell'obiettivo della BCE.",
+      "spoken": "A ottobre era al quattro per cento: il doppio dell'obiettivo della Bi Ci E.",
+      "sec": 3.71
     },
     {
       "scene": 2,
@@ -198,23 +233,23 @@
     {
       "scene": 6,
       "layer": "scenari",
-      "text": "Se resta al 4% o sale, un nuovo rialzo diventa più probabile.",
-      "spoken": "Se resta al quattro per cento o sale, un nuovo rialzo diventa più probabile.",
-      "sec": 3.84
+      "text": "Se resta al 4% o sale, un nuovo rialzo diventa più probabile, e i mutui variabili potrebbero costare di più.",
+      "spoken": "Se resta al quattro per cento o sale, un nuovo rialzo diventa più probabile, e i mutui variabili potrebbero costare di più.",
+      "sec": 6.29
     },
     {
       "scene": 7,
       "layer": null,
-      "text": "Stasera, il Daily Recap con tutto quello che è successo.",
-      "spoken": "Stasera, il Daily Recap con tutto quello che è successo.",
-      "sec": 2.9
+      "text": "Secondo te alle 11 l'inflazione scende o sale? Scrivilo nei commenti.",
+      "spoken": "Secondo te alle undici l'inflazione scende o sale? Scrivilo nei commenti.",
+      "sec": 3.83
     },
     {
       "scene": 7,
       "layer": null,
-      "text": "Le fonti sono nella descrizione.",
-      "spoken": "Le fonti sono nella descrizione.",
-      "sec": 1.91
+      "text": "Stasera alle 20:30, il Daily Recap.",
+      "spoken": "Stasera alle venti e trenta, il Daily Recap.",
+      "sec": 2.49
     }
   ]
 }
