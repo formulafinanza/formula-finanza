@@ -1,6 +1,6 @@
 # POWER & CAPITAL — daily programme
 
-Status: **not active.** The scheduled tasks below are written and tested by hand on the examples in `scripts/`, but they are created only after Matteo approves the test videos and connects the Italia TikTok account to Buffer. Money Behind's tasks (daily 13:43, weekly Monday 09:31) are not touched.
+Status: **active from 2 December 2026** (approved by Matteo on 1 December). Italian edition on TikTok @powerandcapital.it (Buffer channel `6b0ef7de8541f09ecb0ba85d`). Voices: Daily Brief and Breaking `if_sara` / `bf_isabella`, Daily Recap `im_nicola` / `bm_daniel`. Week 1 (2–8 December): only low-risk stories publish automatically. Money Behind's tasks (daily 13:43, weekly Monday 09:31) are not touched.
 
 | Slot | Task runs (Europe/Rome) | Goes out | What it is |
 | --- | --- | --- | --- |

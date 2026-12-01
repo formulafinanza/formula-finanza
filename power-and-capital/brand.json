@@ -77,5 +77,23 @@
     "breaking": {
       "rule": "only exceptional, verified events with a concrete reason not to wait for the recap; high-risk ones go to draft for Matteo"
     }
+  },
+  "voices_by_show": {
+    "THE DAILY BRIEF": {
+      "it": "if_sara",
+      "en": "bf_isabella"
+    },
+    "BREAKING NOW": {
+      "it": "if_sara",
+      "en": "bf_isabella"
+    },
+    "THE DAILY RECAP": {
+      "it": "im_nicola",
+      "en": "bm_daniel"
+    }
+  },
+  "launch": {
+    "first_publication": "2026-12-02 07:45 (THE DAILY BRIEF)",
+    "week_1": "2026-12-02 → 2026-12-08: only low-risk stories publish automatically; medium and high go to Buffer drafts"
   }
 }
