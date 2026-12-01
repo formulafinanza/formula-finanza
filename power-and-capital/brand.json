@@ -23,13 +23,12 @@
           "buffer_channel_id": "6b0ef7de8541f09ecb0ba85d",
           "name": "powerandcapital.it",
           "status": "collegato il 1 dicembre 2026"
-        }
-      ],
-      "destinations_pending": [
+        },
         {
           "service": "instagram",
-          "name": "powerandcapital.it",
-          "status": "da collegare al Buffer principale al posto dell'Instagram di Money Behind (decisione di Matteo, 1 dicembre 2026)"
+          "buffer_channel_id": "6b0f51558541f09ecb117d48",
+          "name": "powerandcapital_it",
+          "status": "collegato il 2 dicembre 2026 al posto dell'Instagram di Money Behind (decisione di Matteo)"
         }
       ]
     },
