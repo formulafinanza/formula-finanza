@@ -17,12 +17,21 @@
       ],
       "publish_time": "07:45 (Daily Brief) e 20:30 (Daily Recap)",
       "timezone": "Europe/Rome",
-      "destination": {
-        "service": "tiktok",
-        "buffer_channel_id": "6b0ef7de8541f09ecb0ba85d",
-        "buffer_name": "powerandcapital.it",
-        "status": "collegato al Buffer principale (My organization) il 1 dicembre 2026 come @powerandcapital.it; pubblicazione automatica non ancora attiva"
-      }
+      "destinations": [
+        {
+          "service": "tiktok",
+          "buffer_channel_id": "6b0ef7de8541f09ecb0ba85d",
+          "name": "powerandcapital.it",
+          "status": "collegato il 1 dicembre 2026"
+        }
+      ],
+      "destinations_pending": [
+        {
+          "service": "instagram",
+          "name": "powerandcapital.it",
+          "status": "da collegare al Buffer principale al posto dell'Instagram di Money Behind (decisione di Matteo, 1 dicembre 2026)"
+        }
+      ]
     },
     "en": {
       "name": "POWER & CAPITAL Global",
@@ -32,8 +41,8 @@
         "bm_daniel",
         "bf_isabella"
       ],
-      "destination": null,
-      "status": "prodotta e archiviata in GitHub, non pubblicata: nessun canale Buffer libero (strategia del 1 dicembre 2026)"
+      "status": "prodotta e archiviata in GitHub, non pubblicata: nessun canale Buffer libero (strategia del 1 dicembre 2026)",
+      "destinations": []
     }
   },
   "money_behind_channel_ids": [

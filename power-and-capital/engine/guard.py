@@ -2,6 +2,8 @@
 
     python3 power-and-capital/engine/guard.py SCRIPT.json QC.json CHANNEL_ID [--draft]
 
+Run it once per destination channel listed in brand.json editions.<edition>.destinations.
+
 Exits 0 and prints PUBLISH or DRAFT when the post may go out; exits 1 with the reasons otherwise.
 It never contacts Buffer: the scheduled task runs it, then calls Buffer only if it passes.
 """
@@ -16,13 +18,13 @@ def check(script_path, qc_path, channel_id, want_draft=False):
     qc = json.load(open(qc_path))
     errors = []
     edition = brand["editions"].get(ep["edition"], {})
-    dest = edition.get("destination") or {}
+    allowed = [d["buffer_channel_id"] for d in edition.get("destinations", []) if d.get("buffer_channel_id")]
     if channel_id in brand["money_behind_channel_ids"]:
         errors.append("channel belongs to MONEY BEHIND")
-    if not dest.get("buffer_channel_id"):
+    if not allowed:
         errors.append(f"edition {ep['edition']} has no Buffer channel configured")
-    elif channel_id != dest["buffer_channel_id"]:
-        errors.append(f"channel {channel_id} is not the {ep['edition']} channel")
+    elif channel_id not in allowed:
+        errors.append(f"channel {channel_id} is not a {ep['edition']} channel")
     if qc.get("brand") != "power-and-capital" or qc.get("edition") != ep["edition"]:
         errors.append("QC report belongs to another brand or edition")
     if not qc.get("passed"):
@@ -34,7 +36,8 @@ def check(script_path, qc_path, channel_id, want_draft=False):
     log = os.path.join(PC, "log.csv")
     if os.path.exists(log):
         for row in csv.DictReader(open(log)):
-            if row.get("date") == ep["date"] and row.get("edition") == ep["edition"] and row.get("show") == ep["show"] and row.get("status") == "published":
+            if (row.get("date") == ep["date"] and row.get("edition") == ep["edition"] and row.get("show") == ep["show"]
+                    and row.get("status") == "published" and row.get("channel") == channel_id):
                 errors.append(f"{ep['show']} already published today for {ep['edition']}")
     if errors:
         return False, errors
