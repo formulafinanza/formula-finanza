@@ -4,9 +4,9 @@
   "edition": "en",
   "show": "THE DAILY RECAP",
   "risk": "low",
-  "duration": 64.6,
-  "loudness": -15.43,
-  "true_peak": -2.41,
+  "duration": 62.17,
+  "loudness": -14.74,
+  "true_peak": -1.79,
   "cover_offset_ms": 1200,
   "checks": [
     {
@@ -22,7 +22,7 @@
     {
       "name": "duration 55-95 s",
       "ok": true,
-      "detail": "64.6s"
+      "detail": "62.2s"
     },
     {
       "name": "audio track",
@@ -32,12 +32,12 @@
     {
       "name": "loudness -16..-12 LUFS",
       "ok": true,
-      "detail": "-15.4 LUFS"
+      "detail": "-14.7 LUFS"
     },
     {
       "name": "true peak < -1 dB",
       "ok": true,
-      "detail": "-2.4 dBTP"
+      "detail": "-1.8 dBTP"
     },
     {
       "name": "every line voiced",
@@ -87,7 +87,7 @@
     {
       "name": "first sentence ends within ~3 s",
       "ok": true,
-      "detail": "2.992 s"
+      "detail": "2.64 s"
     },
     {
       "name": "no greeting, channel intro or generic opener",
@@ -144,119 +144,119 @@
       "layer": null,
       "text": "Oil just lost almost 21% in a month.",
       "spoken": "Oil just lost almost twenty-one percent in a month.",
-      "sec": 2.89
+      "sec": 2.54
     },
     {
       "scene": 0,
       "layer": null,
       "text": "So why are Europe's energy bills still climbing?",
       "spoken": "So why are Europe's energy bills still climbing?",
-      "sec": 2.57
+      "sec": 2.33
     },
     {
       "scene": 1,
       "layer": "fatti",
       "text": "Crude's worst month since March 2020.",
       "spoken": "Crude's worst month since March twenty twenty.",
-      "sec": 2.58
+      "sec": 2.4
     },
     {
       "scene": 1,
       "layer": "fatti",
       "text": "Forecasters, including the International Energy Agency, see a supply surplus ahead.",
       "spoken": "Forecasters, including the International Energy Agency, see a supply surplus ahead.",
-      "sec": 4.85
+      "sec": 4.62
     },
     {
       "scene": 2,
       "layer": "fatti",
       "text": "Second, Wall Street. Tech led a rebound, with the Nasdaq up more than 1%.",
       "spoken": "Second, Wall Street. Tech led a rebound, with the Nasdaq up more than one percent.",
-      "sec": 4.38
+      "sec": 4.17
     },
     {
       "scene": 2,
       "layer": "fatti",
       "text": "But November still ended in the red: the Nasdaq lost 3.8%.",
       "spoken": "But November still ended in the red: the Nasdaq lost three point eight percent.",
-      "sec": 4.23
+      "sec": 3.89
     },
     {
       "scene": 3,
       "layer": "fatti",
       "text": "Third, Italy. Inflation held at 5.5% in November, according to Istat.",
       "spoken": "Third, Italy. Inflation held at five point five percent in November, according to Istat.",
-      "sec": 5.13
+      "sec": 5.16
     },
     {
       "scene": 3,
       "layer": "fatti",
       "text": "Energy prices are up 32% on a year ago.",
       "spoken": "Energy prices are up thirty-two percent on a year ago.",
-      "sec": 3.23
+      "sec": 2.95
     },
     {
       "scene": 4,
       "layer": "analisi",
       "text": "Why the gap? Household tariffs and contracts reset with a delay.",
       "spoken": "Why the gap? Household tariffs and contracts reset with a delay.",
-      "sec": 3.5
+      "sec": 3.2
     },
     {
       "scene": 4,
       "layer": "analisi",
       "text": "And power and gas bills follow gas prices, not just crude.",
       "spoken": "And power and gas bills follow gas prices, not just crude.",
-      "sec": 3.38
+      "sec": 3.22
     },
     {
       "scene": 5,
       "layer": "fatti",
       "text": "Fourth, what's next. Tomorrow at 11:00 Central European Time, Eurostat publishes euro-area inflation.",
       "spoken": "Fourth, what's next. Tomorrow at eleven, Central European Time, Eurostat publishes euro area inflation.",
-      "sec": 6.35
+      "sec": 6.18
     },
     {
       "scene": 5,
       "layer": "fatti",
       "text": "In October it was 4%.",
       "spoken": "In October it was four percent.",
-      "sec": 1.96
+      "sec": 1.71
     },
     {
       "scene": 6,
       "layer": "scenari",
       "text": "The ECB meets on December 17.",
       "spoken": "The E C B meets on December seventeenth.",
-      "sec": 2.77
+      "sec": 2.28
     },
     {
       "scene": 6,
       "layer": "scenari",
       "text": "If inflation stays near 4%, pressure for another hike could build.",
       "spoken": "If inflation stays near four percent, pressure for another hike could build.",
-      "sec": 4.13
+      "sec": 3.76
     },
     {
       "scene": 6,
       "layer": "scenari",
       "text": "If it eases, the bank could hold.",
       "spoken": "If it eases, the bank could hold.",
-      "sec": 2.0
+      "sec": 1.77
     },
     {
       "scene": 7,
       "layer": null,
       "text": "Have your bills come down yet? Tell me in the comments.",
       "spoken": "Have your bills come down yet? Tell me in the comments.",
-      "sec": 2.63
+      "sec": 2.45
     },
     {
       "scene": 7,
       "layer": null,
       "text": "Tomorrow morning, the Daily Brief.",
       "spoken": "Tomorrow morning, the Daily Brief.",
-      "sec": 2.08
+      "sec": 1.72
     }
   ]
 }

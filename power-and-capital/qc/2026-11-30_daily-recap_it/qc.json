@@ -4,9 +4,9 @@
   "edition": "it",
   "show": "THE DAILY RECAP",
   "risk": "low",
-  "duration": 84.63,
-  "loudness": -15.2,
-  "true_peak": -2.11,
+  "duration": 89.23,
+  "loudness": -15.43,
+  "true_peak": -2.12,
   "cover_offset_ms": 1200,
   "checks": [
     {
@@ -22,7 +22,7 @@
     {
       "name": "duration 60-95 s",
       "ok": true,
-      "detail": "84.6s"
+      "detail": "89.2s"
     },
     {
       "name": "audio track",
@@ -32,7 +32,7 @@
     {
       "name": "loudness -16..-12 LUFS",
       "ok": true,
-      "detail": "-15.2 LUFS"
+      "detail": "-15.4 LUFS"
     },
     {
       "name": "true peak < -1 dB",
@@ -87,7 +87,7 @@
     {
       "name": "first sentence ends within ~3 s",
       "ok": true,
-      "detail": "2.744 s"
+      "detail": "2.62 s"
     },
     {
       "name": "no greeting, channel intro or generic opener",
@@ -144,154 +144,154 @@
       "layer": null,
       "text": "Il petrolio perde quasi il 21%.",
       "spoken": "Il petrolio perde quasi il ventuno per cento.",
-      "sec": 2.64
+      "sec": 2.52
     },
     {
       "scene": 0,
       "layer": null,
       "text": "Ma in Italia l'energia costa il 32% in più.",
       "spoken": "Ma in Italia l'energia costa il trentadue per cento in più.",
-      "sec": 3.4
+      "sec": 3.67
     },
     {
       "scene": 1,
       "layer": "fatti",
       "text": "Primo: per l'Istat l'inflazione di novembre è al 5,5%.",
       "spoken": "Primo: per l'Istat l'inflazione di novembre è al cinque virgola cinque per cento.",
-      "sec": 4.37
+      "sec": 4.29
     },
     {
       "scene": 1,
       "layer": "fatti",
       "text": "Ferma, come a ottobre.",
       "spoken": "Ferma, come a ottobre.",
-      "sec": 1.53
+      "sec": 1.39
     },
     {
       "scene": 2,
       "layer": "fatti",
       "text": "Il motivo è l'energia: più 32,4% in un anno.",
       "spoken": "Il motivo è l'energia: più trentadue virgola quattro per cento in un anno.",
-      "sec": 4.28
+      "sec": 4.45
     },
     {
       "scene": 2,
       "layer": "fatti",
       "text": "Quella a prezzo regolamentato, più 62,7%.",
       "spoken": "Quella a prezzo regolamentato, più sessantadue virgola sette per cento.",
-      "sec": 3.93
+      "sec": 4.16
     },
     {
       "scene": 3,
       "layer": "analisi",
       "text": "Tolti energia e cibo fresco, l'inflazione scende all'1,8%.",
       "spoken": "Tolti energia e cibo fresco, l'inflazione scende all'uno virgola otto per cento.",
-      "sec": 4.75
+      "sec": 4.74
     },
     {
       "scene": 3,
       "layer": "analisi",
       "text": "Il rincaro, per ora, resta concentrato sull'energia.",
       "spoken": "Il rincaro, per ora, resta concentrato sull'energia.",
-      "sec": 3.03
+      "sec": 3.32
     },
     {
       "scene": 4,
       "layer": "fatti",
       "text": "Secondo: il petrolio.",
       "spoken": "Secondo: il petrolio.",
-      "sec": 1.61
+      "sec": 1.4
     },
     {
       "scene": 4,
       "layer": "fatti",
       "text": "A novembre ha perso quasi il 21%.",
       "spoken": "A novembre ha perso quasi il ventuno per cento.",
-      "sec": 2.61
+      "sec": 2.71
     },
     {
       "scene": 5,
       "layer": "analisi",
       "text": "Perché le bollette non scendono? Tariffe e contratti si aggiornano in ritardo.",
       "spoken": "Perché le bollette non scendono? Tariffe e contratti si aggiornano in ritardo.",
-      "sec": 4.27
+      "sec": 4.37
     },
     {
       "scene": 5,
       "layer": "analisi",
       "text": "E luce e gas seguono soprattutto il prezzo del gas, non solo il greggio.",
       "spoken": "E luce e gas seguono soprattutto il prezzo del gas, non solo il greggio.",
-      "sec": 3.91
+      "sec": 4.21
     },
     {
       "scene": 6,
       "layer": "fatti",
       "text": "Terzo: Piazza Affari chiude quasi piatta, più 0,04%.",
       "spoken": "Terzo: Piazza Affari chiude quasi piatta, più zero virgola zero quattro per cento.",
-      "sec": 4.72
+      "sec": 4.83
     },
     {
       "scene": 6,
       "layer": "fatti",
       "text": "Corrono i titoli legati a chip e data center.",
       "spoken": "Corrono i titoli legati a chip e data center.",
-      "sec": 2.49
+      "sec": 2.7
     },
     {
       "scene": 7,
       "layer": "fatti",
       "text": "A Wall Street il Nasdaq sale di oltre l'1%, ma chiude novembre a meno 3,8%.",
       "spoken": "A Wall Street il Nasdaq sale di oltre l'uno per cento, ma chiude novembre a meno tre virgola otto per cento.",
-      "sec": 6.53
+      "sec": 6.79
     },
     {
       "scene": 8,
       "layer": "fatti",
       "text": "Quarto: domani alle 11 arriva l'inflazione dell'area euro.",
       "spoken": "Quarto: domani alle undici arriva l'inflazione dell'area euro.",
-      "sec": 3.5
+      "sec": 3.37
     },
     {
       "scene": 8,
       "layer": "fatti",
       "text": "A ottobre era al 4%.",
       "spoken": "A ottobre era al quattro per cento.",
-      "sec": 1.93
+      "sec": 2.03
     },
     {
       "scene": 9,
       "layer": "scenari",
       "text": "La BCE decide il 17 dicembre.",
       "spoken": "La Bi Ci E decide il diciassette dicembre.",
-      "sec": 2.51
+      "sec": 2.52
     },
     {
       "scene": 9,
       "layer": "scenari",
       "text": "Se l'inflazione resta vicina al 4%, potrebbe crescere la pressione per un nuovo rialzo.",
       "spoken": "Se l'inflazione resta vicina al quattro per cento, potrebbe crescere la pressione per un nuovo rialzo.",
-      "sec": 5.89
+      "sec": 5.84
     },
     {
       "scene": 9,
       "layer": "scenari",
       "text": "Se rallenta, la BCE potrebbe fermarsi.",
       "spoken": "Se rallenta, la Bi Ci E potrebbe fermarsi.",
-      "sec": 2.39
+      "sec": 2.84
     },
     {
       "scene": 10,
       "layer": null,
       "text": "E le tue bollette, sono già scese? Scrivilo nei commenti.",
       "spoken": "E le tue bollette, sono già scese? Scrivilo nei commenti.",
-      "sec": 3.26
+      "sec": 3.29
     },
     {
       "scene": 10,
       "layer": null,
       "text": "Domattina alle 7:45, il Daily Brief.",
       "spoken": "Domattina alle sette e quarantacinque, il Daily Brief.",
-      "sec": 3.09
+      "sec": 3.37
     }
   ]
 }

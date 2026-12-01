@@ -4,9 +4,9 @@
   "edition": "it",
   "show": "BREAKING NOW",
   "risk": "high",
-  "duration": 33.17,
-  "loudness": -14.69,
-  "true_peak": -2.34,
+  "duration": 34.07,
+  "loudness": -14.26,
+  "true_peak": -2.38,
   "cover_offset_ms": 1200,
   "checks": [
     {
@@ -22,7 +22,7 @@
     {
       "name": "duration 20-45 s",
       "ok": true,
-      "detail": "33.2s"
+      "detail": "34.1s"
     },
     {
       "name": "audio track",
@@ -32,12 +32,12 @@
     {
       "name": "loudness -16..-12 LUFS",
       "ok": true,
-      "detail": "-14.7 LUFS"
+      "detail": "-14.3 LUFS"
     },
     {
       "name": "true peak < -1 dB",
       "ok": true,
-      "detail": "-2.3 dBTP"
+      "detail": "-2.4 dBTP"
     },
     {
       "name": "every line voiced",
@@ -87,7 +87,7 @@
     {
       "name": "first sentence ends within ~3 s",
       "ok": true,
-      "detail": "2.829 s"
+      "detail": "2.912 s"
     },
     {
       "name": "no greeting, channel intro or generic opener",
@@ -144,63 +144,63 @@
       "layer": null,
       "text": "La BCE cambierà presidente prima del previsto.",
       "spoken": "La Bi Ci E cambierà presidente prima del previsto.",
-      "sec": 2.73
+      "sec": 2.81
     },
     {
       "scene": 1,
       "layer": "fatti",
       "text": "Christine Lagarde lascerà il 7 febbraio 2027.",
       "spoken": "Christine Lagarde lascerà il sette febbraio duemilaventisette.",
-      "sec": 3.42
+      "sec": 3.33
     },
     {
       "scene": 1,
       "layer": "fatti",
       "text": "Il suo mandato scadeva a ottobre 2027.",
       "spoken": "Il suo mandato scadeva a ottobre duemilaventisette.",
-      "sec": 2.78
+      "sec": 2.74
     },
     {
       "scene": 2,
       "layer": "fatti",
       "text": "Lo ha comunicato oggi al Consiglio direttivo e al presidente del Consiglio europeo.",
       "spoken": "Lo ha comunicato oggi al Consiglio direttivo e al presidente del Consiglio europeo.",
-      "sec": 4.44
+      "sec": 4.41
     },
     {
       "scene": 2,
       "layer": "fatti",
       "text": "Il successore lo nominerà il Consiglio europeo.",
       "spoken": "Il successore lo nominerà il Consiglio europeo.",
-      "sec": 2.53
+      "sec": 2.45
     },
     {
       "scene": 3,
       "layer": "fatti",
       "text": "Chi prenderà il suo posto guiderà i tassi di 21 paesi, Italia compresa.",
       "spoken": "Chi prenderà il suo posto guiderà i tassi di ventuno paesi, Italia compresa.",
-      "sec": 3.98
+      "sec": 4.18
     },
     {
       "scene": 4,
       "layer": "fatti",
       "text": "Oggi la BCE ha anche lasciato i tassi fermi: depositi al 2,50%.",
       "spoken": "Oggi la Bi Ci E ha anche lasciato i tassi fermi: depositi al due virgola cinquanta per cento.",
-      "sec": 4.94
+      "sec": 5.22
     },
     {
       "scene": 5,
       "layer": null,
       "text": "Te lo aspettavi? Scrivilo nei commenti.",
       "spoken": "Te lo aspettavi? Scrivilo nei commenti.",
-      "sec": 2.16
+      "sec": 1.99
     },
     {
       "scene": 5,
       "layer": null,
       "text": "Aggiornamenti stasera nel Daily Recap.",
       "spoken": "Aggiornamenti stasera nel Daily Recap.",
-      "sec": 2.24
+      "sec": 2.17
     }
   ]
 }

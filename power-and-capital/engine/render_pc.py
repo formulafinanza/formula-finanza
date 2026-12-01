@@ -19,6 +19,7 @@ import audio                                    # noqa: E402  (shared, unchanged
 from render import chunk_words, word_times, capture, probe, loudness, FPS, W, H, SAFE   # noqa: E402
 import geo                                      # noqa: E402
 from speak_it import speakable as speakable_it  # noqa: E402
+from voice_pc import VoiceSmooth                 # noqa: E402
 
 BRAND = json.load(open(os.path.join(PC, "brand.json")))
 C = BRAND["colors"]
@@ -89,6 +90,8 @@ def esc(s):
 def build_timeline(ep, voice):
     lang = ep["edition"]
     hooked = (ep["scenes"][0].get("graphic") or {}).get("type") == "hook"
+    # one place decides the pace of every video: brand.json voice_speed (a script can only override it with "speed_lock")
+    base_speed = ep.get("speed", 1.0) if ep.get("speed_lock") else BRAND.get("voice_speed", {}).get(lang, ep.get("speed", 1.0))
     scenes, vtrack, subs, events = [], [], [], [("sting_alert" if ep.get("breaking") else "sting_open", 0.0)]
     if hooked:
         events.append(("impact", 0.02))
@@ -99,32 +102,46 @@ def build_timeline(ep, voice):
         lines = []
         is_hook = (sc.get("graphic") or {}).get("type") == "hook"
         hook_words = []
+        items = []
         for ln in sc.get("lines", []):
             ln = {"text": ln} if isinstance(ln, str) else ln
-            raw = ln["text"]
-            toks = raw.split()
-            keys = {i for i, tk in enumerate(toks) if "*" in tk}
-            clean = " ".join(tk.replace("*", "") for tk in toks)
-            spoken = ln.get("say") or speakable(clean, lang)
-            v = ln.get("voice", sc.get("voice", ep["voice"]))
-            sig = voice.say(spoken, v, speed=ln.get("speed", sc.get("speed", ep.get("speed", 1.0))))
-            d = len(sig) / audio.SR
-            ls = start + lt
-            vtrack.append((ls, sig))
-            lines.append(dict(start=round(ls, 3), end=round(ls + d, 3), text=clean, spoken=spoken, dur=round(d, 2)))
-            idx = 0
-            for ws in word_times(chunk_words(clean, max_chars=22, max_words=4), ls, d):
-                for w in ws:
-                    if idx in keys or re.search(r"\d", w["w"]):
-                        w["k"] = 1
-                    idx += 1
-                if is_hook:
-                    if hook_words and ws is not None and idx - len(ws) == 0:
-                        ws[0]["br"] = 1          # each hook sentence starts on its own line
-                    hook_words.extend(ws)
-                else:
-                    subs.append(dict(start=ws[0]["s"], end=ws[-1]["e"], label="", words=ws))
-            lt += d + GAP
+            toks = ln["text"].split()
+            items.append(dict(keys={i for i, tk in enumerate(toks) if "*" in tk},
+                              clean=" ".join(tk.replace("*", "") for tk in toks),
+                              v=ln.get("voice", sc.get("voice", ep["voice"])),
+                              sp=ln.get("speed", sc.get("speed", base_speed)),
+                              say=ln.get("say")))
+            items[-1]["spoken"] = items[-1]["say"] or speakable(items[-1]["clean"], lang)
+        groups = []                      # consecutive lines with the same voice and speed are spoken in one pass
+        for it in items:
+            if groups and (groups[-1][0]["v"], groups[-1][0]["sp"]) == (it["v"], it["sp"]) and hasattr(voice, "say_lines"):
+                groups[-1].append(it)
+            else:
+                groups.append([it])
+        for grp in groups:
+            if hasattr(voice, "say_lines"):
+                sig, segs = voice.say_lines([it["spoken"] for it in grp], grp[0]["v"], speed=grp[0]["sp"])
+            else:
+                sig = voice.say(grp[0]["spoken"], grp[0]["v"], speed=grp[0]["sp"])
+                segs = [(0.0, len(sig) / audio.SR)]
+            g0 = start + lt
+            vtrack.append((g0, sig))
+            for it, (a0, a1) in zip(grp, segs):
+                ls, d, clean, keys = g0 + a0, a1 - a0, it["clean"], it["keys"]
+                lines.append(dict(start=round(ls, 3), end=round(ls + d, 3), text=clean, spoken=it["spoken"], dur=round(d, 2)))
+                idx = 0
+                for ws in word_times(chunk_words(clean, max_chars=22, max_words=4), ls, d):
+                    for w in ws:
+                        if idx in keys or re.search(r"\d", w["w"]):
+                            w["k"] = 1
+                        idx += 1
+                    if is_hook:
+                        if hook_words and ws is not None and idx - len(ws) == 0:
+                            ws[0]["br"] = 1          # each hook sentence starts on its own line
+                        hook_words.extend(ws)
+                    else:
+                        subs.append(dict(start=ws[0]["s"], end=ws[-1]["e"], label="", words=ws))
+            lt += len(sig) / audio.SR + GAP
         dur = max(lt - GAP + TAIL + sc.get("hold", 0), sc.get("min_sec", 0), 3.2 if sc.get("type") == "end" else 1.8)
         end = start + dur
         g = sc.get("graphic")
@@ -577,7 +594,7 @@ def run(ep_path, outdir):
     os.makedirs(outdir, exist_ok=True)
     ep = json.load(open(ep_path))
     research = load_research(ep)
-    voice = VoicePC()
+    voice = VoiceSmooth()
     tl, vtrack, events = build_timeline(ep, voice)
     total = tl["total"]
     n = int(total * audio.SR) + audio.SR
@@ -660,7 +677,7 @@ def preview(ep_path, outdir, times=None):
     os.makedirs(outdir, exist_ok=True)
     ep = json.load(open(ep_path))
     research = load_research(ep)
-    tl, _, _ = build_timeline(ep, VoicePC())
+    tl, _, _ = build_timeline(ep, VoiceSmooth())
     page = os.path.join(outdir, "page.html")
     open(page, "w").write(page_html(ep, tl, research))
     times = times or [round(s["start"] + (s["end"] - s["start"]) * 0.8, 2) for s in tl["scenes"]]

@@ -104,5 +104,10 @@
   "launch": {
     "first_publication": "2026-12-02 07:45 (THE DAILY BRIEF)",
     "week_1": "2026-12-02 → 2026-12-08: only low-risk stories publish automatically; medium and high go to Buffer drafts"
-  }
+  },
+  "voice_speed": {
+    "it": 1.06,
+    "en": 1.05
+  },
+  "voice_engine": "Kokoro v1.0 full precision (engine/voice_pc.py): each scene spoken in one pass, natural pauses, polyphase resampling, gentle levelling. Change voice_speed here to make every future video faster or calmer."
 }

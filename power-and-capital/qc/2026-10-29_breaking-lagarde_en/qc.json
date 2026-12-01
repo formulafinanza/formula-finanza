@@ -4,9 +4,9 @@
   "edition": "en",
   "show": "BREAKING NOW",
   "risk": "high",
-  "duration": 34.07,
-  "loudness": -15.21,
-  "true_peak": -2.34,
+  "duration": 33.97,
+  "loudness": -14.44,
+  "true_peak": -2.08,
   "cover_offset_ms": 1200,
   "checks": [
     {
@@ -22,7 +22,7 @@
     {
       "name": "duration 20-45 s",
       "ok": true,
-      "detail": "34.1s"
+      "detail": "34.0s"
     },
     {
       "name": "audio track",
@@ -32,12 +32,12 @@
     {
       "name": "loudness -16..-12 LUFS",
       "ok": true,
-      "detail": "-15.2 LUFS"
+      "detail": "-14.4 LUFS"
     },
     {
       "name": "true peak < -1 dB",
       "ok": true,
-      "detail": "-2.3 dBTP"
+      "detail": "-2.1 dBTP"
     },
     {
       "name": "every line voiced",
@@ -87,7 +87,7 @@
     {
       "name": "first sentence ends within ~3 s",
       "ok": true,
-      "detail": "2.511 s"
+      "detail": "2.621 s"
     },
     {
       "name": "no greeting, channel intro or generic opener",
@@ -144,63 +144,63 @@
       "layer": null,
       "text": "The ECB will lose its president early.",
       "spoken": "The E C B will lose its president early.",
-      "sec": 2.41
+      "sec": 2.52
     },
     {
       "scene": 1,
       "layer": "fatti",
       "text": "Christine Lagarde will step down on February 7, 2027.",
       "spoken": "Christine Lagarde will step down on February seventh, twenty twenty-seven.",
-      "sec": 3.94
+      "sec": 3.84
     },
     {
       "scene": 1,
       "layer": "fatti",
       "text": "Her term was due to end in October 2027.",
       "spoken": "Her term was due to end in October twenty twenty-seven.",
-      "sec": 3.07
+      "sec": 2.82
     },
     {
       "scene": 2,
       "layer": "fatti",
       "text": "She told the Governing Council and European Council President António Costa today.",
       "spoken": "She told the Governing Council and European Council President António Costa today.",
-      "sec": 4.82
+      "sec": 4.58
     },
     {
       "scene": 2,
       "layer": "fatti",
       "text": "The European Council will appoint her successor.",
       "spoken": "The European Council will appoint her successor.",
-      "sec": 2.5
+      "sec": 2.24
     },
     {
       "scene": 3,
       "layer": "fatti",
       "text": "Whoever replaces her will steer interest rates for 21 countries.",
       "spoken": "Whoever replaces her will steer interest rates for twenty-one countries.",
-      "sec": 3.95
+      "sec": 3.93
     },
     {
       "scene": 4,
       "layer": "fatti",
       "text": "Also today, the ECB held rates: the deposit rate stays at 2.50%.",
       "spoken": "Also today, the E C B held rates: the deposit rate stays at two point five percent.",
-      "sec": 5.23
+      "sec": 5.22
     },
     {
       "scene": 5,
       "layer": null,
       "text": "Did you see this coming? Tell me in the comments.",
       "spoken": "Did you see this coming? Tell me in the comments.",
-      "sec": 2.41
+      "sec": 2.2
     },
     {
       "scene": 5,
       "layer": null,
       "text": "More in tonight's Daily Recap.",
       "spoken": "More in tonight's Daily Recap.",
-      "sec": 1.81
+      "sec": 1.64
     }
   ]
 }
