@@ -50,17 +50,60 @@ def speakable(text):
     return re.sub(r"\s+", " ", t).strip()
 
 
+HQ_MODEL = ("kokoro-v1.0.onnx", "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx")
+
+
+def ensure_hq_model():
+    """Full-precision model (cleaner, less metallic than int8). Falls back to int8 if the download fails."""
+    m_int8, voices = ensure_models()
+    path = os.path.join(MODEL_DIR, HQ_MODEL[0])
+    if not os.path.exists(path) or os.path.getsize(path) < 300_000_000:
+        tmp = path + ".part"
+        r = subprocess.run(["curl", "-sL", "--retry", "3", "-o", tmp, HQ_MODEL[1]])
+        if r.returncode == 0 and os.path.exists(tmp) and os.path.getsize(tmp) > 300_000_000:
+            os.replace(tmp, path)
+        else:
+            return m_int8, voices
+    return path, voices
+
+
+def _level(x, ratio=3.0, over_db=5.0, release=0.06):
+    """Gentle levelling: peaks more than over_db above the speech level are compressed 3:1."""
+    hop = int(0.0025 * SR)
+    n = len(x) // hop
+    if n < 8:
+        return x
+    pk = np.abs(x[: n * hop]).reshape(n, hop).max(axis=1) + 1e-6
+    speech = pk[pk > 0.02 * pk.max()]
+    if not len(speech):
+        return x
+    thr = 20 * np.log10(np.sqrt(np.mean(x ** 2) / max(1e-9, len(speech) / n)) + 1e-9) + over_db
+    gdb = -np.clip(20 * np.log10(pk) - thr, 0, None) * (1 - 1 / ratio)
+    gdb = np.minimum(gdb, np.concatenate([gdb[1:], gdb[-1:]]))
+    a = np.exp(-0.0025 / release)
+    out = np.empty_like(gdb)
+    g = 0.0
+    for i, v in enumerate(gdb):
+        g = v if v < g else a * g + (1 - a) * v
+        out[i] = g
+    gain = np.interp(np.arange(len(x)), np.arange(n) * hop + hop / 2, 10 ** (out / 20)).astype(np.float32)
+    return x * gain
+
+
 class Voice:
+    VERSION = "v2"  # v2: full-precision model, polyphase resampling, gentle levelling (same voices, same timing rules)
+
     def __init__(self):
         from kokoro_onnx import Kokoro
-        m, v = ensure_models()
+        m, v = ensure_hq_model()
+        self.model_name = os.path.basename(m)
         self.k = Kokoro(m, v)
 
     def say(self, text, voice, speed=1.0):
         import hashlib
         cache = os.environ.get("MB_TTS_CACHE", "/tmp/mb_tts_cache")
         os.makedirs(cache, exist_ok=True)
-        key = os.path.join(cache, hashlib.sha1(f"{text}|{voice}|{speed}".encode()).hexdigest() + ".npy")
+        key = os.path.join(cache, hashlib.sha1(f"{self.VERSION}|{getattr(self, 'model_name', '')}|{text}|{voice}|{speed}".encode()).hexdigest() + ".npy")
         if os.path.exists(key):
             return np.load(key)
         a = self._say(text, voice, speed)
@@ -75,10 +118,14 @@ class Voice:
         idx = np.where(np.abs(a) > 0.01)[0]
         if len(idx):
             a = a[max(0, idx[0] - int(0.03 * sr)): idx[-1] + int(0.08 * sr)]
-        # resample 24k -> 48k (linear is fine for speech at this ratio)
-        x = np.arange(len(a) * SR // sr) * (sr / SR)
-        a = np.interp(x, np.arange(len(a)), a).astype(np.float32)
-        return a
+        # resample 24k -> 48k: polyphase (clean); linear interpolation added a buzzy top end
+        try:
+            from scipy.signal import resample_poly
+            a = resample_poly(a, SR // 1000, sr // 1000).astype(np.float32)
+        except Exception:
+            x = np.arange(len(a) * SR // sr) * (sr / SR)
+            a = np.interp(x, np.arange(len(a)), a).astype(np.float32)
+        return _level(a)
 
 
 def envelope(sig, fps=30):
