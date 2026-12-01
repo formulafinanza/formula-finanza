@@ -1,0 +1,352 @@
+{
+  "edition": "it",
+  "show": "THE DAILY RECAP",
+  "dateline": "lunedì 30 novembre",
+  "date": "2026-11-30",
+  "risk": "low",
+  "research": "power-and-capital/research/2026-11-30_daily-recap.json",
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "mood": "pc_news",
+  "duration_range": [
+    60,
+    95
+  ],
+  "headline": "Il petrolio crolla, le bollette no",
+  "hooks": [
+    "Il petrolio chiude il mese peggiore dal 2020. Le bollette, invece, salgono ancora.",
+    "Perché il petrolio scende e in Italia l'energia costa sempre di più?",
+    "Quattro notizie per capire la giornata economica di oggi."
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "layer": "fatti",
+      "graphic": {
+        "type": "headline",
+        "kicker": "La giornata in quattro notizie",
+        "big": "Il petrolio crolla. Le bollette no.",
+        "sub": "Cosa è successo oggi, e perché ti riguarda.",
+        "src": [
+          "cnbc_nov30",
+          "istat_nov26"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Il petrolio chiude il calo mensile più forte da marzo 2020."
+        },
+        {
+          "text": "Eppure in Italia l'energia costa sempre di più."
+        },
+        {
+          "text": "Ecco la giornata in quattro notizie."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 5.5,
+        "decimals": 1,
+        "suffix": "%",
+        "label": "Inflazione in Italia a novembre: ferma, come a ottobre",
+        "src": [
+          "istat_nov26",
+          "askanews_nov26"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Primo: per l'Istat l'inflazione di novembre è al 5,5%."
+        },
+        {
+          "text": "Ferma, come a ottobre."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "bars",
+        "title": "Prezzi rispetto a un anno fa",
+        "src": [
+          "istat_nov26",
+          "askanews_nov26"
+        ],
+        "items": [
+          {
+            "label": "Energia a prezzo regolamentato",
+            "value": 62.7,
+            "display": "+62,7%",
+            "tone": "red"
+          },
+          {
+            "label": "Energia nel complesso",
+            "value": 32.4,
+            "display": "+32,4%",
+            "tone": "red"
+          },
+          {
+            "label": "Alimentari freschi",
+            "value": 7.6,
+            "display": "+7,6%"
+          },
+          {
+            "label": "Carrello della spesa",
+            "value": 2.6,
+            "display": "+2,6%"
+          },
+          {
+            "label": "Inflazione di fondo",
+            "value": 1.8,
+            "display": "+1,8%",
+            "tone": "gold"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Il motivo è l'energia: più 32,4% in un anno."
+        },
+        {
+          "text": "Quella a prezzo regolamentato, più 62,7%."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "analisi",
+      "graphic": {
+        "type": "points",
+        "src": "istat_nov26",
+        "items": [
+          "Senza energia e cibo fresco, l'inflazione scende all'1,8%",
+          "Il rincaro, per ora, resta concentrato sull'energia",
+          "Da tenere d'occhio: il carrello della spesa, salito al 2,6%"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Tolti energia e cibo fresco, l'inflazione scende all'1,8%."
+        },
+        {
+          "text": "Il rincaro, per ora, resta concentrato sull'energia."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 21,
+        "prefix": "−",
+        "suffix": "%",
+        "tone": "red",
+        "label": "Il greggio a novembre: il calo mensile più forte da marzo 2020",
+        "src": "cnbc_nov30"
+      },
+      "lines": [
+        {
+          "text": "Secondo: il petrolio."
+        },
+        {
+          "text": "A novembre ha perso quasi il 21%."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "analisi",
+      "graphic": {
+        "type": "points",
+        "title": "Perché le bollette non scendono subito",
+        "items": [
+          "Il petrolio si muove ogni giorno, tariffe e contratti si aggiornano dopo",
+          "Luce e gas seguono soprattutto il prezzo del gas, non solo il greggio",
+          "Se il calo dura, il sollievo potrebbe arrivare più tardi"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Perché le bollette non scendono? Tariffe e contratti si aggiornano in ritardo."
+        },
+        {
+          "text": "E luce e gas seguono soprattutto il prezzo del gas, non solo il greggio."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "fatti",
+      "graphic": {
+        "type": "bars",
+        "title": "Milano ferma, i titoli legati ai chip corrono",
+        "src": "mf_nov30",
+        "items": [
+          {
+            "label": "Prysmian",
+            "value": 4.25,
+            "display": "+4,25%",
+            "tone": "gold"
+          },
+          {
+            "label": "STMicroelectronics",
+            "value": 3.4,
+            "display": "+3,4%",
+            "tone": "gold"
+          },
+          {
+            "label": "Technoprobe",
+            "value": 3.0,
+            "display": "+3,0%",
+            "tone": "gold"
+          },
+          {
+            "label": "FTSE MIB",
+            "value": 0.04,
+            "display": "+0,04%"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Terzo: Piazza Affari chiude quasi piatta, più 0,04%."
+        },
+        {
+          "text": "Corrono i titoli legati a chip e data center."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 3.8,
+        "decimals": 1,
+        "prefix": "−",
+        "suffix": "%",
+        "label": "Il Nasdaq a novembre, nonostante il rialzo di oggi",
+        "src": "cnbc_nov30"
+      },
+      "lines": [
+        {
+          "text": "A Wall Street il Nasdaq sale di oltre l'1%, ma chiude novembre a meno 3,8%."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "fatti",
+      "graphic": {
+        "type": "agenda",
+        "title": "Domani da seguire",
+        "src": [
+          "radiocor_dec1",
+          "eurostat_oct26"
+        ],
+        "items": [
+          {
+            "time": "10:00",
+            "what": "Istat: PIL del terzo trimestre",
+            "note": "Dato finale"
+          },
+          {
+            "time": "11:00",
+            "what": "Inflazione dell'area euro",
+            "note": "Stima flash di novembre. Ottobre: 4,0%"
+          },
+          {
+            "time": "16:00",
+            "what": "Stati Uniti: indice ISM",
+            "note": "Manifattura, novembre"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Quarto: domani alle 11 arriva l'inflazione dell'area euro."
+        },
+        {
+          "text": "A ottobre era al 4%."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "scenari",
+      "graphic": {
+        "type": "paths",
+        "title": "Perché conta per la BCE, che decide il 17 dicembre",
+        "src": [
+          "ecb_cal",
+          "ecb_mp261029"
+        ],
+        "a": {
+          "if": "Se l'inflazione resta vicina al 4%",
+          "then": "cresce la pressione per un nuovo rialzo dei tassi"
+        },
+        "b": {
+          "if": "Se rallenta insieme al petrolio",
+          "then": "la BCE potrebbe fermarsi"
+        }
+      },
+      "lines": [
+        {
+          "text": "La BCE decide il 17 dicembre."
+        },
+        {
+          "text": "Se l'inflazione resta vicina al 4%, potrebbe crescere la pressione per un nuovo rialzo."
+        },
+        {
+          "text": "Se rallenta, la BCE potrebbe fermarsi."
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "lines": [
+        {
+          "text": "Fonti in descrizione. Domattina, il Daily Brief."
+        }
+      ]
+    }
+  ],
+  "end": {
+    "sources": [
+      "istat_nov26",
+      "cnbc_nov30",
+      "mf_nov30",
+      "eurostat_oct26",
+      "ecb_mp261029"
+    ],
+    "cta": "Segui per capire cosa c'è dietro le notizie"
+  },
+  "caption": "Il petrolio chiude il calo mensile più forte da marzo 2020, ma in Italia l'energia costa il 32,4% in più di un anno fa. La giornata di lunedì 30 novembre in quattro notizie: inflazione, petrolio, Borse e cosa seguire domani.\n\nFonti: Istat, stima preliminare del 30 novembre 2026 (istat.it); askanews; CNBC, 30 novembre 2026; Milano Finanza, 30 novembre 2026; Eurostat, 4 e 18 novembre 2026; BCE, comunicato del 29 ottobre 2026.\nNon è consulenza finanziaria.",
+  "hashtags": [
+    "#economia",
+    "#inflazione",
+    "#petrolio",
+    "#BCE",
+    "#borsa"
+  ],
+  "qc_score": {
+    "accuracy": 24,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 8,
+    "visual": 9,
+    "language": 4,
+    "audio": 4,
+    "destination": 5,
+    "total": 91,
+    "note": "Accuratezza -1: due fonti lette solo dall'indice di ricerca (istat.it e CNBC), confermate da altre testate."
+  },
+  "brand": "power-and-capital"
+}

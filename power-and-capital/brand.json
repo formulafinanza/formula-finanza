@@ -1,0 +1,80 @@
+{
+  "_note": "POWER & CAPITAL configuration. Separate from Money Behind: nothing here is read by the Money Behind pipeline, and the P&C engine never loads Money Behind characters or sets.",
+  "id": "power-and-capital",
+  "name": "POWER & CAPITAL",
+  "tagline": {
+    "en": "Understanding the forces shaping the world.",
+    "it": "Capire le forze che muovono il mondo."
+  },
+  "editions": {
+    "it": {
+      "name": "POWER & CAPITAL Italia",
+      "active": true,
+      "language": "it",
+      "voices": [
+        "if_sara",
+        "im_nicola"
+      ],
+      "publish_time": "07:45 (Daily Brief) e 20:30 (Daily Recap)",
+      "timezone": "Europe/Rome",
+      "destination": {
+        "service": "tiktok",
+        "buffer_channel_id": null,
+        "status": "account da creare e collegare a Buffer"
+      }
+    },
+    "en": {
+      "name": "POWER & CAPITAL Global",
+      "active": true,
+      "language": "en",
+      "voices": [
+        "bm_daniel",
+        "bf_isabella"
+      ],
+      "destination": null,
+      "status": "prodotta e archiviata in GitHub, non pubblicata: nessun canale Buffer libero (strategia del 1 dicembre 2026)"
+    }
+  },
+  "money_behind_channel_ids": [
+    "6b0daad68541f09ecbf89e9d",
+    "6b0daac08541f09ecbf89e08"
+  ],
+  "colors": {
+    "graphite": "#16181C",
+    "panel": "#1E2127",
+    "line": "#2C3038",
+    "white": "#F4F4F2",
+    "muted": "#A7ABB3",
+    "gold": "#B8963E",
+    "gold_light": "#D9BE78",
+    "red": "#C0392B"
+  },
+  "fonts": {
+    "headline": "Source Serif 4 (fonts/pc, SIL OFL 1.1)",
+    "text": "IBM Plex Sans Condensed (fonts/pc, SIL OFL 1.1)"
+  },
+  "maps": "Natural Earth 1:110m and 1:50m (public domain), simplified in power-and-capital/assets",
+  "music_mood": "pc_news",
+  "qc_min_score": 85,
+  "priority_min_score": 55,
+  "risk_policy": {
+    "low": "auto-publish after QC",
+    "medium": "auto-publish only with the official primary source plus at least one independent Tier 2 confirmation; from week 2",
+    "high": "Buffer draft (saveToDraft) + message to Matteo; never published without his explicit approval"
+  },
+  "schedule": {
+    "daily_brief": {
+      "window": "07:30-08:30",
+      "publish": "07:45",
+      "timezone": "Europe/Rome"
+    },
+    "daily_recap": {
+      "window": "19:00-20:30",
+      "publish": "20:30",
+      "timezone": "Europe/Rome"
+    },
+    "breaking": {
+      "rule": "only exceptional, verified events with a concrete reason not to wait for the recap; high-risk ones go to draft for Matteo"
+    }
+  }
+}

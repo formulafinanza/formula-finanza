@@ -1,0 +1,264 @@
+{
+  "edition": "en",
+  "show": "THE DAILY BRIEF",
+  "dateline": "Tuesday 1 December",
+  "date": "2026-12-01",
+  "risk": "low",
+  "research": "power-and-capital/research/2026-12-01_daily-brief.json",
+  "voice": "bf_isabella",
+  "speed": 1.05,
+  "mood": "pc_news",
+  "duration_range": [
+    45,
+    90
+  ],
+  "headline": "Today Europe gets its inflation number",
+  "hooks": [
+    "At 11:00 CET, the number the ECB has waited a month for.",
+    "Today Europe gets its inflation number. Here's why it matters.",
+    "Four things to know before your day starts."
+  ],
+  "hook": 1,
+  "scenes": [
+    {
+      "layer": "fatti",
+      "graphic": {
+        "type": "headline",
+        "kicker": "What to know this morning",
+        "big": "Today Europe gets its inflation number.",
+        "sub": "The figure the ECB is waiting for before 17 December.",
+        "src": [
+          "radiocor_dec1",
+          "ecb_cal"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Good morning. At 11:00 Central European Time, the euro area gets its most important number of the week:",
+          "say": "Good morning. At eleven, Central European Time, the euro area gets its most important number of the week:"
+        },
+        {
+          "text": "inflation."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 4.0,
+        "decimals": 1,
+        "suffix": "%",
+        "label": "Euro-area inflation in October. A year earlier: 2.1%",
+        "src": "eurostat_oct26"
+      },
+      "lines": [
+        {
+          "text": "In October it was 4%: double the ECB's 2% target."
+        },
+        {
+          "text": "A year earlier, it was 2.1%."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "analisi",
+      "graphic": {
+        "type": "points",
+        "title": "What today's number will tell us",
+        "items": [
+          "Oil fell sharply in November",
+          "Energy bills react with a delay",
+          "Today shows whether relief is reaching prices"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Oil fell sharply in November."
+        },
+        {
+          "text": "Today's number shows whether that relief is reaching consumer prices yet."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "timeline",
+        "title": "The ECB so far",
+        "src": [
+          "ecb_mp260910",
+          "ecb_mp261029",
+          "ecb_cal"
+        ],
+        "step": 0.7,
+        "items": [
+          {
+            "date": "10 September",
+            "text": "Rates up 0.25 points: deposit rate 2.50%",
+            "state": "done"
+          },
+          {
+            "date": "29 October",
+            "text": "Rates on hold",
+            "state": "done"
+          },
+          {
+            "date": "Today, 11:00",
+            "text": "Euro-area inflation",
+            "state": "now"
+          },
+          {
+            "date": "17 December",
+            "text": "Next rate decision",
+            "state": "next"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "The ECB raised rates in September, held in October,"
+        },
+        {
+          "text": "and decides again on December 17.",
+          "say": "and decides again on December seventeenth."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "fatti",
+      "graphic": {
+        "type": "points",
+        "title": "Overnight",
+        "src": "cnbc_nov30",
+        "items": [
+          "Wall Street closes higher: Nasdaq up more than 1%",
+          "November still ends lower: Nasdaq −3.8%",
+          "Oil: −21% in November, worst month since March 2020"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Overnight, Wall Street closed higher on tech."
+        },
+        {
+          "text": "But November was still a losing month, and oil lost almost 21%."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "fatti",
+      "graphic": {
+        "type": "agenda",
+        "title": "Today (Central European Time)",
+        "src": "radiocor_dec1",
+        "items": [
+          {
+            "time": "09:45",
+            "what": "Italy: manufacturing PMI",
+            "note": "November"
+          },
+          {
+            "time": "10:00",
+            "what": "Italy: third-quarter GDP",
+            "note": "Final reading"
+          },
+          {
+            "time": "11:00",
+            "what": "Euro-area inflation",
+            "note": "November flash estimate"
+          },
+          {
+            "time": "16:00",
+            "what": "US: ISM manufacturing",
+            "note": "November"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Also today: Italy's third-quarter GDP at ten,"
+        },
+        {
+          "text": "and the US manufacturing index at four in the afternoon, European time."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "scenari",
+      "graphic": {
+        "type": "paths",
+        "title": "What could happen at 11:00",
+        "src": [
+          "eurostat_oct26",
+          "ecb_mp261029"
+        ],
+        "a": {
+          "if": "If inflation drops below 4%",
+          "then": "less pressure on the ECB: a pause becomes possible"
+        },
+        "b": {
+          "if": "If it holds at 4% or rises",
+          "then": "a December hike becomes more likely"
+        }
+      },
+      "lines": [
+        {
+          "text": "If inflation falls, the ECB could pause."
+        },
+        {
+          "text": "If it holds or rises, a December hike becomes more likely."
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "lines": [
+        {
+          "text": "Tonight, the Daily Recap."
+        },
+        {
+          "text": "Sources are in the caption."
+        }
+      ]
+    }
+  ],
+  "end": {
+    "sources": [
+      "eurostat_oct26",
+      "ecb_mp261029",
+      "ecb_cal",
+      "cnbc_nov30",
+      "radiocor_dec1"
+    ],
+    "cta": "Follow to understand the forces behind the news"
+  },
+  "caption": "Euro-area inflation for November lands at 11:00 CET. October was 4.0%, double the ECB's target. What to know this morning, and what to watch today.\n\nSources: Eurostat, 4 and 18 Nov 2026; ECB press release, 29 Oct 2026; ECB meeting calendar; CNBC, 30 Nov 2026; Radiocor agenda for 1 Dec.\nNot financial advice.",
+  "hashtags": [
+    "#economy",
+    "#inflation",
+    "#ECB",
+    "#interestrates",
+    "#markets"
+  ],
+  "qc_score": {
+    "accuracy": 25,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 5,
+    "audio": 4,
+    "destination": 5,
+    "total": 94,
+    "note": ""
+  },
+  "brand": "power-and-capital"
+}

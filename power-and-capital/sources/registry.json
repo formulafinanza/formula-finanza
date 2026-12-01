@@ -1,0 +1,65 @@
+{
+  "_note": "Recognised sources only. A research record may cite only domains listed here. Tier 1 = official primary sources; Tier 2 = recognised news organisations (public content only, no paywall bypassing); Tier 3 = specialist research, always presented as estimates or opinions of that organisation.",
+  "never": [
+    "anonymous social-media accounts", "Telegram channels", "blogs without identifiable authors", "content farms and copy sites",
+    "Reddit threads without primary sources", "AI-generated news", "screenshots without a primary source", "unverified viral claims"
+  ],
+  "tiers": {
+    "1": {
+      "United States": {
+        "SEC / EDGAR": ["sec.gov"], "Federal Reserve": ["federalreserve.gov", "newyorkfed.org"], "U.S. Treasury": ["treasury.gov", "home.treasury.gov"],
+        "Department of Justice": ["justice.gov"], "Federal Trade Commission": ["ftc.gov"], "Department of Commerce": ["commerce.gov", "bis.doc.gov"],
+        "Bureau of Labor Statistics": ["bls.gov"], "Bureau of Economic Analysis": ["bea.gov"], "White House": ["whitehouse.gov"],
+        "NYSE / Nasdaq": ["nyse.com", "nasdaq.com"]
+      },
+      "European Union": {
+        "European Central Bank": ["ecb.europa.eu"], "European Commission": ["ec.europa.eu", "commission.europa.eu"], "Eurostat": ["ec.europa.eu/eurostat"],
+        "ESMA": ["esma.europa.eu"], "European Parliament": ["europarl.europa.eu"], "Council of the EU": ["consilium.europa.eu"],
+        "Court of Justice of the EU": ["curia.europa.eu"], "EBA": ["eba.europa.eu"], "ESM": ["esm.europa.eu"]
+      },
+      "Italia (autorità nazionali)": {
+        "Banca d'Italia": ["bancaditalia.it"], "Istat": ["istat.it"], "Consob": ["consob.it"], "AGCM (Antitrust)": ["agcm.it"],
+        "ARERA": ["arera.it"], "MEF": ["mef.gov.it"], "Governo": ["governo.it"], "Gazzetta Ufficiale": ["gazzettaufficiale.it"],
+        "Borsa Italiana (comunicati)": ["borsaitaliana.it"], "IVASS": ["ivass.it"]
+      },
+      "Other national authorities (EU)": {
+        "Bundesbank": ["bundesbank.de"], "Destatis": ["destatis.de"], "Banque de France": ["banque-france.fr"], "INSEE": ["insee.fr"],
+        "Banco de España": ["bde.es"], "INE": ["ine.es"]
+      },
+      "United Kingdom": {
+        "Bank of England": ["bankofengland.co.uk"], "FCA": ["fca.org.uk"], "CMA": ["gov.uk/cma"], "ONS": ["ons.gov.uk"],
+        "Companies House": ["find-and-update.company-information.service.gov.uk"], "UK Government": ["gov.uk"]
+      },
+      "International": {
+        "IMF": ["imf.org"], "World Bank": ["worldbank.org"], "OECD": ["oecd.org"], "WTO": ["wto.org"], "IEA": ["iea.org"], "BIS": ["bis.org"],
+        "OPEC": ["opec.org"], "NATO": ["nato.int"], "United Nations": ["un.org"]
+      },
+      "Companies": {
+        "Official investor-relations pages and press releases": ["(the company's own domain, recorded per story)"]
+      }
+    },
+    "2": {
+      "International": {
+        "Associated Press": ["apnews.com"], "Reuters": ["reuters.com"], "AFP": ["afp.com"], "Bloomberg": ["bloomberg.com"],
+        "Financial Times": ["ft.com"], "Wall Street Journal": ["wsj.com"], "New York Times": ["nytimes.com"], "The Economist": ["economist.com"],
+        "BBC": ["bbc.com", "bbc.co.uk"], "CNBC": ["cnbc.com"], "The Guardian": ["theguardian.com"], "Politico": ["politico.com", "politico.eu"],
+        "Le Monde": ["lemonde.fr"], "Handelsblatt": ["handelsblatt.com"]
+      },
+      "Italia (edizione italiana: agenzie e testate nazionali)": {
+        "ANSA": ["ansa.it"], "askanews": ["askanews.it"], "Adnkronos": ["adnkronos.com"], "Il Sole 24 Ore / Radiocor": ["ilsole24ore.com", "borsaitaliana.it/borsa/notizie/radiocor"], "Teleborsa (su Borsa Italiana)": ["borsaitaliana.it/borsa/notizie/teleborsa"],
+        "Corriere della Sera": ["corriere.it"], "la Repubblica": ["repubblica.it"], "Milano Finanza": ["milanofinanza.it"], "Teleborsa": ["teleborsa.it"],
+        "RaiNews": ["rainews.it"], "Il Post": ["ilpost.it"]
+      }
+    },
+    "3": {
+      "Ratings and specialist research": {
+        "S&P Global": ["spglobal.com"], "Moody's": ["moodys.com"], "Fitch": ["fitchratings.com"], "KPMG": ["kpmg.com"], "Deloitte": ["deloitte.com"],
+        "PwC": ["pwc.com"], "EY": ["ey.com"], "McKinsey Global Institute": ["mckinsey.com"], "Bruegel": ["bruegel.org"], "Osservatorio CPI": ["osservatoriocpi.unicatt.it"]
+      }
+    }
+  },
+  "paywall_policy": "Use only publicly accessible content. Never bypass paywalls, never use mirrors or caches of paywalled pages. If a claim exists only behind a paywall, cite the outlet by name only if its public summary states the claim; otherwise drop the claim.",
+  "access_notes": {
+    "2026-12-01": "ECB press releases (ecb.europa.eu) and Banca d'Italia PDFs open fully. istat.it press pages are indexed by search but the page itself returned a client error to the fetcher: record the search-indexed text as the primary source and confirm the headline numbers with a Tier 2 agency."
+  }
+}

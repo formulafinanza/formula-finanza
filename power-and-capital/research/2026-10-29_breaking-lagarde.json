@@ -1,0 +1,125 @@
+{
+  "show": "BREAKING NOW",
+  "date": "2026-10-29",
+  "editions": [
+    "it",
+    "en"
+  ],
+  "prepared_at": "2026-12-01T01:35+01:00",
+  "note": "Esempio di prova: non pubblicato.",
+  "stories": [
+    {
+      "id": "lagarde-exit",
+      "title": "Lagarde lascerà la BCE il 7 febbraio 2027",
+      "category": "CEO and corporate governance",
+      "risk": "high",
+      "risk_reason": "Annuncio che può muovere i mercati (rientra in 'market-sensitive breaking news'): bozza in Buffer e approvazione di Matteo.",
+      "priority": {
+        "economic_impact": 22,
+        "strategic_relevance": 19,
+        "audience_relevance": 13,
+        "freshness": 15,
+        "source_quality": 15,
+        "storytelling": 9,
+        "total": 93
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "ECB — ECB President Lagarde to step down on 7 February 2027",
+      "tier": 1,
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261029~abbb6dc64b.en.html",
+      "published": "2026-10-29",
+      "event_date": "2026-10-29",
+      "claims": [
+        "Lagarde ha informato il Consiglio direttivo e il presidente del Consiglio europeo António Costa che lascerà l'incarico il 7 febbraio 2027",
+        "Il successore sarà nominato dal Consiglio europeo secondo l'articolo 283 del TFUE"
+      ],
+      "access": "Comunicato ufficiale aperto e letto.",
+      "label": {
+        "it": "BCE, comunicato sulla presidenza, 29 ottobre 2026",
+        "en": "ECB release on the presidency, 29 Oct 2026"
+      },
+      "id": "ecb_lagarde",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "status": "verificata"
+    },
+    {
+      "name": "BCE — Decisioni assunte dal Consiglio direttivo, ottobre 2026 (traduzione Banca d'Italia)",
+      "tier": 1,
+      "url": "https://www.bancaditalia.it/media/bce-comunicati/documenti/2026/ecb-gc261030-it.pdf",
+      "published": "2026-10-30",
+      "event_date": "2026-10-29",
+      "claims": [
+        "Titolo italiano: 'La Presidente della BCE Lagarde lascerà l'incarico il 7 febbraio 2027'"
+      ],
+      "access": "Testo del PDF letto dall'indice della ricerca web.",
+      "label": {
+        "it": "BCE, decisioni di ottobre 2026",
+        "en": "ECB, October 2026 decisions"
+      },
+      "id": "bdi_gc261030",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "status": "verificata"
+    },
+    {
+      "name": "Teleborsa — BCE, tassi fermi come atteso (29 ottobre 2026)",
+      "tier": 2,
+      "url": "https://www.teleborsa.it/AMP/News/2026/10/29/bce-tassi-fermi-come-atteso-condizioni-di-finanziamento-inasprite-incideranno-su-inflazione-e-crescita-179.html",
+      "published": "2026-10-29",
+      "event_date": "2026-10-29",
+      "claims": [
+        "Lagarde lascerà l'incarico a febbraio 2027",
+        "La scadenza ufficiale del mandato era fissata a ottobre 2027"
+      ],
+      "access": "Testo indicizzato dalla ricerca web.",
+      "label": {
+        "it": "Teleborsa, 29 ottobre 2026",
+        "en": "Teleborsa, 29 Oct 2026"
+      },
+      "id": "teleborsa_lagarde",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "status": "verificata"
+    },
+    {
+      "name": "BCE — Decisioni di politica monetaria, 29 ottobre 2026",
+      "tier": 1,
+      "url": "https://www.bancaditalia.it/media/bce-comunicati/documenti/2026/ecb.mp261029.it.pdf",
+      "published": "2026-10-29",
+      "event_date": "2026-10-29",
+      "claims": [
+        "Tassi invariati: depositi 2,50%, rifinanziamento principale 2,65%, marginale 2,90%",
+        "I prezzi dell'energia continuano a salire: rischi al rialzo per l'inflazione e al ribasso per la crescita",
+        "Decisioni riunione per riunione, senza vincolarsi a un percorso dei tassi",
+        "Obiettivo: inflazione al 2% a medio termine"
+      ],
+      "access": "PDF ufficiale (traduzione Banca d'Italia) aperto e letto.",
+      "label": {
+        "it": "BCE, comunicato del 29 ottobre 2026",
+        "en": "ECB press release, 29 Oct 2026"
+      },
+      "id": "ecb_mp261029",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "status": "verificata"
+    },
+    {
+      "name": "ECB — Bulgaria introduces the euro (1 January 2026)",
+      "tier": 1,
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html",
+      "published": "2026-01-01",
+      "event_date": "2026-01-01",
+      "claims": [
+        "La Bulgaria diventa il 21° membro dell'area dell'euro"
+      ],
+      "access": "Testo ufficiale letto dall'indice della ricerca web.",
+      "label": {
+        "it": "BCE, comunicato del 1 gennaio 2026",
+        "en": "ECB press release, 1 Jan 2026"
+      },
+      "id": "ecb_bulgaria",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "status": "verificata"
+    }
+  ]
+}

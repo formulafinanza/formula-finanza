@@ -1,0 +1,235 @@
+{
+  "show": "THE DAILY RECAP",
+  "date": "2026-11-30",
+  "editions": [
+    "it",
+    "en"
+  ],
+  "prepared_at": "2026-12-01T01:35+01:00",
+  "note": "Esempio di prova: non pubblicato.",
+  "stories": [
+    {
+      "id": "it-inflation",
+      "title": "Inflazione italiana ferma al 5,5%, energia +32,4%",
+      "category": "Global economy",
+      "risk": "low",
+      "priority": {
+        "economic_impact": 22,
+        "strategic_relevance": 12,
+        "audience_relevance": 15,
+        "freshness": 15,
+        "source_quality": 15,
+        "storytelling": 8,
+        "total": 87
+      }
+    },
+    {
+      "id": "oil-november",
+      "title": "Petrolio: novembre a -21%, il calo mensile più forte da marzo 2020",
+      "category": "Geopolitics and energy",
+      "risk": "low",
+      "priority": {
+        "economic_impact": 22,
+        "strategic_relevance": 16,
+        "audience_relevance": 12,
+        "freshness": 14,
+        "source_quality": 12,
+        "storytelling": 9,
+        "total": 85
+      }
+    },
+    {
+      "id": "markets",
+      "title": "Milano piatta con la tecnologia; Nasdaq su ma novembre negativo",
+      "category": "Banking, markets and investors",
+      "risk": "low",
+      "priority": {
+        "economic_impact": 14,
+        "strategic_relevance": 8,
+        "audience_relevance": 11,
+        "freshness": 15,
+        "source_quality": 12,
+        "storytelling": 6,
+        "total": 66
+      }
+    },
+    {
+      "id": "tomorrow",
+      "title": "Domani: inflazione dell'area euro, PIL italiano, ISM; BCE il 17 dicembre",
+      "category": "Global economy",
+      "risk": "low",
+      "priority": {
+        "economic_impact": 20,
+        "strategic_relevance": 14,
+        "audience_relevance": 13,
+        "freshness": 13,
+        "source_quality": 15,
+        "storytelling": 7,
+        "total": 82
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Istat — Prezzi al consumo (dati provvisori), novembre 2026",
+      "tier": 1,
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-dati-provvisori-novembre-2026/",
+      "published": "2026-11-30",
+      "event_date": "2026-11 (mese di riferimento)",
+      "claims": [
+        "Energetici regolamentati da +61,6% a +62,7%; non regolamentati da +29,8% a +30,4%",
+        "Inflazione di fondo da +2,0% a +1,8%",
+        "Alimentari non lavorati da +7,5% a +7,6%"
+      ],
+      "access": "Testo della pagina istat.it letto dall'indice della ricerca web; l'apertura diretta è fallita per un errore del sito. Indice generale e carrello confermati da askanews.",
+      "label": {
+        "it": "Istat, stima preliminare del 30 novembre 2026",
+        "en": "Istat (Italian statistics office), 30 Nov 2026"
+      },
+      "id": "istat_nov26",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "status": "verificata"
+    },
+    {
+      "name": "askanews — Istat: a novembre inflazione stabile a +5,5%, ma accelerano gli energetici",
+      "tier": 2,
+      "url": "https://askanews.it/2026/11/30/istat-a-novembre-inflazione-stabile-a-55-ma-accelerano-gli-energetici/",
+      "published": "2026-11-30",
+      "event_date": "2026-11-30",
+      "claims": [
+        "Stima preliminare Istat: -0,3% su base mensile e +5,5% su base annua, come a ottobre",
+        "Energetici +32,4% (+1,1% su ottobre)",
+        "Carrello della spesa da +2,3% a +2,6%"
+      ],
+      "access": "Pagina aperta e letta per intero.",
+      "label": {
+        "it": "askanews, 30 novembre 2026",
+        "en": "askanews, 30 Nov 2026"
+      },
+      "id": "askanews_nov26",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "status": "verificata"
+    },
+    {
+      "name": "CNBC — Stock market news for Nov. 30, 2026",
+      "tier": 2,
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+      "published": "2026-11-30",
+      "event_date": "2026-11-30",
+      "claims": [
+        "Nasdaq in rialzo di oltre l'1% lunedì 30 novembre",
+        "Novembre: Nasdaq -3,8%, S&P 500 -3,1%, Dow -1,8%",
+        "Il greggio ha chiuso novembre in calo di quasi il 21%, la perdita mensile più ampia da marzo 2020",
+        "AIE e grandi banche d'investimento vedono un eccesso di offerta di petrolio"
+      ],
+      "access": "Testo indicizzato dalla ricerca web; l'apertura diretta della pagina è fallita per un errore del sito.",
+      "label": {
+        "it": "CNBC, 30 novembre 2026",
+        "en": "CNBC, 30 Nov 2026"
+      },
+      "id": "cnbc_nov30",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "status": "verificata"
+    },
+    {
+      "name": "Milano Finanza — Borse oggi in diretta, 30 novembre 2026",
+      "tier": 2,
+      "url": "https://www.milanofinanza.it/news/borse-oggi-in-diretta-europa-attesa-al-rimbalzo-sull-ai-occhio-alla-fed-unicredit-generali-e-banco-bpm-202611300822556839",
+      "published": "2026-11-30",
+      "event_date": "2026-11-30",
+      "claims": [
+        "Piazza Affari chiude a +0,04% a 49.294 punti",
+        "Prysmian +4,25%, Technoprobe +3%, STMicroelectronics +3,4%",
+        "Prysmian sale per il legame con i data center legati all'intelligenza artificiale"
+      ],
+      "access": "Testo del live blog indicizzato dalla ricerca web.",
+      "label": {
+        "it": "Milano Finanza, 30 novembre 2026",
+        "en": "Milano Finanza, 30 Nov 2026"
+      },
+      "id": "mf_nov30",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "status": "verificata"
+    },
+    {
+      "name": "Eurostat — Euro area annual inflation up to 4.0% (flash 4 Nov; confermato 18 Nov 2026)",
+      "tier": 1,
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-04112026-ap",
+      "published": "2026-11-04",
+      "event_date": "2026-10 (mese di riferimento)",
+      "claims": [
+        "Inflazione dell'area euro a ottobre 2026: 4,0%, da 3,8% di settembre",
+        "Un anno prima: 2,1%",
+        "Energia: +20,8% (stima flash)"
+      ],
+      "access": "Tabella e testo del comunicato letti dall'indice della ricerca web su ec.europa.eu; conferma del 18 novembre sulla pagina Euro indicators.",
+      "label": {
+        "it": "Eurostat, 4 e 18 novembre 2026",
+        "en": "Eurostat, 4 and 18 Nov 2026"
+      },
+      "id": "eurostat_oct26",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "status": "verificata"
+    },
+    {
+      "name": "Radiocor — Economia e finanza: gli avvenimenti di martedì 1 dicembre",
+      "tier": 2,
+      "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/economia-e-finanza-gli-avvenimenti-di-martedi--1-dicembre-nRC_30112026_1935_660164071.html",
+      "published": "2026-11-30",
+      "event_date": "2026-12-01",
+      "claims": [
+        "Italia: PMI manifatturiero ore 9,45",
+        "Italia: PIL finale del III trimestre ore 10,00 (Istat, conti economici trimestrali)",
+        "Eurozona: inflazione, stima flash di novembre ore 11,00",
+        "Stati Uniti: indice ISM manifatturiero ore 16,00"
+      ],
+      "access": "Agenda letta dall'indice della ricerca web.",
+      "label": {
+        "it": "Radiocor, agenda del 1 dicembre",
+        "en": "Radiocor agenda for 1 Dec"
+      },
+      "id": "radiocor_dec1",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "status": "verificata"
+    },
+    {
+      "name": "BCE — Calendario delle riunioni del Consiglio direttivo",
+      "tier": 1,
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "published": "2026",
+      "event_date": "2026-12-16/17",
+      "claims": [
+        "16-17 dicembre 2026: riunione di politica monetaria a Francoforte, conferenza stampa il 17"
+      ],
+      "access": "Calendario letto dall'indice della ricerca web su ecb.europa.eu.",
+      "label": {
+        "it": "BCE, calendario delle riunioni",
+        "en": "ECB meeting calendar"
+      },
+      "id": "ecb_cal",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "status": "verificata"
+    },
+    {
+      "name": "BCE — Decisioni di politica monetaria, 29 ottobre 2026",
+      "tier": 1,
+      "url": "https://www.bancaditalia.it/media/bce-comunicati/documenti/2026/ecb.mp261029.it.pdf",
+      "published": "2026-10-29",
+      "event_date": "2026-10-29",
+      "claims": [
+        "Tassi invariati: depositi 2,50%, rifinanziamento principale 2,65%, marginale 2,90%",
+        "I prezzi dell'energia continuano a salire: rischi al rialzo per l'inflazione e al ribasso per la crescita",
+        "Decisioni riunione per riunione, senza vincolarsi a un percorso dei tassi",
+        "Obiettivo: inflazione al 2% a medio termine"
+      ],
+      "access": "PDF ufficiale (traduzione Banca d'Italia) aperto e letto.",
+      "label": {
+        "it": "BCE, comunicato del 29 ottobre 2026",
+        "en": "ECB press release, 29 Oct 2026"
+      },
+      "id": "ecb_mp261029",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "status": "verificata"
+    }
+  ]
+}

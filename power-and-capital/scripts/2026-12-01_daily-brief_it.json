@@ -1,0 +1,264 @@
+{
+  "edition": "it",
+  "show": "THE DAILY BRIEF",
+  "dateline": "martedì 1 dicembre",
+  "date": "2026-12-01",
+  "risk": "low",
+  "research": "power-and-capital/research/2026-12-01_daily-brief.json",
+  "voice": "if_sara",
+  "speed": 1.12,
+  "mood": "pc_news",
+  "duration_range": [
+    45,
+    90
+  ],
+  "headline": "Oggi l'Europa misura la sua inflazione",
+  "hooks": [
+    "Alle 11 esce il numero che la BCE aspetta da un mese.",
+    "Oggi l'Europa misura la sua inflazione: ecco perché conta.",
+    "Quattro cose da sapere prima di iniziare la giornata."
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "layer": "fatti",
+      "graphic": {
+        "type": "headline",
+        "kicker": "Cosa sapere stamattina",
+        "big": "Oggi l'Europa misura la sua inflazione.",
+        "sub": "Il dato che la BCE aspetta prima del 17 dicembre.",
+        "src": [
+          "radiocor_dec1",
+          "ecb_cal"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Buongiorno. Oggi alle 11 esce il numero più atteso della settimana:"
+        },
+        {
+          "text": "l'inflazione dell'area euro."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 4.0,
+        "decimals": 1,
+        "suffix": "%",
+        "label": "Inflazione dell'area euro a ottobre. Un anno prima: 2,1%",
+        "src": [
+          "eurostat_oct26"
+        ]
+      },
+      "lines": [
+        {
+          "text": "A ottobre era al 4%: il doppio dell'obiettivo della BCE, che è il 2%."
+        },
+        {
+          "text": "Un anno prima era al 2,1%."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "analisi",
+      "graphic": {
+        "type": "points",
+        "title": "Cosa dirà il dato di oggi",
+        "items": [
+          "A novembre il petrolio è sceso molto",
+          "Le bollette però seguono con ritardo",
+          "Il dato dirà se il calo arriva già ai prezzi"
+        ]
+      },
+      "lines": [
+        {
+          "text": "A novembre il petrolio è sceso molto."
+        },
+        {
+          "text": "Il dato di oggi dirà se quel calo sta già arrivando ai prezzi."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "timeline",
+        "title": "La BCE fino a qui",
+        "src": [
+          "ecb_mp260910",
+          "ecb_mp261029",
+          "ecb_cal"
+        ],
+        "step": 0.7,
+        "items": [
+          {
+            "date": "10 settembre",
+            "text": "Tassi in rialzo di 0,25 punti: depositi al 2,50%",
+            "state": "done"
+          },
+          {
+            "date": "29 ottobre",
+            "text": "Tassi fermi",
+            "state": "done"
+          },
+          {
+            "date": "Oggi, ore 11",
+            "text": "Inflazione dell'area euro",
+            "state": "now"
+          },
+          {
+            "date": "17 dicembre",
+            "text": "Nuova decisione sui tassi",
+            "state": "next"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "La BCE ha alzato i tassi a settembre, li ha tenuti fermi a ottobre,"
+        },
+        {
+          "text": "e decide di nuovo il 17 dicembre."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "fatti",
+      "graphic": {
+        "type": "points",
+        "title": "Nella notte",
+        "src": "cnbc_nov30",
+        "items": [
+          "Wall Street chiude in rialzo: Nasdaq oltre +1%",
+          "Ma novembre si chiude in calo: Nasdaq −3,8%",
+          "Petrolio: −21% a novembre, il calo più forte da marzo 2020"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Ieri Wall Street ha chiuso in rialzo, trainata dalla tecnologia."
+        },
+        {
+          "text": "Ma novembre resta un mese negativo, e il petrolio ha perso quasi il 21%."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "fatti",
+      "graphic": {
+        "type": "agenda",
+        "title": "Oggi in agenda",
+        "src": "radiocor_dec1",
+        "items": [
+          {
+            "time": "09:45",
+            "what": "Italia: indice PMI",
+            "note": "Manifattura, novembre"
+          },
+          {
+            "time": "10:00",
+            "what": "Istat: PIL del terzo trimestre",
+            "note": "Dato finale"
+          },
+          {
+            "time": "11:00",
+            "what": "Inflazione dell'area euro",
+            "note": "Stima flash di novembre"
+          },
+          {
+            "time": "16:00",
+            "what": "Stati Uniti: indice ISM",
+            "note": "Manifattura, novembre"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "In agenda anche il PIL italiano del terzo trimestre, alle 10,"
+        },
+        {
+          "text": "e l'indice ISM della manifattura americana, alle 16."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "scenari",
+      "graphic": {
+        "type": "paths",
+        "title": "Cosa può succedere alle 11",
+        "src": [
+          "eurostat_oct26",
+          "ecb_mp261029"
+        ],
+        "a": {
+          "if": "Se l'inflazione scende sotto il 4%",
+          "then": "meno pressione sulla BCE: una pausa diventa possibile"
+        },
+        "b": {
+          "if": "Se resta al 4% o sale",
+          "then": "un nuovo rialzo a dicembre diventa più probabile"
+        }
+      },
+      "lines": [
+        {
+          "text": "Se l'inflazione scende, la BCE potrebbe prendersi una pausa."
+        },
+        {
+          "text": "Se resta al 4% o sale, un nuovo rialzo diventa più probabile."
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "lines": [
+        {
+          "text": "Stasera, il Daily Recap con tutto quello che è successo."
+        },
+        {
+          "text": "Le fonti sono nella descrizione."
+        }
+      ]
+    }
+  ],
+  "end": {
+    "sources": [
+      "eurostat_oct26",
+      "ecb_mp261029",
+      "ecb_cal",
+      "cnbc_nov30",
+      "radiocor_dec1"
+    ],
+    "cta": "Segui per capire cosa c'è dietro le notizie"
+  },
+  "caption": "Alle 11 esce l'inflazione dell'area euro di novembre: a ottobre era al 4%, il doppio dell'obiettivo della BCE. Ecco cosa sapere stamattina e cosa seguire oggi.\n\nFonti: Eurostat, 4 e 18 novembre 2026; BCE, comunicato del 29 ottobre 2026; BCE, calendario delle riunioni; CNBC, 30 novembre 2026; Radiocor, agenda del 1 dicembre.\nNon è consulenza finanziaria.",
+  "hashtags": [
+    "#economia",
+    "#inflazione",
+    "#BCE",
+    "#tassi",
+    "#mercati"
+  ],
+  "qc_score": {
+    "accuracy": 25,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 4,
+    "audio": 4,
+    "destination": 5,
+    "total": 93,
+    "note": ""
+  },
+  "brand": "power-and-capital"
+}

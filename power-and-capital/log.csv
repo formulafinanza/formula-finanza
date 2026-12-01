@@ -1,0 +1,7 @@
+date,edition,show,story_ids,format,category,risk,priority,qc_score,duration_s,status,buffer_post_id,channel,notes
+2026-11-30,it,THE DAILY RECAP,it-inflation|oil-november|markets|tomorrow,THE DAILY RECAP,mixed,low,,91,83.77,test,,,esempio di prova (non pubblicato)
+2026-11-30,en,THE DAILY RECAP,it-inflation|oil-november|markets|tomorrow,THE DAILY RECAP,mixed,low,,93,67.67,test,,,esempio di prova (non pubblicato)
+2026-12-01,it,THE DAILY BRIEF,ea-inflation-today|ecb-path|overnight|agenda,THE DAILY BRIEF,mixed,low,,93,56.93,test,,,esempio di prova (non pubblicato)
+2026-12-01,en,THE DAILY BRIEF,ea-inflation-today|ecb-path|overnight|agenda,THE DAILY BRIEF,mixed,low,,94,54.6,test,,,esempio di prova (non pubblicato)
+2026-10-29,it,BREAKING NOW,lagarde-exit,BREAKING NOW,CEO and corporate governance,high,,94,32.27,test,,,esempio di prova su evento del 29 ottobre (non pubblicato)
+2026-10-29,en,BREAKING NOW,lagarde-exit,BREAKING NOW,CEO and corporate governance,high,,95,33.4,test,,,esempio di prova su evento del 29 ottobre (non pubblicato)

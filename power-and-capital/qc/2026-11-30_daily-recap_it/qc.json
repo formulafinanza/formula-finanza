@@ -1,0 +1,262 @@
+{
+  "passed": true,
+  "brand": "power-and-capital",
+  "edition": "it",
+  "show": "THE DAILY RECAP",
+  "risk": "low",
+  "duration": 83.77,
+  "loudness": -15.14,
+  "true_peak": -1.85,
+  "cover_offset_ms": 1200,
+  "checks": [
+    {
+      "name": "size 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "30 fps",
+      "ok": true,
+      "detail": "30.00"
+    },
+    {
+      "name": "duration 60-95 s",
+      "ok": true,
+      "detail": "83.8s"
+    },
+    {
+      "name": "audio track",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "loudness -16..-12 LUFS",
+      "ok": true,
+      "detail": "-15.1 LUFS"
+    },
+    {
+      "name": "true peak < -1 dB",
+      "ok": true,
+      "detail": "-1.9 dBTP"
+    },
+    {
+      "name": "every line voiced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "text inside safe zones, no overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources in registry, complete records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "at least one Tier 1 source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every Fatti scene cites a verified source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources listed on the end card and in the caption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "single language (it)",
+      "ok": true,
+      "detail": "it=99 en=11"
+    },
+    {
+      "name": "scenarios worded as uncertain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no Money Behind characters, places or sets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "voice not used by Money Behind",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "editorial_score": {
+    "accuracy": 24,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 8,
+    "visual": 9,
+    "language": 4,
+    "audio": 4,
+    "destination": 5,
+    "total": 91,
+    "note": "Accuratezza -1: due fonti lette solo dall'indice di ricerca (istat.it e CNBC), confermate da altre testate."
+  },
+  "lines": [
+    {
+      "scene": 0,
+      "layer": "fatti",
+      "text": "Il petrolio chiude il calo mensile più forte da marzo 2020.",
+      "spoken": "Il petrolio chiude il calo mensile più forte da marzo duemilaventi.",
+      "sec": 3.78
+    },
+    {
+      "scene": 0,
+      "layer": "fatti",
+      "text": "Eppure in Italia l'energia costa sempre di più.",
+      "spoken": "Eppure in Italia l'energia costa sempre di più.",
+      "sec": 2.6
+    },
+    {
+      "scene": 0,
+      "layer": "fatti",
+      "text": "Ecco la giornata in quattro notizie.",
+      "spoken": "Ecco la giornata in quattro notizie.",
+      "sec": 2.13
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "Primo: per l'Istat l'inflazione di novembre è al 5,5%.",
+      "spoken": "Primo: per l'Istat l'inflazione di novembre è al cinque virgola cinque per cento.",
+      "sec": 4.37
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "Ferma, come a ottobre.",
+      "spoken": "Ferma, come a ottobre.",
+      "sec": 1.53
+    },
+    {
+      "scene": 2,
+      "layer": "fatti",
+      "text": "Il motivo è l'energia: più 32,4% in un anno.",
+      "spoken": "Il motivo è l'energia: più trentadue virgola quattro per cento in un anno.",
+      "sec": 4.28
+    },
+    {
+      "scene": 2,
+      "layer": "fatti",
+      "text": "Quella a prezzo regolamentato, più 62,7%.",
+      "spoken": "Quella a prezzo regolamentato, più sessantadue virgola sette per cento.",
+      "sec": 3.93
+    },
+    {
+      "scene": 3,
+      "layer": "analisi",
+      "text": "Tolti energia e cibo fresco, l'inflazione scende all'1,8%.",
+      "spoken": "Tolti energia e cibo fresco, l'inflazione scende all'uno virgola otto per cento.",
+      "sec": 4.75
+    },
+    {
+      "scene": 3,
+      "layer": "analisi",
+      "text": "Il rincaro, per ora, resta concentrato sull'energia.",
+      "spoken": "Il rincaro, per ora, resta concentrato sull'energia.",
+      "sec": 3.03
+    },
+    {
+      "scene": 4,
+      "layer": "fatti",
+      "text": "Secondo: il petrolio.",
+      "spoken": "Secondo: il petrolio.",
+      "sec": 1.61
+    },
+    {
+      "scene": 4,
+      "layer": "fatti",
+      "text": "A novembre ha perso quasi il 21%.",
+      "spoken": "A novembre ha perso quasi il ventuno per cento.",
+      "sec": 2.61
+    },
+    {
+      "scene": 5,
+      "layer": "analisi",
+      "text": "Perché le bollette non scendono? Tariffe e contratti si aggiornano in ritardo.",
+      "spoken": "Perché le bollette non scendono? Tariffe e contratti si aggiornano in ritardo.",
+      "sec": 4.27
+    },
+    {
+      "scene": 5,
+      "layer": "analisi",
+      "text": "E luce e gas seguono soprattutto il prezzo del gas, non solo il greggio.",
+      "spoken": "E luce e gas seguono soprattutto il prezzo del gas, non solo il greggio.",
+      "sec": 3.91
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "Terzo: Piazza Affari chiude quasi piatta, più 0,04%.",
+      "spoken": "Terzo: Piazza Affari chiude quasi piatta, più zero virgola zero quattro per cento.",
+      "sec": 4.72
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "Corrono i titoli legati a chip e data center.",
+      "spoken": "Corrono i titoli legati a chip e data center.",
+      "sec": 2.49
+    },
+    {
+      "scene": 7,
+      "layer": "fatti",
+      "text": "A Wall Street il Nasdaq sale di oltre l'1%, ma chiude novembre a meno 3,8%.",
+      "spoken": "A Wall Street il Nasdaq sale di oltre l'uno per cento, ma chiude novembre a meno tre virgola otto per cento.",
+      "sec": 6.53
+    },
+    {
+      "scene": 8,
+      "layer": "fatti",
+      "text": "Quarto: domani alle 11 arriva l'inflazione dell'area euro.",
+      "spoken": "Quarto: domani alle undici arriva l'inflazione dell'area euro.",
+      "sec": 3.5
+    },
+    {
+      "scene": 8,
+      "layer": "fatti",
+      "text": "A ottobre era al 4%.",
+      "spoken": "A ottobre era al quattro per cento.",
+      "sec": 1.93
+    },
+    {
+      "scene": 9,
+      "layer": "scenari",
+      "text": "La BCE decide il 17 dicembre.",
+      "spoken": "La Bi Ci E decide il diciassette dicembre.",
+      "sec": 2.51
+    },
+    {
+      "scene": 9,
+      "layer": "scenari",
+      "text": "Se l'inflazione resta vicina al 4%, potrebbe crescere la pressione per un nuovo rialzo.",
+      "spoken": "Se l'inflazione resta vicina al quattro per cento, potrebbe crescere la pressione per un nuovo rialzo.",
+      "sec": 5.89
+    },
+    {
+      "scene": 9,
+      "layer": "scenari",
+      "text": "Se rallenta, la BCE potrebbe fermarsi.",
+      "spoken": "Se rallenta, la Bi Ci E potrebbe fermarsi.",
+      "sec": 2.39
+    },
+    {
+      "scene": 10,
+      "layer": null,
+      "text": "Fonti in descrizione. Domattina, il Daily Brief.",
+      "spoken": "Fonti in descrizione. Domattina, il Daily Brief.",
+      "sec": 2.77
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "edition": "en",
+  "show": "THE DAILY RECAP",
+  "dateline": "Monday 30 November",
+  "date": "2026-11-30",
+  "risk": "low",
+  "research": "power-and-capital/research/2026-11-30_daily-recap.json",
+  "voice": "bm_daniel",
+  "speed": 1.05,
+  "mood": "pc_news",
+  "duration_range": [
+    55,
+    95
+  ],
+  "headline": "Oil just had its worst month since 2020",
+  "hooks": [
+    "Oil just had its worst month since March 2020. So why are Europe's energy bills still rising?",
+    "Four stories that explain Monday's economy.",
+    "Wall Street bounced today. November still ended in the red."
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "layer": "fatti",
+      "graphic": {
+        "type": "headline",
+        "kicker": "The day in four stories",
+        "big": "Oil just had its worst month since 2020.",
+        "sub": "So why are Europe's energy bills still rising?",
+        "src": [
+          "cnbc_nov30",
+          "istat_nov26"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Oil just had its worst month since March 2020.",
+          "say": "Oil just had its worst month since March twenty twenty."
+        },
+        {
+          "text": "So why are energy bills in Europe still climbing?"
+        },
+        {
+          "text": "Here's Monday, in four stories."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 21,
+        "prefix": "−",
+        "suffix": "%",
+        "tone": "red",
+        "label": "Crude oil in November: the biggest monthly drop since March 2020",
+        "src": "cnbc_nov30"
+      },
+      "lines": [
+        {
+          "text": "First, oil. Crude finished November down almost 21%."
+        },
+        {
+          "text": "Forecasters, including the International Energy Agency, see a supply surplus ahead."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 3.8,
+        "decimals": 1,
+        "prefix": "−",
+        "suffix": "%",
+        "label": "Nasdaq in November, despite Monday's gain",
+        "src": "cnbc_nov30"
+      },
+      "lines": [
+        {
+          "text": "Second, Wall Street. Tech led a rebound, with the Nasdaq up more than 1%."
+        },
+        {
+          "text": "But November still ended in the red: the Nasdaq lost 3.8%."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "fatti",
+      "graphic": {
+        "type": "bars",
+        "title": "Italy, November: prices vs a year ago",
+        "src": [
+          "istat_nov26",
+          "askanews_nov26"
+        ],
+        "items": [
+          {
+            "label": "Regulated energy",
+            "value": 62.7,
+            "display": "+62.7%",
+            "tone": "red"
+          },
+          {
+            "label": "Energy overall",
+            "value": 32.4,
+            "display": "+32.4%",
+            "tone": "red"
+          },
+          {
+            "label": "Fresh food",
+            "value": 7.6,
+            "display": "+7.6%"
+          },
+          {
+            "label": "Shopping basket",
+            "value": 2.6,
+            "display": "+2.6%"
+          },
+          {
+            "label": "Core inflation",
+            "value": 1.8,
+            "display": "+1.8%",
+            "tone": "gold"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Third, Italy. Inflation held at 5.5% in November, according to Istat."
+        },
+        {
+          "text": "Energy prices are up 32% on a year ago."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "analisi",
+      "graphic": {
+        "type": "points",
+        "title": "Why bills lag behind oil",
+        "items": [
+          "Oil reprices daily; tariffs and contracts reset later",
+          "Power and gas bills track gas prices, not just crude",
+          "If the drop lasts, relief could come later"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Why the gap? Household tariffs and contracts reset with a delay."
+        },
+        {
+          "text": "And power and gas bills follow gas prices, not just crude."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "fatti",
+      "graphic": {
+        "type": "agenda",
+        "title": "Tomorrow (Central European Time)",
+        "src": [
+          "radiocor_dec1",
+          "eurostat_oct26"
+        ],
+        "items": [
+          {
+            "time": "10:00",
+            "what": "Italy: third-quarter GDP",
+            "note": "Final reading, Istat"
+          },
+          {
+            "time": "11:00",
+            "what": "Euro-area inflation",
+            "note": "November flash estimate. October: 4.0%"
+          },
+          {
+            "time": "16:00",
+            "what": "US: ISM manufacturing",
+            "note": "November"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Fourth, what's next. Tomorrow at 11:00 Central European Time, Eurostat publishes euro-area inflation.",
+          "say": "Fourth, what's next. Tomorrow at eleven, Central European Time, Eurostat publishes euro area inflation."
+        },
+        {
+          "text": "In October it was 4%."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "scenari",
+      "graphic": {
+        "type": "paths",
+        "title": "Why the ECB cares: it decides on 17 December",
+        "src": [
+          "ecb_cal",
+          "ecb_mp261029"
+        ],
+        "a": {
+          "if": "If inflation stays near 4%",
+          "then": "pressure for another rate hike could build"
+        },
+        "b": {
+          "if": "If it eases along with oil",
+          "then": "the ECB could hold"
+        }
+      },
+      "lines": [
+        {
+          "text": "The ECB meets on December 17.",
+          "say": "The E C B meets on December seventeenth."
+        },
+        {
+          "text": "If inflation stays near 4%, pressure for another hike could build."
+        },
+        {
+          "text": "If it eases, the bank could hold."
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "lines": [
+        {
+          "text": "Sources are in the caption."
+        },
+        {
+          "text": "See you tomorrow morning for the Daily Brief."
+        }
+      ]
+    }
+  ],
+  "end": {
+    "sources": [
+      "cnbc_nov30",
+      "istat_nov26",
+      "eurostat_oct26",
+      "ecb_mp261029"
+    ],
+    "cta": "Follow to understand the forces behind the news"
+  },
+  "caption": "Oil just had its biggest monthly drop since March 2020, yet Italian energy prices are up 32% on a year ago. Monday, 30 November, in four stories.\n\nSources: CNBC, 30 Nov 2026; Istat (Italian statistics office), 30 Nov 2026; Eurostat, 4 and 18 Nov 2026; ECB press release, 29 Oct 2026.\nNot financial advice.",
+  "hashtags": [
+    "#economy",
+    "#oil",
+    "#inflation",
+    "#ECB",
+    "#stocks"
+  ],
+  "qc_score": {
+    "accuracy": 24,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 5,
+    "audio": 4,
+    "destination": 5,
+    "total": 93,
+    "note": "Accuracy -1: istat.it and CNBC read via search index; confirmed elsewhere."
+  },
+  "brand": "power-and-capital"
+}

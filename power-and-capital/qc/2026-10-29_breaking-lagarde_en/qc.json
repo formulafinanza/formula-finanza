@@ -1,0 +1,171 @@
+{
+  "passed": true,
+  "brand": "power-and-capital",
+  "edition": "en",
+  "show": "BREAKING NOW",
+  "risk": "high",
+  "duration": 33.4,
+  "loudness": -15.15,
+  "true_peak": -2.39,
+  "cover_offset_ms": 1200,
+  "checks": [
+    {
+      "name": "size 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "30 fps",
+      "ok": true,
+      "detail": "30.00"
+    },
+    {
+      "name": "duration 20-45 s",
+      "ok": true,
+      "detail": "33.4s"
+    },
+    {
+      "name": "audio track",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "loudness -16..-12 LUFS",
+      "ok": true,
+      "detail": "-15.2 LUFS"
+    },
+    {
+      "name": "true peak < -1 dB",
+      "ok": true,
+      "detail": "-2.4 dBTP"
+    },
+    {
+      "name": "every line voiced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "text inside safe zones, no overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources in registry, complete records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "at least one Tier 1 source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every Fatti scene cites a verified source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources listed on the end card and in the caption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "single language (en)",
+      "ok": true,
+      "detail": "it=0 en=38"
+    },
+    {
+      "name": "scenarios worded as uncertain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no Money Behind characters, places or sets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "voice not used by Money Behind",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "editorial_score": {
+    "accuracy": 25,
+    "sources": 15,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 5,
+    "audio": 4,
+    "destination": 5,
+    "total": 95,
+    "note": "High risk (market-sensitive): draft only, needs Matteo's approval."
+  },
+  "lines": [
+    {
+      "scene": 0,
+      "layer": "fatti",
+      "text": "Breaking from the European Central Bank.",
+      "spoken": "Breaking from the European Central Bank.",
+      "sec": 2.14
+    },
+    {
+      "scene": 0,
+      "layer": "fatti",
+      "text": "Christine Lagarde will step down as president on February 7, 2027.",
+      "spoken": "Christine Lagarde will step down as president on February seventh, twenty twenty-seven.",
+      "sec": 4.68
+    },
+    {
+      "scene": 0,
+      "layer": "fatti",
+      "text": "Her term was due to end in October 2027.",
+      "spoken": "Her term was due to end in October twenty twenty-seven.",
+      "sec": 3.07
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "She told the Governing Council and European Council President António Costa today.",
+      "spoken": "She told the Governing Council and European Council President António Costa today.",
+      "sec": 4.82
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "The European Council will appoint her successor.",
+      "spoken": "The European Council will appoint her successor.",
+      "sec": 2.5
+    },
+    {
+      "scene": 2,
+      "layer": "fatti",
+      "text": "Whoever replaces her will steer interest rates for 21 countries.",
+      "spoken": "Whoever replaces her will steer interest rates for twenty-one countries.",
+      "sec": 3.95
+    },
+    {
+      "scene": 3,
+      "layer": "fatti",
+      "text": "Also today, the ECB held rates: the deposit rate stays at 2.50%.",
+      "spoken": "Also today, the E C B held rates: the deposit rate stays at two point five percent.",
+      "sec": 5.23
+    },
+    {
+      "scene": 4,
+      "layer": null,
+      "text": "Sources are in the caption.",
+      "spoken": "Sources are in the caption.",
+      "sec": 1.49
+    },
+    {
+      "scene": 4,
+      "layer": null,
+      "text": "More in tonight's Daily Recap.",
+      "spoken": "More in tonight's Daily Recap.",
+      "sec": 1.81
+    }
+  ]
+}

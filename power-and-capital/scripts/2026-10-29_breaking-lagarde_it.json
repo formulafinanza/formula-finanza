@@ -1,0 +1,180 @@
+{
+  "edition": "it",
+  "show": "BREAKING NOW",
+  "dateline": "29 ottobre 2026",
+  "date": "2026-10-29",
+  "risk": "high",
+  "breaking": true,
+  "research": "power-and-capital/research/2026-10-29_breaking-lagarde.json",
+  "voice": "if_sara",
+  "speed": 1.12,
+  "mood": "pc_breaking",
+  "duration_range": [
+    20,
+    45
+  ],
+  "headline": "Lagarde lascerà la BCE il 7 febbraio 2027",
+  "hooks": [
+    "Ultim'ora: Christine Lagarde lascerà la BCE in anticipo.",
+    "La BCE cambierà presidente prima del previsto.",
+    "Chi guida i tassi di 21 paesi lascerà a febbraio."
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "layer": "fatti",
+      "graphic": {
+        "type": "headline",
+        "alert": true,
+        "kicker": "Banca centrale europea",
+        "big": "Lagarde lascerà la BCE il 7 febbraio 2027.",
+        "sub": "Il mandato scadeva a ottobre 2027.",
+        "src": [
+          "ecb_lagarde",
+          "teleborsa_lagarde"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Ultim'ora dalla BCE."
+        },
+        {
+          "text": "Christine Lagarde lascerà la presidenza il 7 febbraio 2027."
+        },
+        {
+          "text": "Il suo mandato scadeva a ottobre 2027."
+        }
+      ]
+    },
+    {
+      "layer": "fatti",
+      "src_ok": true,
+      "graphic": {
+        "type": "source",
+        "kind": "Comunicato stampa",
+        "issuer": "Banca centrale europea",
+        "date": "29 ottobre 2026",
+        "domain": "ecb.europa.eu",
+        "doc_title": "La Presidente della BCE Lagarde lascerà l'incarico il 7 febbraio 2027",
+        "points": [
+          "Lagarde ne ha informato il Consiglio direttivo e il presidente del Consiglio europeo, António Costa",
+          "Il successore sarà nominato dal Consiglio europeo (articolo 283 del Trattato)"
+        ],
+        "src": [
+          "ecb_lagarde",
+          "bdi_gc261030"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Lo ha comunicato oggi al Consiglio direttivo e al presidente del Consiglio europeo."
+        },
+        {
+          "text": "Il successore lo nominerà il Consiglio europeo."
+        }
+      ]
+    },
+    {
+      "layer": "fatti",
+      "graphic": {
+        "type": "map",
+        "highlight": [
+          "AUT",
+          "BEL",
+          "BGR",
+          "HRV",
+          "CYP",
+          "EST",
+          "FIN",
+          "FRA",
+          "DEU",
+          "GRC",
+          "IRL",
+          "ITA",
+          "LVA",
+          "LTU",
+          "LUX",
+          "MLT",
+          "NLD",
+          "PRT",
+          "SVK",
+          "SVN",
+          "ESP"
+        ],
+        "big": "21",
+        "label": "paesi con gli stessi tassi della BCE",
+        "src": "ecb_bulgaria",
+        "height": 500,
+        "focus": [
+          "ESP",
+          "IRL",
+          "FIN",
+          "CYP",
+          "GRC",
+          "EST"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Chi prenderà il suo posto guiderà i tassi di 21 paesi, Italia compresa."
+        }
+      ]
+    },
+    {
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 2.5,
+        "decimals": 2,
+        "suffix": "%",
+        "label": "Tasso sui depositi: invariato oggi",
+        "src": "ecb_mp261029"
+      },
+      "lines": [
+        {
+          "text": "Oggi la BCE ha anche lasciato i tassi fermi: depositi al 2,50%."
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "lines": [
+        {
+          "text": "Le fonti sono nella descrizione."
+        },
+        {
+          "text": "Aggiornamenti stasera nel Daily Recap."
+        }
+      ]
+    }
+  ],
+  "end": {
+    "sources": [
+      "ecb_lagarde",
+      "ecb_mp261029",
+      "teleborsa_lagarde"
+    ],
+    "cta": "Segui per capire cosa c'è dietro le notizie"
+  },
+  "caption": "Ultim'ora: Christine Lagarde lascerà la presidenza della BCE il 7 febbraio 2027, prima della scadenza del mandato (ottobre 2027). Il successore sarà nominato dal Consiglio europeo.\n\nFonti: BCE, comunicato sulla presidenza e decisioni sui tassi, 29 ottobre 2026 (ecb.europa.eu); Teleborsa, 29 ottobre 2026.\nNon è consulenza finanziaria.",
+  "hashtags": [
+    "#BCE",
+    "#Lagarde",
+    "#economia",
+    "#tassi"
+  ],
+  "qc_score": {
+    "accuracy": 25,
+    "sources": 15,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 4,
+    "audio": 4,
+    "destination": 5,
+    "total": 94,
+    "note": "Rischio alto (notizia che può muovere i mercati): va in bozza e aspetta l'approvazione di Matteo."
+  },
+  "brand": "power-and-capital"
+}

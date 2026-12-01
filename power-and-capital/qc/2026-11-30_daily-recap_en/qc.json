@@ -1,0 +1,234 @@
+{
+  "passed": true,
+  "brand": "power-and-capital",
+  "edition": "en",
+  "show": "THE DAILY RECAP",
+  "risk": "low",
+  "duration": 67.67,
+  "loudness": -15.33,
+  "true_peak": -2.29,
+  "cover_offset_ms": 1200,
+  "checks": [
+    {
+      "name": "size 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "30 fps",
+      "ok": true,
+      "detail": "30.00"
+    },
+    {
+      "name": "duration 55-95 s",
+      "ok": true,
+      "detail": "67.7s"
+    },
+    {
+      "name": "audio track",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "loudness -16..-12 LUFS",
+      "ok": true,
+      "detail": "-15.3 LUFS"
+    },
+    {
+      "name": "true peak < -1 dB",
+      "ok": true,
+      "detail": "-2.3 dBTP"
+    },
+    {
+      "name": "every line voiced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "text inside safe zones, no overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources in registry, complete records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "at least one Tier 1 source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every Fatti scene cites a verified source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources listed on the end card and in the caption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "single language (en)",
+      "ok": true,
+      "detail": "it=0 en=51"
+    },
+    {
+      "name": "scenarios worded as uncertain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no Money Behind characters, places or sets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "voice not used by Money Behind",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "editorial_score": {
+    "accuracy": 24,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 5,
+    "audio": 4,
+    "destination": 5,
+    "total": 93,
+    "note": "Accuracy -1: istat.it and CNBC read via search index; confirmed elsewhere."
+  },
+  "lines": [
+    {
+      "scene": 0,
+      "layer": "fatti",
+      "text": "Oil just had its worst month since March 2020.",
+      "spoken": "Oil just had its worst month since March twenty twenty.",
+      "sec": 2.97
+    },
+    {
+      "scene": 0,
+      "layer": "fatti",
+      "text": "So why are energy bills in Europe still climbing?",
+      "spoken": "So why are energy bills in Europe still climbing?",
+      "sec": 2.65
+    },
+    {
+      "scene": 0,
+      "layer": "fatti",
+      "text": "Here's Monday, in four stories.",
+      "spoken": "Here's Monday, in four stories.",
+      "sec": 2.04
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "First, oil. Crude finished November down almost 21%.",
+      "spoken": "First, oil. Crude finished November down almost twenty-one percent.",
+      "sec": 3.67
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "Forecasters, including the International Energy Agency, see a supply surplus ahead.",
+      "spoken": "Forecasters, including the International Energy Agency, see a supply surplus ahead.",
+      "sec": 4.85
+    },
+    {
+      "scene": 2,
+      "layer": "fatti",
+      "text": "Second, Wall Street. Tech led a rebound, with the Nasdaq up more than 1%.",
+      "spoken": "Second, Wall Street. Tech led a rebound, with the Nasdaq up more than one percent.",
+      "sec": 4.38
+    },
+    {
+      "scene": 2,
+      "layer": "fatti",
+      "text": "But November still ended in the red: the Nasdaq lost 3.8%.",
+      "spoken": "But November still ended in the red: the Nasdaq lost three point eight percent.",
+      "sec": 4.23
+    },
+    {
+      "scene": 3,
+      "layer": "fatti",
+      "text": "Third, Italy. Inflation held at 5.5% in November, according to Istat.",
+      "spoken": "Third, Italy. Inflation held at five point five percent in November, according to Istat.",
+      "sec": 5.13
+    },
+    {
+      "scene": 3,
+      "layer": "fatti",
+      "text": "Energy prices are up 32% on a year ago.",
+      "spoken": "Energy prices are up thirty-two percent on a year ago.",
+      "sec": 3.23
+    },
+    {
+      "scene": 4,
+      "layer": "analisi",
+      "text": "Why the gap? Household tariffs and contracts reset with a delay.",
+      "spoken": "Why the gap? Household tariffs and contracts reset with a delay.",
+      "sec": 3.5
+    },
+    {
+      "scene": 4,
+      "layer": "analisi",
+      "text": "And power and gas bills follow gas prices, not just crude.",
+      "spoken": "And power and gas bills follow gas prices, not just crude.",
+      "sec": 3.38
+    },
+    {
+      "scene": 5,
+      "layer": "fatti",
+      "text": "Fourth, what's next. Tomorrow at 11:00 Central European Time, Eurostat publishes euro-area inflation.",
+      "spoken": "Fourth, what's next. Tomorrow at eleven, Central European Time, Eurostat publishes euro area inflation.",
+      "sec": 6.35
+    },
+    {
+      "scene": 5,
+      "layer": "fatti",
+      "text": "In October it was 4%.",
+      "spoken": "In October it was four percent.",
+      "sec": 1.96
+    },
+    {
+      "scene": 6,
+      "layer": "scenari",
+      "text": "The ECB meets on December 17.",
+      "spoken": "The E C B meets on December seventeenth.",
+      "sec": 2.77
+    },
+    {
+      "scene": 6,
+      "layer": "scenari",
+      "text": "If inflation stays near 4%, pressure for another hike could build.",
+      "spoken": "If inflation stays near four percent, pressure for another hike could build.",
+      "sec": 4.13
+    },
+    {
+      "scene": 6,
+      "layer": "scenari",
+      "text": "If it eases, the bank could hold.",
+      "spoken": "If it eases, the bank could hold.",
+      "sec": 2.0
+    },
+    {
+      "scene": 7,
+      "layer": null,
+      "text": "Sources are in the caption.",
+      "spoken": "Sources are in the caption.",
+      "sec": 1.66
+    },
+    {
+      "scene": 7,
+      "layer": null,
+      "text": "See you tomorrow morning for the Daily Brief.",
+      "spoken": "See you tomorrow morning for the Daily Brief.",
+      "sec": 2.47
+    }
+  ]
+}

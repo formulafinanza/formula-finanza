@@ -1,0 +1,180 @@
+{
+  "edition": "en",
+  "show": "BREAKING NOW",
+  "dateline": "29 October 2026",
+  "date": "2026-10-29",
+  "risk": "high",
+  "breaking": true,
+  "research": "power-and-capital/research/2026-10-29_breaking-lagarde.json",
+  "voice": "bf_isabella",
+  "speed": 1.06,
+  "mood": "pc_breaking",
+  "duration_range": [
+    20,
+    45
+  ],
+  "headline": "Lagarde will leave the ECB on 7 February 2027",
+  "hooks": [
+    "Breaking: Christine Lagarde is leaving the ECB early.",
+    "The ECB will change president sooner than planned.",
+    "The woman who sets rates for 21 countries is stepping down."
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "layer": "fatti",
+      "graphic": {
+        "type": "headline",
+        "alert": true,
+        "kicker": "European Central Bank",
+        "big": "Lagarde will leave the ECB on 7 February 2027.",
+        "sub": "Her term was due to end in October 2027.",
+        "src": [
+          "ecb_lagarde",
+          "teleborsa_lagarde"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Breaking from the European Central Bank."
+        },
+        {
+          "text": "Christine Lagarde will step down as president on February 7, 2027.",
+          "say": "Christine Lagarde will step down as president on February seventh, twenty twenty-seven."
+        },
+        {
+          "text": "Her term was due to end in October 2027.",
+          "say": "Her term was due to end in October twenty twenty-seven."
+        }
+      ]
+    },
+    {
+      "layer": "fatti",
+      "src_ok": true,
+      "graphic": {
+        "type": "source",
+        "kind": "Press release",
+        "issuer": "European Central Bank",
+        "date": "29 October 2026",
+        "domain": "ecb.europa.eu",
+        "doc_title": "ECB President Lagarde to step down on 7 February 2027",
+        "points": [
+          "She informed the Governing Council and European Council President António Costa",
+          "Her successor will be appointed by the European Council (Article 283 of the EU Treaty)"
+        ],
+        "src": "ecb_lagarde"
+      },
+      "lines": [
+        {
+          "text": "She told the Governing Council and European Council President António Costa today."
+        },
+        {
+          "text": "The European Council will appoint her successor."
+        }
+      ]
+    },
+    {
+      "layer": "fatti",
+      "graphic": {
+        "type": "map",
+        "highlight": [
+          "AUT",
+          "BEL",
+          "BGR",
+          "HRV",
+          "CYP",
+          "EST",
+          "FIN",
+          "FRA",
+          "DEU",
+          "GRC",
+          "IRL",
+          "ITA",
+          "LVA",
+          "LTU",
+          "LUX",
+          "MLT",
+          "NLD",
+          "PRT",
+          "SVK",
+          "SVN",
+          "ESP"
+        ],
+        "big": "21",
+        "label": "countries share the ECB's interest rates",
+        "src": "ecb_bulgaria",
+        "height": 500,
+        "focus": [
+          "ESP",
+          "IRL",
+          "FIN",
+          "CYP",
+          "GRC",
+          "EST"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Whoever replaces her will steer interest rates for 21 countries."
+        }
+      ]
+    },
+    {
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 2.5,
+        "decimals": 2,
+        "suffix": "%",
+        "label": "Deposit rate: unchanged today",
+        "src": "ecb_mp261029"
+      },
+      "lines": [
+        {
+          "text": "Also today, the ECB held rates: the deposit rate stays at 2.50%.",
+          "say": "Also today, the E C B held rates: the deposit rate stays at two point five percent."
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "lines": [
+        {
+          "text": "Sources are in the caption."
+        },
+        {
+          "text": "More in tonight's Daily Recap."
+        }
+      ]
+    }
+  ],
+  "end": {
+    "sources": [
+      "ecb_lagarde",
+      "ecb_mp261029",
+      "teleborsa_lagarde"
+    ],
+    "cta": "Follow to understand the forces behind the news"
+  },
+  "caption": "Breaking: Christine Lagarde will step down as ECB president on 7 February 2027, before her term was due to end in October 2027. The European Council will appoint her successor.\n\nSources: ECB release on the presidency, 29 Oct 2026 (ecb.europa.eu); ECB press release on rates, 29 Oct 2026; Teleborsa, 29 Oct 2026.\nNot financial advice.",
+  "hashtags": [
+    "#ECB",
+    "#Lagarde",
+    "#economy",
+    "#interestrates"
+  ],
+  "qc_score": {
+    "accuracy": 25,
+    "sources": 15,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 5,
+    "audio": 4,
+    "destination": 5,
+    "total": 95,
+    "note": "High risk (market-sensitive): draft only, needs Matteo's approval."
+  },
+  "brand": "power-and-capital"
+}
