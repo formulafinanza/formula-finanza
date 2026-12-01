@@ -19,8 +19,9 @@
       "timezone": "Europe/Rome",
       "destination": {
         "service": "tiktok",
-        "buffer_channel_id": null,
-        "status": "account da creare e collegare a Buffer"
+        "buffer_channel_id": "6b0ef68b8541f09ecb0b9ad8",
+        "buffer_name": "powerandcapital_i",
+        "status": "collegato al Buffer principale (My organization) il 1 dicembre 2026; pubblicazione automatica non ancora attiva"
       }
     },
     "en": {
