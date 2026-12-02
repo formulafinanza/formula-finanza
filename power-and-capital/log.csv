@@ -5,3 +5,6 @@ date,edition,show,story_ids,format,category,risk,priority,qc_score,duration_s,st
 2026-12-01,en,THE DAILY BRIEF,ea-inflation-today|ecb-path|overnight|agenda,THE DAILY BRIEF,mixed,low,,94,54.6,test,,,esempio di prova (non pubblicato)
 2026-10-29,it,BREAKING NOW,lagarde-exit,BREAKING NOW,CEO and corporate governance,high,,94,32.27,test,,,esempio di prova su evento del 29 ottobre (non pubblicato)
 2026-10-29,en,BREAKING NOW,lagarde-exit,BREAKING NOW,CEO and corporate governance,high,,95,33.4,test,,,esempio di prova su evento del 29 ottobre (non pubblicato)
+2026-12-02,it,THE DAILY BRIEF,buffett|fed-yields|ea-inflation|agenda,THE DAILY BRIEF,mixed,medium,87,90,84.6,draft,6b0fb593667b9591ec16bfa2,6b0ef7de8541f09ecb0ba85d,"TikTok: bozza Buffer, rischio medio (morte di Buffett) in settimana 1; esce solo se Matteo approva"
+2026-12-02,it,THE DAILY BRIEF,buffett|fed-yields|ea-inflation|agenda,THE DAILY BRIEF,mixed,medium,87,90,84.6,draft,6b0fb594a547c92df848cfcb,6b0f51558541f09ecb117d48,"Instagram: bozza Buffer, rischio medio (morte di Buffett) in settimana 1; esce solo se Matteo approva"
+2026-12-02,en,THE DAILY BRIEF,buffett|fed-yields|ea-inflation|agenda,THE DAILY BRIEF,mixed,medium,87,92,78.03,archived,,,"edizione Global archiviata, nessun canale"

@@ -1,0 +1,290 @@
+{
+  "passed": true,
+  "brand": "power-and-capital",
+  "edition": "en",
+  "show": "THE DAILY BRIEF",
+  "risk": "medium",
+  "duration": 78.03,
+  "loudness": -14.3,
+  "true_peak": -2.17,
+  "cover_offset_ms": 1200,
+  "checks": [
+    {
+      "name": "size 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "30 fps",
+      "ok": true,
+      "detail": "30.00"
+    },
+    {
+      "name": "duration 45-90 s",
+      "ok": true,
+      "detail": "78.0s"
+    },
+    {
+      "name": "audio track",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "loudness -16..-12 LUFS",
+      "ok": true,
+      "detail": "-14.3 LUFS"
+    },
+    {
+      "name": "true peak < -1 dB",
+      "ok": true,
+      "detail": "-2.2 dBTP"
+    },
+    {
+      "name": "every line voiced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "text inside safe zones, no overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources in registry, complete records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "at least one Tier 1 source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every Fatti scene cites a verified source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources listed on the end card and in the caption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "single language (en)",
+      "ok": true,
+      "detail": "it=1 en=66"
+    },
+    {
+      "name": "scenarios worded as uncertain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opens with a kinetic hook scene that cites a source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first sentence ends within ~3 s",
+      "ok": true,
+      "detail": "1.89 s"
+    },
+    {
+      "name": "no greeting, channel intro or generic opener",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hook technique declared",
+      "ok": true,
+      "detail": "frase ad effetto"
+    },
+    {
+      "name": "opening technique differs from the previous video",
+      "ok": true,
+      "detail": "previous: domanda provocatoria"
+    },
+    {
+      "name": "closing: memorable line, question or call to comment",
+      "ok": true,
+      "detail": "commento"
+    },
+    {
+      "name": "hook review passed (7 questions)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no Money Behind characters, places or sets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "voice not used by Money Behind",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "editorial_score": {
+    "accuracy": 24,
+    "sources": 13,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 5,
+    "audio": 4,
+    "destination": 5,
+    "total": 92,
+    "note": "Eurostat page could not be opened (automated block): figures confirmed by Teleborsa and Teleborsa/ANSA. Exact Treasury level not quoted (only 'above 5%'). Archived only, no channel."
+  },
+  "lines": [
+    {
+      "scene": 0,
+      "layer": null,
+      "text": "Finance has lost Warren Buffett.",
+      "spoken": "Finance has lost Warren Buffett.",
+      "sec": 1.79
+    },
+    {
+      "scene": 0,
+      "layer": null,
+      "text": "But the number markets are watching is 5%.",
+      "spoken": "But the number markets are watching is five percent.",
+      "sec": 2.39
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "Berkshire Hathaway announced his death on Tuesday evening, US time.",
+      "spoken": "Berkshire Hathaway announced his death on Tuesday evening, US time.",
+      "sec": 3.47
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "He was 96.",
+      "spoken": "He was ninety-six.",
+      "sec": 1.03
+    },
+    {
+      "scene": 2,
+      "layer": "fatti",
+      "text": "But the company had already changed hands: Greg Abel is CEO, his son Howard is chairman.",
+      "spoken": "But the company had already changed hands: Greg Abel is CEO, his son Howard is chairman.",
+      "sec": 5.1
+    },
+    {
+      "scene": 3,
+      "layer": "fatti",
+      "text": "On Tuesday, the 10-year Treasury yield climbed above 5%.",
+      "spoken": "On Tuesday, the ten-year Treasury yield climbed above five percent.",
+      "sec": 3.5
+    },
+    {
+      "scene": 3,
+      "layer": "fatti",
+      "text": "Markets now fully price a Fed rate hike on December 9.",
+      "spoken": "Markets now fully price a Fed rate hike on December ninth.",
+      "sec": 3.16
+    },
+    {
+      "scene": 4,
+      "layer": "fatti",
+      "text": "In October the Fed held rates, but two officials already wanted a hike.",
+      "spoken": "In October the Fed held rates, but two officials already wanted a hike.",
+      "sec": 3.8
+    },
+    {
+      "scene": 4,
+      "layer": "fatti",
+      "text": "It decides again next Wednesday.",
+      "spoken": "It decides again next Wednesday.",
+      "sec": 1.73
+    },
+    {
+      "scene": 5,
+      "layer": "analisi",
+      "text": "Treasuries set the tone for borrowing costs everywhere.",
+      "spoken": "Treasuries set the tone for borrowing costs everywhere.",
+      "sec": 2.54
+    },
+    {
+      "scene": 5,
+      "layer": "analisi",
+      "text": "Italy's 10-year yield rose too, to 4.36%.",
+      "spoken": "Italy's ten-year yield rose too, to four point three six percent.",
+      "sec": 3.85
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "In Europe, inflation is cooling: 3.7% in November, down from 4%.",
+      "spoken": "In Europe, inflation is cooling: three point seven percent in November, down from four.",
+      "sec": 4.65
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "Better than expected, but still almost double the ECB's target.",
+      "spoken": "Better than expected, but still almost double the ECB's target.",
+      "sec": 3.41
+    },
+    {
+      "scene": 7,
+      "layer": "analisi",
+      "text": "Core prices are easing, but energy is still running hot.",
+      "spoken": "Core prices are easing, but energy is still running hot.",
+      "sec": 2.9
+    },
+    {
+      "scene": 7,
+      "layer": "analisi",
+      "text": "Intesa Sanpaolo says the data fits an ECB hike on December 17.",
+      "spoken": "Intesa Sanpaolo says the data fits an E C B hike on December seventeenth.",
+      "sec": 4.48
+    },
+    {
+      "scene": 8,
+      "layer": "fatti",
+      "text": "Today is about jobs: Italian and euro-area unemployment this morning,",
+      "spoken": "Today is about jobs: Italian and euro-area unemployment this morning,",
+      "sec": 4.16
+    },
+    {
+      "scene": 8,
+      "layer": "fatti",
+      "text": "then US private payrolls from ADP, at 2:15 pm European time.",
+      "spoken": "then US private payrolls from A D P, at two fifteen p m, European time.",
+      "sec": 4.7
+    },
+    {
+      "scene": 9,
+      "layer": "scenari",
+      "text": "If US hiring stays strong, yields could climb further.",
+      "spoken": "If US hiring stays strong, yields could climb further.",
+      "sec": 2.91
+    },
+    {
+      "scene": 9,
+      "layer": "scenari",
+      "text": "If it slows, the Fed could stop sooner than markets expect.",
+      "spoken": "If it slows, the Fed could stop sooner than markets expect.",
+      "sec": 3.02
+    },
+    {
+      "scene": 10,
+      "layer": null,
+      "text": "Which Buffett lesson do you live by? Tell me in the comments.",
+      "spoken": "Which Buffett lesson do you live by? Tell me in the comments.",
+      "sec": 2.74
+    },
+    {
+      "scene": 10,
+      "layer": null,
+      "text": "Tonight, the Daily Recap.",
+      "spoken": "Tonight, the Daily Recap.",
+      "sec": 1.31
+    }
+  ]
+}
