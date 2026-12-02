@@ -1,0 +1,401 @@
+{
+  "show": "THE DAILY RECAP",
+  "date": "2026-12-02",
+  "editions": [
+    "it",
+    "en"
+  ],
+  "prepared_at": "2026-12-02T19:33+01:00",
+  "week": 1,
+  "note": "Cosa e' cambiato dal Daily Brief del mattino: l'Antitrust ha autorizzato con condizioni Intesa Sanpaolo su Mps (notizia nuova); sono usciti i dati sul lavoro annunciati nell'agenda del mattino (Istat 10:00, Eurostat 11:00, ADP 14:15); chiusure di Borsa. Buffett e Fed/Treasury non vengono ripetuti: nessun fatto nuovo verificato. Rischio piu' alto: medio (Intesa-Mps, autorizzazione regolatoria a un'acquisizione).",
+  "changed_since_morning": [
+    "Nuovo: via libera condizionato dell'AGCM all'offerta di Intesa Sanpaolo su Mps (comunicato del 2 dicembre).",
+    "Esito dell'agenda del mattino: disoccupazione Italia di ottobre al 6,5% (Istat), area euro al 6,6% sopra le attese (Eurostat via Teleborsa), occupati privati USA +76.000 a novembre sotto gli 80.000 attesi (ADP via Teleborsa).",
+    "Mercati: Milano +0,98% a 50.428 punti, spread a 98 punti dai 102,11 citati al mattino (chiusura del 1 dicembre), BTP decennale al 4,29% dal 4,36%."
+  ],
+  "stories": [
+    {
+      "id": "intesa-mps",
+      "title": "L'Antitrust autorizza con condizioni l'offerta di Intesa Sanpaolo su Mps: 635 sportelli da cedere, vincoli su Generali",
+      "category": "Mergers, acquisitions and takeovers",
+      "risk": "medium",
+      "risk_reason": "Autorizzazione regolatoria a un'acquisizione confermata: comunicato ufficiale AGCM (Tier 1) aperto e letto, piu' conferme indipendenti di ANSA, Teleborsa e Milano Finanza (Tier 2). editorial.md: acquisizioni confermate = rischio medio.",
+      "sources": ["agcm_isp_mps", "ansa_isp_mps", "tlb_isp_mps", "mf_opas", "isp_opas"],
+      "priority": {
+        "economic_impact": 22,
+        "strategic_relevance": 19,
+        "audience_relevance": 14,
+        "freshness": 15,
+        "source_quality": 14,
+        "storytelling": 9,
+        "total": 93
+      }
+    },
+    {
+      "id": "jobs",
+      "title": "Lavoro: disoccupazione in salita in Italia (6,5%) e nell'area euro (6,6%); negli USA 76.000 posti privati, sotto le attese",
+      "category": "Global economy",
+      "risk": "low",
+      "sources": ["istat_oct26", "ansa_istat", "tlb_ea_unemp", "tlb_ws"],
+      "priority": {
+        "economic_impact": 18,
+        "strategic_relevance": 15,
+        "audience_relevance": 14,
+        "freshness": 15,
+        "source_quality": 13,
+        "storytelling": 8,
+        "total": 83
+      }
+    },
+    {
+      "id": "markets",
+      "title": "Borse europee in rialzo, Milano +0,98% sopra 50.000 punti; spread a 98; vendite sui tecnologici",
+      "category": "Banking, markets and investors",
+      "risk": "low",
+      "sources": ["ansa_milano", "ansa_europa", "ansa_spread", "tlb_ws"],
+      "priority": {
+        "economic_impact": 15,
+        "strategic_relevance": 12,
+        "audience_relevance": 11,
+        "freshness": 15,
+        "source_quality": 14,
+        "storytelling": 7,
+        "total": 74
+      }
+    },
+    {
+      "id": "tomorrow",
+      "title": "Domani: PMI dei servizi, sussidi di disoccupazione e ISM servizi negli USA; venerdi' il rapporto ufficiale sul lavoro USA",
+      "category": "Global economy",
+      "risk": "low",
+      "sources": ["radiocor_dec3", "tlb_ws", "fed_dec26"],
+      "priority": {
+        "economic_impact": 10,
+        "strategic_relevance": 9,
+        "audience_relevance": 11,
+        "freshness": 15,
+        "source_quality": 13,
+        "storytelling": 5,
+        "total": 63
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "nvidia-huang",
+      "reason": "Audizione di Jensen Huang al Congresso e chip finiti in Cina: indagine/audizione, rischio alto; nessuna fonte primaria aperta e meno di due conferme Tier 2 lette. Citato solo come contesto generico ('dubbi sull'intelligenza artificiale') attraverso ANSA, senza nomi."
+    },
+    {
+      "id": "hormuz-oil",
+      "reason": "Petrolio in rialzo per gli attacchi alle petroliere nel Golfo Persico (Teleborsa): conflitto, rischio alto, nessuna fonte primaria aperta; prezzo di chiusura non verificato."
+    },
+    {
+      "id": "safran-theon",
+      "reason": "Safran in trattativa esclusiva per il 70,11% di Theon a 47 euro per azione (circa 3,7 miliardi, Milano Finanza): trattativa non vincolante, comunicato Safran non aperto; priorita' circa 70, sotto le scelte e video gia' denso."
+    },
+    {
+      "id": "buffett",
+      "reason": "Coperto nel Daily Brief del mattino; nessuno sviluppo nuovo verificato in giornata."
+    },
+    {
+      "id": "fincantieri-nextgeo",
+      "reason": "Via libera UE all'acquisizione di NextGeo (titolo Teleborsa): operazione minore, non verificata nel dettaglio."
+    },
+    {
+      "id": "anthropic",
+      "reason": "Notizie su Anthropic escluse: possibile conflitto d'interessi (lo strumento di produzione e' sviluppato da Anthropic)."
+    }
+  ],
+  "sources": [
+    {
+      "id": "agcm_isp_mps",
+      "name": "AGCM — Intesa Sanpaolo, autorizzata con condizioni l'acquisizione di Banca Monte dei Paschi di Siena",
+      "tier": 1,
+      "url": "https://www.agcm.it/media/comunicati-stampa/2026/12/C12836-",
+      "published": "2026-12-02",
+      "event_date": "2026-12-02",
+      "retrieved": "2026-12-02T19:24+01:00",
+      "claims": [
+        "Roma, 2 dicembre 2026: l'Autorita' ha autorizzato, con condizioni, l'acquisizione del controllo di Banca Monte dei Paschi di Siena da parte di Intesa Sanpaolo",
+        "L'operazione e' un'offerta pubblica di acquisto e scambio volontaria totalitaria promossa da Intesa Sanpaolo su tutte le azioni ordinarie di Mps",
+        "Intesa deve cedere numerosi sportelli di Mps, principalmente a Unipol Assicurazioni in base a un accordo gia' concluso, e un numero residuo a uno o piu' operatori terzi indipendenti",
+        "Misure comportamentali sulla partecipazione indiretta di minoranza in Assicurazioni Generali: limiti al numero di candidati al consiglio, requisiti di indipendenza, presidi sulle informazioni",
+        "Il rispetto delle misure sara' verificato da un monitoring trustee indipendente approvato dall'Autorita'"
+      ],
+      "status": "verificata",
+      "access": "Comunicato stampa ufficiale aperto e letto. Il provvedimento completo (PDF allegato) non e' stato aperto: numero di sportelli e dettagli di governance vengono da ANSA e Teleborsa, che citano il provvedimento.",
+      "label": {
+        "it": "AGCM, comunicato del 2 dicembre 2026",
+        "en": "Italian Competition Authority (AGCM), 2 Dec 2026"
+      }
+    },
+    {
+      "id": "ansa_isp_mps",
+      "name": "ANSA — L'Antitrust autorizza con condizioni Intesa all'acquisizione di Mps",
+      "tier": 2,
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/02/lantitrust-autorizza-con-condizioni-intesa-allacquisizione-di-mps_9fc12486-c7d2-4eeb-8879-1e5e554d673e.html",
+      "published": "2026-12-02T11:37+01:00",
+      "event_date": "2026-12-02",
+      "retrieved": "2026-12-02T19:27+01:00",
+      "claims": [
+        "Il provvedimento indica 635 sportelli per Unipol e fino a 10 da cedere a terzi",
+        "Se Intesa non riesce a cedere quegli sportelli, deve cederne altri con effetti almeno equivalenti",
+        "Su Generali Intesa, direttamente o tramite Mps o Mediobanca, potra' presentare al massimo tre candidati al consiglio, tramite una lista di minoranza",
+        "I candidati: al massimo due mandati consecutivi, nessun legame con i gruppi Intesa o Mps, non candidabili a presidente o amministratore delegato di Generali",
+        "Un monitoring trustee indipendente vigilera' sul rispetto delle misure"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta (pubblicata alle 08:21, aggiornata alle 11:37).",
+      "label": {
+        "it": "ANSA, 2 dicembre 2026",
+        "en": "ANSA, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "tlb_isp_mps",
+      "name": "Teleborsa — Intesa Sanpaolo, soddisfazione per ok antitrust su acquisizione MPS",
+      "tier": 2,
+      "url": "https://www.teleborsa.it/News/2026/12/02/intesa-sanpaolo-soddisfazione-per-ok-antitrust-su-acquisizione-mps-201.html",
+      "published": "2026-12-02T17:07+01:00",
+      "event_date": "2026-12-02",
+      "retrieved": "2026-12-02T19:31+01:00",
+      "claims": [
+        "Intesa Sanpaolo esprime soddisfazione per il positivo completamento del procedimento, 'passaggio fondamentale per il perfezionamento dell'Offerta'",
+        "Gli sportelli Mps da cedere restano 635; quattro sportelli inizialmente destinati a Unipol andranno ad altri acquirenti",
+        "Le misure sono coerenti con gli impegni offerti da Intesa durante l'istruttoria"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta. Le variazioni di Borsa mostrate nella pagina non hanno orario e non vengono usate.",
+      "label": {
+        "it": "Teleborsa, 2 dicembre 2026",
+        "en": "Teleborsa, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "mf_opas",
+      "name": "MF Milano Finanza — Intesa Sanpaolo-Mps, per l'opas scatta la volata finale",
+      "tier": 2,
+      "url": "https://www.milanofinanza.it/news/intesa-sanpaolo-mps-ora-l-opas-scatta-per-la-volata-finale-offerta-a-premio-in-borsa-202612021048131769",
+      "published": "2026-12-02T10:30+01:00",
+      "event_date": "2026-12-02",
+      "retrieved": "2026-12-02T19:25+01:00",
+      "claims": [
+        "Per ogni azione Mps Intesa offre 1,664 azioni Intesa piu' 1,25 euro in contanti",
+        "Valore implicito 10,89 euro per azione Mps, con Intesa a 5,79 e Mps a 10,93 euro nelle prime contrattazioni del 2 dicembre",
+        "Periodo di adesione dal 24 novembre alle 17:30 del 22 gennaio 2027, salvo proroghe",
+        "Al 1 dicembre aderito lo 0,4783% delle azioni oggetto dell'offerta",
+        "Soglia minima di adesione del 66,67% del capitale, alla quale Intesa puo' rinunciare se supera il 50%",
+        "Golden power: notifica al governo del 30 ottobre, procedura ancora in corso",
+        "Delfin si e' impegnata ad aderire con il suo 17,6%, non ancora conteggiato nelle adesioni"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta (10:30, aggiornata alle 10:48).",
+      "label": {
+        "it": "Milano Finanza, 2 dicembre 2026",
+        "en": "Milano Finanza, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "isp_opas",
+      "name": "Intesa Sanpaolo — L'OPAS su MPS per creare un nuovo campione bancario europeo",
+      "tier": 1,
+      "url": "https://group.intesasanpaolo.com/it/newsroom/tutte-le-news/news/2026/intesa-sanpaolo-opas-monte-paschi-siena-mps",
+      "published": "2026-06-08",
+      "event_date": "2026-06-08",
+      "retrieved": "2026-12-02T19:25+01:00",
+      "claims": [
+        "Offerta annunciata l'8 giugno 2026",
+        "Cessione a Unipol Assicurazioni di una banca autonoma con circa 635 filiali Mps e il marchio storico; prezzo stimato 3-3,5 miliardi; cessione attesa nel secondo semestre 2027",
+        "Intesa manterrebbe circa 625 filiali Mps e tutta Mediobanca",
+        "Valore indicato all'annuncio: circa 31 miliardi (30,6 nel testo)"
+      ],
+      "status": "verificata",
+      "access": "Pagina ufficiale aperta e letta. I termini iniziali (1,6 azioni e 1 euro) sono stati poi modificati: nel video si usano i termini aggiornati riportati da Milano Finanza.",
+      "label": {
+        "it": "Intesa Sanpaolo, 8 giugno 2026",
+        "en": "Intesa Sanpaolo, 8 Jun 2026"
+      }
+    },
+    {
+      "id": "istat_oct26",
+      "name": "Istat — Occupati e disoccupati (dati provvisori) - Ottobre 2026",
+      "tier": 1,
+      "url": "https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-ottobre-2026/",
+      "published": "2026-12-02T10:00+01:00",
+      "event_date": "2026-10 (mese di riferimento)",
+      "retrieved": "2026-12-02T19:21+01:00",
+      "claims": [
+        "Comunicato 'Occupati e disoccupati (dati provvisori) - Ottobre 2026' pubblicato il 2 dicembre"
+      ],
+      "status": "verificata",
+      "access": "Apertura diretta non riuscita (errore client del sito, come gia' annotato nel registro il 1 dicembre). Letto solo il titolo nell'indice della ricerca web; le cifre vengono da ANSA, che cita i dati Istat.",
+      "label": {
+        "it": "Istat, 2 dicembre 2026",
+        "en": "Istat, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "ansa_istat",
+      "name": "ANSA — I dati Istat: a ottobre +14mila occupati sul mese, +152mila sull'anno",
+      "tier": 2,
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/02/i-dati-istat-a-ottobre-14mila-occupati-sul-mese-152mila-sullanno_f0ca35ff-b1df-467f-a216-b77079aaca36.html",
+      "published": "2026-12-02T10:20+01:00",
+      "event_date": "2026-12-02",
+      "retrieved": "2026-12-02T19:22+01:00",
+      "claims": [
+        "Tasso di disoccupazione a ottobre al 6,5%, +0,1 punti sul mese",
+        "Disoccupazione giovanile (15-24 anni) al 21,8%, +0,8 punti",
+        "Occupati 24 milioni 314mila: +14mila sul mese (+0,1%), +152mila sull'anno (+0,6%)",
+        "Tasso di occupazione stabile al 63%"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta (10:20, aggiornata alle 10:29).",
+      "label": {
+        "it": "ANSA, dati Istat del 2 dicembre",
+        "en": "ANSA on Istat data, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "tlb_ea_unemp",
+      "name": "Teleborsa — Eurozona, tasso di disoccupazione sale al 6,6% a ottobre",
+      "tier": 2,
+      "url": "https://www.teleborsa.it/News/2026/12/02/eurozona-tasso-di-disoccupazione-sale-al-6-6percent-a-ottobre-81.html",
+      "published": "2026-12-02T11:06+01:00",
+      "event_date": "2026-10 (mese di riferimento)",
+      "retrieved": "2026-12-02T19:30+01:00",
+      "claims": [
+        "Disoccupazione destagionalizzata dell'area euro a ottobre al 6,6%, dal 6,5% di settembre (Eurostat)",
+        "Attese degli analisti: 6,5%",
+        "Unione europea: 6,2%, invariato",
+        "Disoccupati nell'area euro 11,632 milioni, +47mila su settembre"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta. Il comunicato Eurostat non e' stato aperto (il sito blocca il fetcher, vedi registro del 1 dicembre) e non compare nell'indice della ricerca: il dato e' attribuito a Eurostat tramite Teleborsa.",
+      "label": {
+        "it": "Teleborsa su dati Eurostat, 2 dicembre",
+        "en": "Teleborsa on Eurostat data, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "tlb_ws",
+      "name": "Teleborsa — Wall Street apre mista su battuta d'arresto del tech",
+      "tier": 2,
+      "url": "https://www.teleborsa.it/News/2026/12/02/wall-street-apre-mista-su-battuta-d-arresto-del-tech-181.html",
+      "published": "2026-12-02T16:00+01:00",
+      "event_date": "2026-12-02",
+      "retrieved": "2026-12-02T19:28+01:00",
+      "claims": [
+        "In apertura Dow Jones +0,77%, settimo rialzo consecutivo; S&P 500 piatto a circa 7.411 punti; Nasdaq 100 -0,47%",
+        "I produttori di chip interrompono un rally di tre giorni",
+        "Assunzioni nel settore privato USA a novembre: +76.000, dopo +67.000 a ottobre (rivisto da 86.000); attese degli analisti 80.000 (dato ADP)",
+        "Il rapporto completo del governo, venerdi', dovrebbe mostrare circa 90.000 nuovi posti",
+        "Petrolio in rialzo per gli attacchi alle petroliere nel Golfo Persico"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta (apertura delle 16:00). Il comunicato ADP e' stato letto tramite la diffusione PR Newswire su TradingView (dominio non in registro, non citato): conferma 76.000 a novembre e ottobre rivisto a 67.000.",
+      "label": {
+        "it": "Teleborsa, Wall Street del 2 dicembre",
+        "en": "Teleborsa, Wall Street open, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "ansa_milano",
+      "name": "ANSA — Borsa: Milano chiude in rialzo dello 0,98% con Campari e Unicredit in luce",
+      "tier": 2,
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/borsa-milano-chiude-in-rialzo-dello-098-con-campari-e-unicredit-in-luce_d2bc7b19-890d-4291-b1fe-e8293c524bd6.html",
+      "published": "2026-12-02T17:43+01:00",
+      "event_date": "2026-12-02",
+      "retrieved": "2026-12-02T19:23+01:00",
+      "claims": [
+        "FTSE MIB +0,98% a 50.428 punti",
+        "Migliori: Campari +2,86%, Unicredit +2,85%, Unipol +2,14%",
+        "Peggiori: StM -1,47%, Stellantis -0,96%, Technoprobe -0,72%",
+        "Vendite sui tecnologici per i dubbi legati all'intelligenza artificiale"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta.",
+      "label": {
+        "it": "ANSA, chiusura di Milano del 2 dicembre",
+        "en": "ANSA, Milan close, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "ansa_europa",
+      "name": "ANSA — Borsa: l'Europa chiude positiva, slancio di Parigi a +1,72%",
+      "tier": 2,
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/borsa-leuropa-chiude-positiva-slancio-di-parigi-a-172_b39b50db-1585-452b-8f2c-3860e4a86ab0.html",
+      "published": "2026-12-02T17:51+01:00",
+      "event_date": "2026-12-02",
+      "retrieved": "2026-12-02T19:26+01:00",
+      "claims": [
+        "Parigi +1,72% a 8.359 punti, la migliore",
+        "Francoforte +0,95% a 25.801 punti",
+        "Londra +1,29% a 10.924 punti"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta.",
+      "label": {
+        "it": "ANSA, chiusura europea del 2 dicembre",
+        "en": "ANSA, European close, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "ansa_spread",
+      "name": "ANSA — Lo spread tra Btp e Bund chiude in calo a 98 punti base",
+      "tier": 2,
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/lo-spread-tra-btp-e-bund-chiude-in-calo-a-98-punti-base_0d92752c-149f-463c-9512-218ff3a473f9.html",
+      "published": "2026-12-02T18:05+01:00",
+      "event_date": "2026-12-02",
+      "retrieved": "2026-12-02T19:31+01:00",
+      "claims": [
+        "Lo spread BTP-Bund chiude in calo a 98 punti base",
+        "Rendimento del BTP decennale al 4,29%, in calo di 6 punti base"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta. Il livello del mattino (102,11 alla chiusura del 1 dicembre) viene dal record del Daily Brief (Milano Finanza).",
+      "label": {
+        "it": "ANSA, spread del 2 dicembre",
+        "en": "ANSA, BTP-Bund spread, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "radiocor_dec3",
+      "name": "Radiocor — Economia e finanza: gli avvenimenti di GIOVEDI' 3 dicembre",
+      "tier": 2,
+      "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/economia-e-finanza-gli-avvenimenti-di-giovedi--3-dicembre-nRC_30112026_1937_662139505.html",
+      "published": "2026-11-30T19:37+01:00",
+      "event_date": "2026-12-03",
+      "retrieved": "2026-12-02T19:30+01:00",
+      "claims": [
+        "Ore 10:00: Eurozona, PMI servizi e composito finali di novembre (Italia alle 9:45)",
+        "Ore 11:00: Eurozona, prezzi alla produzione di ottobre",
+        "Ore 14:30: Stati Uniti, richieste settimanali di sussidi di disoccupazione",
+        "Ore 16:00: Stati Uniti, ISM dei servizi (non manifatturiero) di novembre; ordini all'industria di ottobre"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta (agenda pubblicata il 30 novembre).",
+      "label": {
+        "it": "Radiocor, agenda del 3 dicembre",
+        "en": "Radiocor agenda for 3 Dec"
+      }
+    },
+    {
+      "id": "fed_dec26",
+      "name": "Federal Reserve — Calendario eventi, dicembre 2026",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "published": "2026-12",
+      "event_date": "2026-12-08/09",
+      "retrieved": "2026-12-02T06:48+01:00",
+      "claims": [
+        "Riunione del FOMC l'8 e 9 dicembre 2026; decisione il 9 dicembre alle 14:00 di Washington (20:00 in Italia)"
+      ],
+      "status": "verificata",
+      "access": "Pagina ufficiale aperta e letta nel record del Daily Brief di stamattina; non riaperta stasera.",
+      "label": {
+        "it": "Fed, calendario di dicembre",
+        "en": "Federal Reserve, December calendar"
+      }
+    }
+  ]
+}

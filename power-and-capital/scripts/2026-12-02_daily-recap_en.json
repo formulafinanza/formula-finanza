@@ -1,0 +1,390 @@
+{
+  "edition": "en",
+  "show": "THE DAILY RECAP",
+  "dateline": "Wednesday 2 December",
+  "date": "2026-12-02",
+  "risk": "medium",
+  "week": 1,
+  "research": "power-and-capital/research/2026-12-02_daily-recap.json",
+  "voice": "bm_daniel",
+  "mood": "pc_news",
+  "duration_range": [
+    60,
+    95
+  ],
+  "headline": "Intesa clears antitrust on Monte dei Paschi, at a price",
+  "hook_technique": "numero sorprendente",
+  "hooks": [
+    "*635* bank branches. That's what Italy's regulator wants for Intesa's bid on Monte dei Paschi.",
+    "Intesa just got the green light. But it comes with a leash on Generali.",
+    "Who really wins as Intesa clears antitrust on Monte dei Paschi?"
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "graphic": {
+        "type": "hook",
+        "src": [
+          "agcm_isp_mps",
+          "ansa_isp_mps"
+        ]
+      },
+      "lines": [
+        {
+          "text": "*635* bank branches."
+        },
+        {
+          "text": "That's the price of the *antitrust* green light for Intesa's bid on Monte dei Paschi."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 635,
+        "label": "Monte dei Paschi branches to be sold, almost all to Unipol",
+        "src": [
+          "agcm_isp_mps",
+          "ansa_isp_mps",
+          "tlb_isp_mps"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Italy's competition authority cleared the offer today, with conditions."
+        },
+        {
+          "text": "Almost all those branches go to insurer Unipol."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "points",
+        "title": "The strings attached on Generali",
+        "src": [
+          "agcm_isp_mps",
+          "ansa_isp_mps"
+        ],
+        "items": [
+          "At most 3 board candidates, on a minority slate",
+          "Independent, and never in the running for chair or CEO",
+          "An independent trustee checks compliance"
+        ]
+      },
+      "lines": [
+        {
+          "text": "And at Generali, Intesa can name three independent board candidates, at most."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "timeline",
+        "title": "The offer: 1.664 Intesa shares plus €1.25 per Monte dei Paschi share",
+        "src": [
+          "isp_opas",
+          "mf_opas"
+        ],
+        "items": [
+          {
+            "date": "8 June",
+            "text": "Offer announced"
+          },
+          {
+            "date": "24 November",
+            "text": "Acceptance period opens"
+          },
+          {
+            "date": "2 December",
+            "text": "Antitrust approval, with conditions"
+          },
+          {
+            "date": "22 January",
+            "text": "Offer closes, unless extended",
+            "state": "next"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "The offer closes on January 22."
+        },
+        {
+          "text": "So far, under one percent of shares have been tendered."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "analisi",
+      "graphic": {
+        "type": "points",
+        "title": "Who gains, who gives ground",
+        "src": [
+          "mf_opas",
+          "ansa_milano"
+        ],
+        "items": [
+          "Unipol: hundreds of branches coming; shares up 2.14% today",
+          "Intesa: clears antitrust, but with less sway over Generali",
+          "Monte dei Paschi holders: the offer is worth about the market price"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Intesa clears a major hurdle, but loses sway at Generali."
+        },
+        {
+          "text": "And with the offer worth about the market price, there's little premium for shareholders."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "scenari",
+      "graphic": {
+        "type": "paths",
+        "title": "Now shareholders, and Rome, decide",
+        "src": "mf_opas",
+        "a": {
+          "if": "If acceptances pass two thirds of the capital",
+          "then": "Intesa takes control as planned"
+        },
+        "b": {
+          "if": "If they land between 50% and two thirds",
+          "then": "Intesa could waive the threshold and go ahead"
+        }
+      },
+      "lines": [
+        {
+          "text": "Now it's down to acceptances."
+        },
+        {
+          "text": "Above two thirds, Intesa takes control. If they stall above half, it could still go ahead."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "bars",
+        "title": "Unemployment in October",
+        "src": [
+          "ansa_istat",
+          "tlb_ea_unemp"
+        ],
+        "items": [
+          {
+            "label": "Euro area (forecast: 6.5%)",
+            "value": 6.6,
+            "display": "6.6%",
+            "tone": "red"
+          },
+          {
+            "label": "Italy",
+            "value": 6.5,
+            "display": "6.5%",
+            "tone": "red"
+          },
+          {
+            "label": "European Union",
+            "value": 6.2,
+            "display": "6.2%"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Next, jobs."
+        },
+        {
+          "text": "Italy's unemployment rate rose to 6.5%."
+        },
+        {
+          "text": "The euro area's hit 6.6%, worse than expected."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 76000,
+        "label": "US private-sector jobs added in November (ADP). Forecast: 80,000",
+        "src": "tlb_ws"
+      },
+      "lines": [
+        {
+          "text": "In the US, private employers added 76,000 jobs in November, short of forecasts."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "fatti",
+      "graphic": {
+        "type": "bars",
+        "title": "European close",
+        "src": [
+          "ansa_europa",
+          "ansa_milano"
+        ],
+        "items": [
+          {
+            "label": "Paris",
+            "value": 1.72,
+            "display": "+1.72%",
+            "tone": "gold"
+          },
+          {
+            "label": "London",
+            "value": 1.29,
+            "display": "+1.29%"
+          },
+          {
+            "label": "Milan",
+            "value": 0.98,
+            "display": "+0.98%",
+            "tone": "gold"
+          },
+          {
+            "label": "Frankfurt",
+            "value": 0.95,
+            "display": "+0.95%"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "European stocks closed higher, led by Paris."
+        },
+        {
+          "text": "Tech lagged on doubts about artificial intelligence."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 98,
+        "title": "Italy-Germany 10-year spread",
+        "label": "Basis points at the close. Italian 10-year yield: 4.29%",
+        "src": "ansa_spread"
+      },
+      "lines": [
+        {
+          "text": "Italy's borrowing gap with Germany narrowed to 98 basis points."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "fatti",
+      "graphic": {
+        "type": "agenda",
+        "title": "Tomorrow (Central European Time)",
+        "src": [
+          "radiocor_dec3",
+          "tlb_ws"
+        ],
+        "items": [
+          {
+            "time": "10:00",
+            "what": "Euro area: services PMI",
+            "note": "November, final"
+          },
+          {
+            "time": "14:30",
+            "what": "US: jobless claims",
+            "note": "Weekly"
+          },
+          {
+            "time": "16:00",
+            "what": "US: ISM services",
+            "note": "November"
+          },
+          {
+            "time": "Friday",
+            "what": "US: official jobs report",
+            "note": "About 90,000 jobs expected"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Tomorrow, the US services survey from ISM."
+        },
+        {
+          "text": "On Friday, the official US jobs report."
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "lines": [
+        {
+          "text": "Bigger banks, or less competition? Tell me in the comments."
+        },
+        {
+          "text": "Tomorrow morning, the Daily Brief."
+        }
+      ]
+    }
+  ],
+  "end": {
+    "sources": [
+      "agcm_isp_mps",
+      "ansa_isp_mps",
+      "mf_opas",
+      "ansa_istat",
+      "tlb_ea_unemp",
+      "tlb_ws",
+      "ansa_milano",
+      "ansa_spread"
+    ],
+    "cta": "Follow to understand what's behind the news"
+  },
+  "caption": "635 bank branches: the price of Italy's antitrust green light for Intesa Sanpaolo's bid on Monte dei Paschi. Plus rising unemployment in Italy and the euro area, soft US hiring, markets and what to watch tomorrow.\n\nSources: Italian Competition Authority (AGCM), 2 Dec 2026; ANSA, 2 Dec 2026; Milano Finanza, 2 Dec 2026; ANSA on Istat data, 2 Dec 2026; Teleborsa on Eurostat data, 2 Dec 2026; Teleborsa, Wall Street open, 2 Dec 2026; ANSA, Milan close, 2 Dec 2026; ANSA, BTP-Bund spread, 2 Dec 2026.\nNot financial advice.",
+  "hashtags": [
+    "#IntesaSanpaolo",
+    "#MonteDeiPaschi",
+    "#Italy",
+    "#jobs",
+    "#markets"
+  ],
+  "closing": "domanda",
+  "hook_review": {
+    "cattura": true,
+    "motivo_3s": true,
+    "specifico": true,
+    "curiosita": true,
+    "nulla_di_superfluo": true,
+    "fonti_verificate": true,
+    "finale": true
+  },
+  "qc_score": {
+    "accuracy": 24,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 5,
+    "audio": 4,
+    "destination": 5,
+    "total": 93,
+    "note": "Accuracy -1: Istat and Eurostat releases could not be opened (sites block the fetcher), figures confirmed by ANSA and Teleborsa; full AGCM decision not opened, branch count from ANSA and Teleborsa. Script tightened before rendering after the Italian first render ran long."
+  },
+  "brand": "power-and-capital"
+}

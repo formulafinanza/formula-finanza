@@ -1,0 +1,411 @@
+{
+  "edition": "it",
+  "show": "THE DAILY RECAP",
+  "dateline": "mercoledì 2 dicembre",
+  "date": "2026-12-02",
+  "risk": "medium",
+  "week": 1,
+  "research": "power-and-capital/research/2026-12-02_daily-recap.json",
+  "voice": "im_nicola",
+  "mood": "pc_news",
+  "duration_range": [
+    60,
+    95
+  ],
+  "headline": "Intesa-Mps, il sì dell'Antitrust costa 635 sportelli",
+  "hook_technique": "numero sorprendente",
+  "hooks": [
+    "*635* sportelli da cedere. È il prezzo del sì dell'Antitrust a Intesa su Mps.",
+    "Intesa ha il via libera su Mps. Ma su Generali avrà le mani legate.",
+    "Chi vince davvero con il sì dell'Antitrust a Intesa su Mps?"
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "graphic": {
+        "type": "hook",
+        "src": [
+          "agcm_isp_mps",
+          "ansa_isp_mps"
+        ]
+      },
+      "lines": [
+        {
+          "text": "*635* sportelli da cedere."
+        },
+        {
+          "text": "È il prezzo del sì dell'*Antitrust* a Intesa su Mps."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 635,
+        "label": "Sportelli Mps da cedere, quasi tutti a Unipol",
+        "src": [
+          "agcm_isp_mps",
+          "ansa_isp_mps",
+          "tlb_isp_mps"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Oggi l'Antitrust ha detto sì, con condizioni, all'offerta di Intesa sul Monte dei Paschi."
+        },
+        {
+          "text": "Gli sportelli vanno quasi tutti a Unipol."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "points",
+        "title": "I vincoli su Generali",
+        "src": [
+          "agcm_isp_mps",
+          "ansa_isp_mps"
+        ],
+        "items": [
+          "Al massimo 3 candidati al consiglio, da una lista di minoranza",
+          "Indipendenti, mai candidati a presidente o amministratore delegato",
+          "Un controllore indipendente verifica gli impegni"
+        ]
+      },
+      "lines": [
+        {
+          "text": "E su Generali, Intesa potrà indicare al massimo tre consiglieri indipendenti."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "timeline",
+        "title": "L'offerta: 1,664 azioni Intesa e 1,25 € per ogni azione Mps",
+        "src": [
+          "isp_opas",
+          "mf_opas"
+        ],
+        "items": [
+          {
+            "date": "8 giugno",
+            "text": "Annuncio dell'offerta"
+          },
+          {
+            "date": "24 novembre",
+            "text": "Al via le adesioni"
+          },
+          {
+            "date": "2 dicembre",
+            "text": "Sì dell'Antitrust, con condizioni"
+          },
+          {
+            "date": "22 gennaio",
+            "text": "Chiusura dell'offerta, salvo proroghe",
+            "state": "next"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "L'offerta chiude il 22 gennaio."
+        },
+        {
+          "text": "Finora ha aderito meno dell'uno per cento."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "analisi",
+      "graphic": {
+        "type": "points",
+        "title": "Chi guadagna, chi rinuncia",
+        "src": [
+          "mf_opas",
+          "ansa_milano"
+        ],
+        "items": [
+          "Unipol: centinaia di sportelli in arrivo; oggi +2,14% in Borsa",
+          "Intesa: supera l'Antitrust, ma con meno peso su Generali",
+          "Soci Mps: l'offerta vale circa quanto il titolo in Borsa"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Intesa supera un ostacolo, ma conterà meno su Generali."
+        },
+        {
+          "text": "Per i soci di Mps, il premio oggi è minimo."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "scenari",
+      "graphic": {
+        "type": "paths",
+        "title": "Ora decidono gli azionisti, e il governo",
+        "src": "mf_opas",
+        "a": {
+          "if": "Se le adesioni superano i due terzi del capitale",
+          "then": "Intesa ottiene il controllo come previsto"
+        },
+        "b": {
+          "if": "Se restano tra il 50% e i due terzi",
+          "then": "Intesa potrebbe rinunciare alla soglia e andare avanti"
+        }
+      },
+      "lines": [
+        {
+          "text": "Sopra i due terzi di adesioni, Intesa prende il controllo. Se si fermano sopra la metà, potrebbe andare avanti comunque."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "bars",
+        "title": "Disoccupazione a ottobre",
+        "src": [
+          "ansa_istat",
+          "tlb_ea_unemp"
+        ],
+        "items": [
+          {
+            "label": "Area euro (attese: 6,5%)",
+            "value": 6.6,
+            "display": "6,6%",
+            "tone": "red"
+          },
+          {
+            "label": "Italia",
+            "value": 6.5,
+            "display": "6,5%",
+            "tone": "red"
+          },
+          {
+            "label": "Unione europea",
+            "value": 6.2,
+            "display": "6,2%"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Secondo: il lavoro."
+        },
+        {
+          "text": "In Italia la disoccupazione sale al 6,5%."
+        },
+        {
+          "text": "Nell'area euro al 6,6%, peggio delle attese."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 21.8,
+        "decimals": 1,
+        "suffix": "%",
+        "tone": "red",
+        "label": "Disoccupazione giovanile in Italia, 15-24 anni: +0,8 punti in un mese",
+        "src": [
+          "ansa_istat",
+          "istat_oct26"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Tra i giovani tocca il 21,8%, anche se gli occupati crescono."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 76000,
+        "label": "Nuovi posti nel settore privato USA a novembre (ADP). Attese: 80.000",
+        "src": "tlb_ws"
+      },
+      "lines": [
+        {
+          "text": "Negli Stati Uniti, 76mila posti privati a novembre, sotto le attese."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "fatti",
+      "graphic": {
+        "type": "bars",
+        "title": "Borse europee in chiusura",
+        "src": [
+          "ansa_europa",
+          "ansa_milano"
+        ],
+        "items": [
+          {
+            "label": "Parigi",
+            "value": 1.72,
+            "display": "+1,72%",
+            "tone": "gold"
+          },
+          {
+            "label": "Londra",
+            "value": 1.29,
+            "display": "+1,29%"
+          },
+          {
+            "label": "Milano, 50.428 punti",
+            "value": 0.98,
+            "display": "+0,98%",
+            "tone": "gold"
+          },
+          {
+            "label": "Francoforte",
+            "value": 0.95,
+            "display": "+0,95%"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Terzo: Borse in rialzo."
+        },
+        {
+          "text": "Milano più 0,98%, sopra i 50mila punti."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 98,
+        "title": "Spread BTP-Bund",
+        "label": "Punti base in chiusura. BTP decennale al 4,29%",
+        "src": [
+          "ansa_spread",
+          "ansa_milano"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Lo spread scende a 98 punti, sotto quota 100."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "fatti",
+      "graphic": {
+        "type": "agenda",
+        "title": "Domani da seguire",
+        "src": [
+          "radiocor_dec3",
+          "tlb_ws"
+        ],
+        "items": [
+          {
+            "time": "10:00",
+            "what": "Area euro: PMI dei servizi",
+            "note": "Dato finale di novembre"
+          },
+          {
+            "time": "14:30",
+            "what": "Stati Uniti: sussidi di disoccupazione",
+            "note": "Richieste settimanali"
+          },
+          {
+            "time": "16:00",
+            "what": "Stati Uniti: ISM dei servizi",
+            "note": "Novembre"
+          },
+          {
+            "time": "Venerdì",
+            "what": "Stati Uniti: rapporto sul lavoro",
+            "note": "Attesi circa 90.000 posti"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Domani alle 16 l'indice ISM sui servizi americani."
+        },
+        {
+          "text": "Venerdì il rapporto sul lavoro negli Stati Uniti."
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "lines": [
+        {
+          "text": "Intesa con Mps: più forza o meno concorrenza? Scrivilo nei commenti."
+        },
+        {
+          "text": "Domattina alle 7:45, il Daily Brief."
+        }
+      ]
+    }
+  ],
+  "end": {
+    "sources": [
+      "agcm_isp_mps",
+      "ansa_isp_mps",
+      "mf_opas",
+      "ansa_istat",
+      "tlb_ea_unemp",
+      "tlb_ws",
+      "ansa_milano",
+      "ansa_spread"
+    ],
+    "cta": "Segui per capire cosa c'è dietro le notizie"
+  },
+  "caption": "635 sportelli da cedere: è il prezzo del sì dell'Antitrust a Intesa su Mps. Poi la disoccupazione che sale in Italia e nell'area euro, i posti di lavoro USA sotto le attese, le Borse e cosa seguire domani.\n\nFonti: AGCM, comunicato del 2 dicembre 2026; ANSA, 2 dicembre 2026; Milano Finanza, 2 dicembre 2026; ANSA, dati Istat del 2 dicembre; Teleborsa su dati Eurostat, 2 dicembre; Teleborsa, Wall Street del 2 dicembre; ANSA, chiusura di Milano del 2 dicembre; ANSA, spread del 2 dicembre.\nNon è consulenza finanziaria.",
+  "hashtags": [
+    "#IntesaSanpaolo",
+    "#Mps",
+    "#Antitrust",
+    "#lavoro",
+    "#borsa"
+  ],
+  "closing": "domanda",
+  "hook_review": {
+    "cattura": true,
+    "motivo_3s": true,
+    "specifico": true,
+    "curiosita": true,
+    "nulla_di_superfluo": true,
+    "fonti_verificate": true,
+    "finale": true
+  },
+  "qc_score": {
+    "accuracy": 24,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 5,
+    "audio": 4,
+    "destination": 5,
+    "total": 93,
+    "note": "Accuratezza -1: comunicati Istat ed Eurostat non aperti (blocco dei siti), cifre confermate da ANSA e Teleborsa; provvedimento AGCM completo non aperto, numero di sportelli da ANSA e Teleborsa. Seconda versione: testo accorciato dopo il primo render (138 s, fuori dai 60-95 s)."
+  },
+  "brand": "power-and-capital"
+}

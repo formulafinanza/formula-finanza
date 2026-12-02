@@ -1,0 +1,297 @@
+{
+  "passed": true,
+  "brand": "power-and-capital",
+  "edition": "it",
+  "show": "THE DAILY RECAP",
+  "risk": "medium",
+  "duration": 90.23,
+  "loudness": -15.49,
+  "true_peak": -2.31,
+  "cover_offset_ms": 1200,
+  "checks": [
+    {
+      "name": "size 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "30 fps",
+      "ok": true,
+      "detail": "30.00"
+    },
+    {
+      "name": "duration 60-95 s",
+      "ok": true,
+      "detail": "90.2s"
+    },
+    {
+      "name": "audio track",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "loudness -16..-12 LUFS",
+      "ok": true,
+      "detail": "-15.5 LUFS"
+    },
+    {
+      "name": "true peak < -1 dB",
+      "ok": true,
+      "detail": "-2.3 dBTP"
+    },
+    {
+      "name": "every line voiced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "text inside safe zones, no overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources in registry, complete records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "at least one Tier 1 source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every Fatti scene cites a verified source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources listed on the end card and in the caption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "single language (it)",
+      "ok": true,
+      "detail": "it=67 en=10"
+    },
+    {
+      "name": "scenarios worded as uncertain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opens with a kinetic hook scene that cites a source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first sentence ends within ~3 s",
+      "ok": true,
+      "detail": "2.54 s"
+    },
+    {
+      "name": "no greeting, channel intro or generic opener",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hook technique declared",
+      "ok": true,
+      "detail": "numero sorprendente"
+    },
+    {
+      "name": "opening technique differs from the previous video",
+      "ok": true,
+      "detail": "previous: frase ad effetto"
+    },
+    {
+      "name": "closing: memorable line, question or call to comment",
+      "ok": true,
+      "detail": "domanda"
+    },
+    {
+      "name": "hook review passed (7 questions)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no Money Behind characters, places or sets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "voice not used by Money Behind",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "editorial_score": {
+    "accuracy": 24,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 5,
+    "audio": 4,
+    "destination": 5,
+    "total": 93,
+    "note": "Accuratezza -1: comunicati Istat ed Eurostat non aperti (blocco dei siti), cifre confermate da ANSA e Teleborsa; provvedimento AGCM completo non aperto, numero di sportelli da ANSA e Teleborsa. Seconda versione: testo accorciato dopo il primo render (138 s, fuori dai 60-95 s)."
+  },
+  "lines": [
+    {
+      "scene": 0,
+      "layer": null,
+      "text": "635 sportelli da cedere.",
+      "spoken": "seicentotrentacinque sportelli da cedere.",
+      "sec": 2.44
+    },
+    {
+      "scene": 0,
+      "layer": null,
+      "text": "È il prezzo del sì dell'Antitrust a Intesa su Mps.",
+      "spoken": "È il prezzo del sì dell'Antitrust a Intesa su Mps.",
+      "sec": 3.39
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "Oggi l'Antitrust ha detto sì, con condizioni, all'offerta di Intesa sul Monte dei Paschi.",
+      "spoken": "Oggi l'Antitrust ha detto sì, con condizioni, all'offerta di Intesa sul Monte dei Paschi.",
+      "sec": 5.22
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "Gli sportelli vanno quasi tutti a Unipol.",
+      "spoken": "Gli sportelli vanno quasi tutti a Unipol.",
+      "sec": 2.58
+    },
+    {
+      "scene": 2,
+      "layer": "fatti",
+      "text": "E su Generali, Intesa potrà indicare al massimo tre consiglieri indipendenti.",
+      "spoken": "E su Generali, Intesa potrà indicare al massimo tre consiglieri indipendenti.",
+      "sec": 4.75
+    },
+    {
+      "scene": 3,
+      "layer": "fatti",
+      "text": "L'offerta chiude il 22 gennaio.",
+      "spoken": "L'offerta chiude il ventidue gennaio.",
+      "sec": 2.08
+    },
+    {
+      "scene": 3,
+      "layer": "fatti",
+      "text": "Finora ha aderito meno dell'uno per cento.",
+      "spoken": "Finora ha aderito meno dell'uno per cento.",
+      "sec": 2.54
+    },
+    {
+      "scene": 4,
+      "layer": "analisi",
+      "text": "Intesa supera un ostacolo, ma conterà meno su Generali.",
+      "spoken": "Intesa supera un ostacolo, ma conterà meno su Generali.",
+      "sec": 3.06
+    },
+    {
+      "scene": 4,
+      "layer": "analisi",
+      "text": "Per i soci di Mps, il premio oggi è minimo.",
+      "spoken": "Per i soci di Mps, il premio oggi è minimo.",
+      "sec": 3.15
+    },
+    {
+      "scene": 5,
+      "layer": "scenari",
+      "text": "Sopra i due terzi di adesioni, Intesa prende il controllo. Se si fermano sopra la metà, potrebbe andare avanti comunque.",
+      "spoken": "Sopra i due terzi di adesioni, Intesa prende il controllo. Se si fermano sopra la metà, potrebbe andare avanti comunque.",
+      "sec": 7.39
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "Secondo: il lavoro.",
+      "spoken": "Secondo: il lavoro.",
+      "sec": 1.17
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "In Italia la disoccupazione sale al 6,5%.",
+      "spoken": "In Italia la disoccupazione sale al sei virgola cinque per cento.",
+      "sec": 3.74
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "Nell'area euro al 6,6%, peggio delle attese.",
+      "spoken": "Nell'area euro al sei virgola sei per cento, peggio delle attese.",
+      "sec": 3.95
+    },
+    {
+      "scene": 7,
+      "layer": "fatti",
+      "text": "Tra i giovani tocca il 21,8%, anche se gli occupati crescono.",
+      "spoken": "Tra i giovani tocca il ventuno virgola otto per cento, anche se gli occupati crescono.",
+      "sec": 5.02
+    },
+    {
+      "scene": 8,
+      "layer": "fatti",
+      "text": "Negli Stati Uniti, 76mila posti privati a novembre, sotto le attese.",
+      "spoken": "Negli Stati Uniti, settantaseimila posti privati a novembre, sotto le attese.",
+      "sec": 4.58
+    },
+    {
+      "scene": 9,
+      "layer": "fatti",
+      "text": "Terzo: Borse in rialzo.",
+      "spoken": "Terzo: Borse in rialzo.",
+      "sec": 1.5
+    },
+    {
+      "scene": 9,
+      "layer": "fatti",
+      "text": "Milano più 0,98%, sopra i 50mila punti.",
+      "spoken": "Milano più zero virgola novantotto per cento, sopra i cinquantamila punti.",
+      "sec": 4.48
+    },
+    {
+      "scene": 10,
+      "layer": "fatti",
+      "text": "Lo spread scende a 98 punti, sotto quota 100.",
+      "spoken": "Lo spread scende a novantotto punti, sotto quota cento.",
+      "sec": 3.25
+    },
+    {
+      "scene": 11,
+      "layer": "fatti",
+      "text": "Domani alle 16 l'indice ISM sui servizi americani.",
+      "spoken": "Domani alle sedici l'indice I esse emme sui servizi americani.",
+      "sec": 3.66
+    },
+    {
+      "scene": 11,
+      "layer": "fatti",
+      "text": "Venerdì il rapporto sul lavoro negli Stati Uniti.",
+      "spoken": "Venerdì il rapporto sul lavoro negli Stati Uniti.",
+      "sec": 3.05
+    },
+    {
+      "scene": 12,
+      "layer": null,
+      "text": "Intesa con Mps: più forza o meno concorrenza? Scrivilo nei commenti.",
+      "spoken": "Intesa con Mps: più forza o meno concorrenza? Scrivilo nei commenti.",
+      "sec": 4.97
+    },
+    {
+      "scene": 12,
+      "layer": null,
+      "text": "Domattina alle 7:45, il Daily Brief.",
+      "spoken": "Domattina alle sette e quarantacinque, il Daily Brief.",
+      "sec": 3.37
+    }
+  ]
+}
