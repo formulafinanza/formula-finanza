@@ -1,0 +1,297 @@
+{
+  "passed": true,
+  "brand": "power-and-capital",
+  "edition": "en",
+  "show": "THE DAILY RECAP",
+  "risk": "medium",
+  "duration": 79.1,
+  "loudness": -14.71,
+  "true_peak": -1.58,
+  "cover_offset_ms": 1200,
+  "checks": [
+    {
+      "name": "size 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "30 fps",
+      "ok": true,
+      "detail": "30.00"
+    },
+    {
+      "name": "duration 60-95 s",
+      "ok": true,
+      "detail": "79.1s"
+    },
+    {
+      "name": "audio track",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "loudness -16..-12 LUFS",
+      "ok": true,
+      "detail": "-14.7 LUFS"
+    },
+    {
+      "name": "true peak < -1 dB",
+      "ok": true,
+      "detail": "-1.6 dBTP"
+    },
+    {
+      "name": "every line voiced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "text inside safe zones, no overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources in registry, complete records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "at least one Tier 1 source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every Fatti scene cites a verified source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources listed on the end card and in the caption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "single language (en)",
+      "ok": true,
+      "detail": "it=1 en=72"
+    },
+    {
+      "name": "scenarios worded as uncertain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opens with a kinetic hook scene that cites a source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first sentence ends within ~3 s",
+      "ok": true,
+      "detail": "2.45 s"
+    },
+    {
+      "name": "no greeting, channel intro or generic opener",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hook technique declared",
+      "ok": true,
+      "detail": "numero sorprendente"
+    },
+    {
+      "name": "opening technique differs from the previous video",
+      "ok": true,
+      "detail": "previous: frase ad effetto"
+    },
+    {
+      "name": "closing: memorable line, question or call to comment",
+      "ok": true,
+      "detail": "domanda"
+    },
+    {
+      "name": "hook review passed (7 questions)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no Money Behind characters, places or sets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "voice not used by Money Behind",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "editorial_score": {
+    "accuracy": 24,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 5,
+    "audio": 4,
+    "destination": 5,
+    "total": 93,
+    "note": "Accuracy -1: Istat and Eurostat releases could not be opened (sites block the fetcher), figures confirmed by ANSA and Teleborsa; full AGCM decision not opened, branch count from ANSA and Teleborsa. Script tightened before rendering after the Italian first render ran long."
+  },
+  "lines": [
+    {
+      "scene": 0,
+      "layer": null,
+      "text": "635 bank branches.",
+      "spoken": "six hundred and thirty-five bank branches.",
+      "sec": 2.35
+    },
+    {
+      "scene": 0,
+      "layer": null,
+      "text": "That's the price of the antitrust green light for Intesa's bid on Monte dei Paschi.",
+      "spoken": "That's the price of the antitrust green light for Intesa's bid on Monte dei Paschi.",
+      "sec": 4.37
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "Italy's competition authority cleared the offer today, with conditions.",
+      "spoken": "Italy's competition authority cleared the offer today, with conditions.",
+      "sec": 3.81
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "Almost all those branches go to insurer Unipol.",
+      "spoken": "Almost all those branches go to insurer Unipol.",
+      "sec": 2.77
+    },
+    {
+      "scene": 2,
+      "layer": "fatti",
+      "text": "And at Generali, Intesa can name three independent board candidates, at most.",
+      "spoken": "And at Generali, Intesa can name three independent board candidates, at most.",
+      "sec": 4.51
+    },
+    {
+      "scene": 3,
+      "layer": "fatti",
+      "text": "The offer closes on January 22.",
+      "spoken": "The offer closes on January twenty-two.",
+      "sec": 2.28
+    },
+    {
+      "scene": 3,
+      "layer": "fatti",
+      "text": "So far, under one percent of shares have been tendered.",
+      "spoken": "So far, under one percent of shares have been tendered.",
+      "sec": 2.78
+    },
+    {
+      "scene": 4,
+      "layer": "analisi",
+      "text": "Intesa clears a major hurdle, but loses sway at Generali.",
+      "spoken": "Intesa clears a major hurdle, but loses sway at Generali.",
+      "sec": 3.4
+    },
+    {
+      "scene": 4,
+      "layer": "analisi",
+      "text": "And with the offer worth about the market price, there's little premium for shareholders.",
+      "spoken": "And with the offer worth about the market price, there's little premium for shareholders.",
+      "sec": 4.13
+    },
+    {
+      "scene": 5,
+      "layer": "scenari",
+      "text": "Now it's down to acceptances.",
+      "spoken": "Now it's down to acceptances.",
+      "sec": 1.76
+    },
+    {
+      "scene": 5,
+      "layer": "scenari",
+      "text": "Above two thirds, Intesa takes control. If they stall above half, it could still go ahead.",
+      "spoken": "Above two thirds, Intesa takes control. If they stall above half, it could still go ahead.",
+      "sec": 4.83
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "Next, jobs.",
+      "spoken": "Next, jobs.",
+      "sec": 0.8
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "Italy's unemployment rate rose to 6.5%.",
+      "spoken": "Italy's unemployment rate rose to six point five percent.",
+      "sec": 2.96
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "The euro area's hit 6.6%, worse than expected.",
+      "spoken": "The euro area's hit six point six percent, worse than expected.",
+      "sec": 3.49
+    },
+    {
+      "scene": 7,
+      "layer": "fatti",
+      "text": "In the US, private employers added 76,000 jobs in November, short of forecasts.",
+      "spoken": "In the US, private employers added seventy-six thousand jobs in November, short of forecasts.",
+      "sec": 5.42
+    },
+    {
+      "scene": 8,
+      "layer": "fatti",
+      "text": "European stocks closed higher, led by Paris.",
+      "spoken": "European stocks closed higher, led by Paris.",
+      "sec": 2.61
+    },
+    {
+      "scene": 8,
+      "layer": "fatti",
+      "text": "Tech lagged on doubts about artificial intelligence.",
+      "spoken": "Tech lagged on doubts about artificial intelligence.",
+      "sec": 2.63
+    },
+    {
+      "scene": 9,
+      "layer": "fatti",
+      "text": "Italy's borrowing gap with Germany narrowed to 98 basis points.",
+      "spoken": "Italy's borrowing gap with Germany narrowed to ninety-eight basis points.",
+      "sec": 4.08
+    },
+    {
+      "scene": 10,
+      "layer": "fatti",
+      "text": "Tomorrow, the US services survey from ISM.",
+      "spoken": "Tomorrow, the US services survey from ISM.",
+      "sec": 2.79
+    },
+    {
+      "scene": 10,
+      "layer": "fatti",
+      "text": "On Friday, the official US jobs report.",
+      "spoken": "On Friday, the official US jobs report.",
+      "sec": 2.5
+    },
+    {
+      "scene": 11,
+      "layer": null,
+      "text": "Bigger banks, or less competition? Tell me in the comments.",
+      "spoken": "Bigger banks, or less competition? Tell me in the comments.",
+      "sec": 2.7
+    },
+    {
+      "scene": 11,
+      "layer": null,
+      "text": "Tomorrow morning, the Daily Brief.",
+      "spoken": "Tomorrow morning, the Daily Brief.",
+      "sec": 1.67
+    }
+  ]
+}
