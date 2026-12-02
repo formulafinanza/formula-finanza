@@ -67,9 +67,10 @@
   "qc_min_score": 85,
   "priority_min_score": 55,
   "risk_policy": {
-    "low": "auto-publish after QC",
-    "medium": "auto-publish only with the official primary source plus at least one independent Tier 2 confirmation; from week 2",
-    "high": "Buffer draft (saveToDraft) + message to Matteo; never published without his explicit approval"
+    "publishing": "Matteo, 2 December 2026: every video that passes QC and guard.py is published automatically at every risk level; his consent is no longer requested and nothing goes to Buffer drafts",
+    "low": "auto-publish after QC (official source)",
+    "medium": "auto-publish after QC with the official primary source plus at least one independent Tier 2 confirmation",
+    "high": "auto-publish after QC with the official primary source plus two independent Tier 2 confirmations; allegations attributed, never stated as fact"
   },
   "schedule": {
     "daily_brief": {
@@ -83,7 +84,7 @@
       "timezone": "Europe/Rome"
     },
     "breaking": {
-      "rule": "only exceptional, verified events with a concrete reason not to wait for the recap; high-risk ones go to draft for Matteo"
+      "rule": "only exceptional, verified events with a concrete reason not to wait for the recap; published automatically after QC like every other video"
     }
   },
   "voices_by_show": {
@@ -102,7 +103,7 @@
   },
   "launch": {
     "first_publication": "2026-12-02 07:45 (THE DAILY BRIEF)",
-    "week_1": "2026-12-02 → 2026-12-08: only low-risk stories publish automatically; medium and high go to Buffer drafts"
+    "week_1": "2026-12-02 → 2026-12-08: originally only low-risk stories published automatically; from 2 December 2026 (Matteo's decision) every risk level publishes automatically after QC"
   },
   "voice_speed": {
     "it": 1.06,

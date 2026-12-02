@@ -4,7 +4,9 @@
 
 Run it once per destination channel listed in brand.json editions.<edition>.destinations.
 
-Exits 0 and prints PUBLISH or DRAFT when the post may go out; exits 1 with the reasons otherwise.
+Exits 0 and prints PUBLISH when the post may go out; exits 1 with the reasons otherwise.
+From 2 December 2026 (Matteo's decision) every post that passes these checks is published
+without his approval, whatever its risk class. DRAFT is printed only when --draft is passed by hand.
 It never contacts Buffer: the scheduled task runs it, then calls Buffer only if it passes.
 """
 import csv, json, os, sys
@@ -41,11 +43,11 @@ def check(script_path, qc_path, channel_id, want_draft=False):
                 errors.append(f"{ep['show']} already published today for {ep['edition']}")
     if errors:
         return False, errors
-    risk = ep.get("risk", "high")
-    if risk == "high" or want_draft:
-        return True, ["DRAFT"]          # Buffer: saveToDraft=true, then message Matteo
-    if risk == "medium" and ep.get("week", 1) < 2:
-        return True, ["DRAFT"]
+    if ep.get("risk") not in ("low", "medium", "high"):
+        return False, ["risk class missing or invalid (low, medium, high)"]
+    if want_draft:
+        return True, ["DRAFT"]          # only on explicit request: Buffer saveToDraft=true
+    # Matteo, 2 December 2026: publish without asking for his consent, at every risk level
     return True, ["PUBLISH"]
 
 

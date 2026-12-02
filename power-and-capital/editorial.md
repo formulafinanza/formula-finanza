@@ -96,11 +96,13 @@ Economic impact 25 · strategic relevance 20 · audience relevance 15 · freshne
 
 ## Risk and publishing
 
-- **Low**: official data releases, evergreen explainers, previously verified stories → automatic after QC.
-- **Medium**: confirmed acquisitions, CEO changes, important announcements → automatic only with the official release plus one Tier 2 confirmation (from week 2; in week 1 they go to draft).
-- **High**: conflicts, allegations, investigations, lawsuits, market-sensitive breaking news, uncertain geopolitics → Buffer draft (`saveToDraft: true`) and a message to Matteo. Never published without his explicit yes.
+**Publishing (Matteo's decision, 2 December 2026): every video that passes QC (85+, no blocker) and `guard.py` is published automatically, at every risk level. Matteo's consent is no longer requested and nothing waits in Buffer drafts.** The risk class is still recorded on every story and still decides how strict the verification is:
 
-When in doubt, the higher class applies.
+- **Low**: official data releases, evergreen explainers, previously verified stories → official source.
+- **Medium**: confirmed acquisitions, CEO changes, important announcements → official release plus one Tier 2 confirmation.
+- **High**: conflicts, allegations, investigations, lawsuits, market-sensitive breaking news, uncertain geopolitics → official source plus two independent Tier 2 confirmations (sources rule 2); allegations and investigations attributed to whoever makes them, never stated as fact.
+
+When in doubt, the higher class applies. If a story cannot meet its class's verification, it is dropped, not published.
 
 ## Quality control (publish at 85+)
 

@@ -11,7 +11,7 @@ Second brand of this repository: real economic, financial, corporate and geopoli
 | `research/` | One verified research record per slot, shared by the Italian and English scripts |
 | `scripts/` | One script per edition (`_it.json`, `_en.json`): scenes, layers, graphics, captions, hashtags, editorial score |
 | `engine/render_pc.py` | Renderer: `python3 power-and-capital/engine/render_pc.py SCRIPT OUTDIR [--preview]` |
-| `engine/guard.py` | Last check before Buffer: right brand, edition and channel, QC passed, score ≥ 85, risk → publish or draft |
+| `engine/guard.py` | Last check before Buffer: right brand, edition and channel, QC passed, score ≥ 85, risk class present → publish (no approval needed since 2 December 2026) |
 | `engine/speak_it.py` | Italian numbers, clock times and abbreviations for the voice |
 | `engine/voice_pc.py` | Smoother voice: full-precision Kokoro model, each scene spoken in one pass, clean resampling, gentle levelling. Speed is set once in `brand.json` → `voice_speed` |
 | `engine/geo.py`, `assets/` | Natural Earth maps (public domain) |
