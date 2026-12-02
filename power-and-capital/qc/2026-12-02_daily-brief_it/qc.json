@@ -1,0 +1,290 @@
+{
+  "passed": true,
+  "brand": "power-and-capital",
+  "edition": "it",
+  "show": "THE DAILY BRIEF",
+  "risk": "medium",
+  "duration": 84.6,
+  "loudness": -14.27,
+  "true_peak": -2.11,
+  "cover_offset_ms": 1200,
+  "checks": [
+    {
+      "name": "size 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "30 fps",
+      "ok": true,
+      "detail": "30.00"
+    },
+    {
+      "name": "duration 45-90 s",
+      "ok": true,
+      "detail": "84.6s"
+    },
+    {
+      "name": "audio track",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "loudness -16..-12 LUFS",
+      "ok": true,
+      "detail": "-14.3 LUFS"
+    },
+    {
+      "name": "true peak < -1 dB",
+      "ok": true,
+      "detail": "-2.1 dBTP"
+    },
+    {
+      "name": "every line voiced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "text inside safe zones, no overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources in registry, complete records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "at least one Tier 1 source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every Fatti scene cites a verified source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources listed on the end card and in the caption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "single language (it)",
+      "ok": true,
+      "detail": "it=104 en=4"
+    },
+    {
+      "name": "scenarios worded as uncertain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opens with a kinetic hook scene that cites a source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first sentence ends within ~3 s",
+      "ok": true,
+      "detail": "2.54 s"
+    },
+    {
+      "name": "no greeting, channel intro or generic opener",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hook technique declared",
+      "ok": true,
+      "detail": "frase ad effetto"
+    },
+    {
+      "name": "opening technique differs from the previous video",
+      "ok": true,
+      "detail": "previous: domanda provocatoria"
+    },
+    {
+      "name": "closing: memorable line, question or call to comment",
+      "ok": true,
+      "detail": "commento"
+    },
+    {
+      "name": "hook review passed (7 questions)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no Money Behind characters, places or sets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "voice not used by Money Behind",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "editorial_score": {
+    "accuracy": 24,
+    "sources": 13,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 4,
+    "audio": 4,
+    "destination": 5,
+    "total": 91,
+    "note": "Pagina Eurostat non apribile (blocco automatico): cifre confermate da Teleborsa e Teleborsa/ANSA. Livello esatto del Treasury non citato (solo 'sopra il 5%'). Rischio medio per la notizia su Buffett: in settimana 1 va in bozza."
+  },
+  "lines": [
+    {
+      "scene": 0,
+      "layer": null,
+      "text": "Il mondo della finanza ha perso Warren Buffett.",
+      "spoken": "Il mondo della finanza ha perso Uòrren Bàffet.",
+      "sec": 2.44
+    },
+    {
+      "scene": 0,
+      "layer": null,
+      "text": "Ma per i mercati il numero da guardare è un altro: 5%.",
+      "spoken": "Ma per i mercati il numero da guardare è un altro: cinque per cento.",
+      "sec": 3.6
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "L'annuncio è arrivato stanotte dalla sua società, Berkshire Hathaway.",
+      "spoken": "L'annuncio è arrivato stanotte dalla sua società, Bèrkscer Hàtauei.",
+      "sec": 3.33
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "Aveva 96 anni.",
+      "spoken": "Aveva novantasei anni.",
+      "sec": 1.44
+    },
+    {
+      "scene": 2,
+      "layer": "fatti",
+      "text": "Ma il gruppo era già in altre mani: lo guida Greg Abel, il presidente è il figlio Howard.",
+      "spoken": "Ma il gruppo era già in altre mani: lo guida Greg Èibel, il presidente è il figlio Hàuard.",
+      "sec": 4.8
+    },
+    {
+      "scene": 3,
+      "layer": "fatti",
+      "text": "Ieri il rendimento del debito americano a 10 anni ha superato il 5%.",
+      "spoken": "Ieri il rendimento del debito americano a dieci anni ha superato il cinque per cento.",
+      "sec": 4.52
+    },
+    {
+      "scene": 3,
+      "layer": "fatti",
+      "text": "Il mercato dà per scontato un rialzo della Fed il 9 dicembre.",
+      "spoken": "Il mercato dà per scontato un rialzo della Fed il nove dicembre.",
+      "sec": 3.37
+    },
+    {
+      "scene": 4,
+      "layer": "fatti",
+      "text": "A ottobre la Fed era ferma, ma due membri volevano già alzare i tassi.",
+      "spoken": "A ottobre la Fed era ferma, ma due membri volevano già alzare i tassi.",
+      "sec": 3.6
+    },
+    {
+      "scene": 4,
+      "layer": "fatti",
+      "text": "Il 9 dicembre si decide.",
+      "spoken": "Il nove dicembre si decide.",
+      "sec": 1.71
+    },
+    {
+      "scene": 5,
+      "layer": "analisi",
+      "text": "Il debito americano è il riferimento per tutti.",
+      "spoken": "Il debito americano è il riferimento per tutti.",
+      "sec": 2.45
+    },
+    {
+      "scene": 5,
+      "layer": "analisi",
+      "text": "Ieri è salito anche il BTP a 10 anni: 4,36%.",
+      "spoken": "Ieri è salito anche il Btp a dieci anni: quattro virgola trentasei per cento.",
+      "sec": 4.47
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "In Europa invece l'inflazione frena: 3,7% a novembre, dal 4%.",
+      "spoken": "In Europa invece l'inflazione frena: tre virgola sette per cento a novembre, dal quattro per cento.",
+      "sec": 5.36
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "Meglio delle attese, ma quasi il doppio dell'obiettivo della BCE.",
+      "spoken": "Meglio delle attese, ma quasi il doppio dell'obiettivo della Bi Ci E.",
+      "sec": 3.3
+    },
+    {
+      "scene": 7,
+      "layer": "analisi",
+      "text": "Rallentano i prezzi di fondo, ma l'energia corre ancora.",
+      "spoken": "Rallentano i prezzi di fondo, ma l'energia corre ancora.",
+      "sec": 3.01
+    },
+    {
+      "scene": 7,
+      "layer": "analisi",
+      "text": "Per Intesa Sanpaolo il dato è coerente con un rialzo BCE il 17 dicembre.",
+      "spoken": "Per Intesa Sanpaolo il dato è coerente con un rialzo Bi Ci E il diciassette dicembre.",
+      "sec": 4.68
+    },
+    {
+      "scene": 8,
+      "layer": "fatti",
+      "text": "Oggi conta il lavoro: disoccupazione in Italia alle 10, nell'area euro alle 11.",
+      "spoken": "Oggi conta il lavoro: disoccupazione in Italia alle dieci, nell'area euro alle undici.",
+      "sec": 4.91
+    },
+    {
+      "scene": 8,
+      "layer": "fatti",
+      "text": "Alle 14:15 i posti di lavoro privati americani, stimati da ADP.",
+      "spoken": "Alle quattordici e quindici i posti di lavoro privati americani, stimati da A Di Pi.",
+      "sec": 4.2
+    },
+    {
+      "scene": 9,
+      "layer": "scenari",
+      "text": "Se il lavoro americano tiene, i rendimenti potrebbero salire ancora.",
+      "spoken": "Se il lavoro americano tiene, i rendimenti potrebbero salire ancora.",
+      "sec": 3.46
+    },
+    {
+      "scene": 9,
+      "layer": "scenari",
+      "text": "Se rallenta, la Fed potrebbe fermarsi prima del previsto.",
+      "spoken": "Se rallenta, la Fed potrebbe fermarsi prima del previsto.",
+      "sec": 3.15
+    },
+    {
+      "scene": 10,
+      "layer": null,
+      "text": "Qual è la lezione di Buffett che ti porti dietro? Scrivila nei commenti.",
+      "spoken": "Qual è la lezione di Bàffet che ti porti dietro? Scrivila nei commenti.",
+      "sec": 3.4
+    },
+    {
+      "scene": 10,
+      "layer": null,
+      "text": "Stasera alle 20:30, il Daily Recap.",
+      "spoken": "Stasera alle venti e trenta, il Daily Recap.",
+      "sec": 2.56
+    }
+  ]
+}

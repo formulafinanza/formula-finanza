@@ -1,0 +1,357 @@
+{
+  "brand": "power-and-capital",
+  "edition": "en",
+  "show": "THE DAILY BRIEF",
+  "dateline": "Wednesday 2 December",
+  "date": "2026-12-02",
+  "risk": "medium",
+  "week": 1,
+  "research": "power-and-capital/research/2026-12-02_daily-brief.json",
+  "voice": "bf_isabella",
+  "mood": "pc_news",
+  "duration_range": [
+    45,
+    90
+  ],
+  "headline": "Buffett is gone, and US yields break 5%",
+  "hook_technique": "frase ad effetto",
+  "hooks": [
+    "Finance has lost Warren Buffett. But this morning, the number markets are watching is 5%.",
+    "Above 5%: that is where the US 10-year yield went on Tuesday.",
+    "Buffett is gone, but Berkshire already had a new boss."
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "graphic": {
+        "type": "hook",
+        "src": [
+          "brk_dec0126",
+          "mf_treasury"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Finance has lost *Warren* *Buffett*."
+        },
+        {
+          "text": "But the number markets are watching is *5%*.",
+          "say": "But the number markets are watching is five percent."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "source",
+        "kind": "Official release",
+        "issuer": "Berkshire Hathaway",
+        "date": "1 December 2026",
+        "domain": "berkshirehathaway.com",
+        "doc_title": "The passing of Warren E. Buffett",
+        "points": [
+          "Died on 1 December, aged 96",
+          "He was Chairman Emeritus",
+          "To be honoured at the next annual meeting"
+        ],
+        "src": [
+          "brk_dec0126",
+          "ansa_buffett"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Berkshire Hathaway announced his death on Tuesday evening, US time."
+        },
+        {
+          "text": "He was 96.",
+          "say": "He was ninety-six."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "points",
+        "title": "Who runs Berkshire now",
+        "src": "brk_dec0126",
+        "items": [
+          "CEO: Greg Abel",
+          "Chairman: his son, Howard Buffett",
+          "Warren stepped down as chairman in September"
+        ]
+      },
+      "lines": [
+        {
+          "text": "But the company had already changed hands: Greg Abel is CEO, his son Howard is chairman."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 5,
+        "decimals": 0,
+        "suffix": "%",
+        "label": "US 10-year Treasury yield: it climbed above this line on Tuesday",
+        "src": "mf_treasury"
+      },
+      "lines": [
+        {
+          "text": "On Tuesday, the 10-year Treasury yield climbed above 5%.",
+          "say": "On Tuesday, the ten-year Treasury yield climbed above five percent."
+        },
+        {
+          "text": "Markets now fully price a Fed rate hike on December 9.",
+          "say": "Markets now fully price a Fed rate hike on December ninth."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "timeline",
+        "title": "The Fed, step by step",
+        "src": [
+          "fed_fomc261028",
+          "fed_dec26",
+          "mf_treasury"
+        ],
+        "step": 0.7,
+        "items": [
+          {
+            "date": "28 October",
+            "text": "Rates held at 3.75–4%. Two votes for a hike",
+            "state": "done"
+          },
+          {
+            "date": "Tuesday",
+            "text": "US 10-year yield above 5%",
+            "state": "now"
+          },
+          {
+            "date": "9 December, 2 pm ET",
+            "text": "Next rate decision",
+            "state": "next"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "In October the Fed held rates, but two officials already wanted a hike."
+        },
+        {
+          "text": "It decides again next Wednesday."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "analisi",
+      "graphic": {
+        "type": "points",
+        "title": "Why it matters beyond the US",
+        "src": "mf_treasury",
+        "items": [
+          "Treasuries set the benchmark for borrowing costs worldwide",
+          "Italy's 10-year yield also rose, to 4.36%",
+          "Higher yields mean more expensive loans"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Treasuries set the tone for borrowing costs everywhere."
+        },
+        {
+          "text": "Italy's 10-year yield rose too, to 4.36%.",
+          "say": "Italy's ten-year yield rose too, to four point three six percent."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "fatti",
+      "graphic": {
+        "type": "bars",
+        "title": "Euro-area inflation",
+        "src": [
+          "eurostat_nov26",
+          "teleborsa_ea",
+          "ecb_mp261029"
+        ],
+        "items": [
+          {
+            "label": "October",
+            "value": 4.0,
+            "display": "4.0%"
+          },
+          {
+            "label": "November",
+            "value": 3.7,
+            "display": "3.7%",
+            "tone": "gold"
+          },
+          {
+            "label": "ECB target",
+            "value": 2.0,
+            "display": "2%"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "In Europe, inflation is cooling: 3.7% in November, down from 4%.",
+          "say": "In Europe, inflation is cooling: three point seven percent in November, down from four."
+        },
+        {
+          "text": "Better than expected, but still almost double the ECB's target."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "analisi",
+      "graphic": {
+        "type": "points",
+        "title": "Reading the number",
+        "src": "ansa_intesa",
+        "items": [
+          "Core inflation: 2.4%",
+          "Energy: still +18.1%",
+          "Intesa Sanpaolo: still consistent with an ECB hike on 17 December"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Core prices are easing, but energy is still running hot."
+        },
+        {
+          "text": "Intesa Sanpaolo says the data fits an ECB hike on December 17.",
+          "say": "Intesa Sanpaolo says the data fits an E C B hike on December seventeenth."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "fatti",
+      "graphic": {
+        "type": "agenda",
+        "title": "Today (Central European Time)",
+        "src": "radiocor_week",
+        "items": [
+          {
+            "time": "10:00",
+            "what": "Italy: jobs and unemployment",
+            "note": "October"
+          },
+          {
+            "time": "11:00",
+            "what": "Euro area: unemployment",
+            "note": "October"
+          },
+          {
+            "time": "14:15",
+            "what": "US: ADP private payrolls",
+            "note": "November"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Today is about jobs: Italian and euro-area unemployment this morning,"
+        },
+        {
+          "text": "then US private payrolls from ADP, at 2:15 pm European time.",
+          "say": "then US private payrolls from A D P, at two fifteen p m, European time."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "scenari",
+      "graphic": {
+        "type": "paths",
+        "title": "Into December 9",
+        "src": [
+          "mf_treasury",
+          "fed_dec26"
+        ],
+        "a": {
+          "if": "If US hiring stays strong",
+          "then": "a Fed hike stays likely, and yields could climb further"
+        },
+        "b": {
+          "if": "If hiring slows",
+          "then": "the Fed could stop sooner than markets expect"
+        }
+      },
+      "lines": [
+        {
+          "text": "If US hiring stays strong, yields could climb further."
+        },
+        {
+          "text": "If it slows, the Fed could stop sooner than markets expect."
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "lines": [
+        {
+          "text": "Which Buffett lesson do you live by? Tell me in the comments."
+        },
+        {
+          "text": "Tonight, the Daily Recap."
+        }
+      ]
+    }
+  ],
+  "end": {
+    "sources": [
+      "brk_dec0126",
+      "ansa_buffett",
+      "mf_treasury",
+      "fed_fomc261028",
+      "eurostat_nov26",
+      "teleborsa_ea",
+      "radiocor_week"
+    ],
+    "cta": "Follow to understand the forces behind the news"
+  },
+  "closing": "commento",
+  "caption": "Finance has lost Warren Buffett. But the number moving markets this morning is 5%. Buffett, the Fed, euro-area inflation and what to watch today.\n\nSources: Berkshire Hathaway release, 1 Dec 2026; ANSA, 2 Dec 2026; Milano Finanza, 1 Dec 2026; Federal Reserve, 28 Oct 2026; Federal Reserve, December calendar; Eurostat, 1 Dec 2026; Teleborsa, 1 Dec 2026; Teleborsa/ANSA, 1 Dec 2026; Radiocor weekly agenda.\nNot financial advice.",
+  "hashtags": [
+    "#economy",
+    "#WarrenBuffett",
+    "#FederalReserve",
+    "#inflation",
+    "#markets"
+  ],
+  "hook_review": {
+    "cattura": true,
+    "motivo_3s": true,
+    "specifico": true,
+    "curiosita": true,
+    "nulla_di_superfluo": true,
+    "fonti_verificate": true,
+    "finale": true
+  },
+  "qc_score": {
+    "accuracy": 24,
+    "sources": 13,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 5,
+    "audio": 4,
+    "destination": 5,
+    "total": 92,
+    "note": "Eurostat page could not be opened (automated block): figures confirmed by Teleborsa and Teleborsa/ANSA. Exact Treasury level not quoted (only 'above 5%'). Archived only, no channel."
+  }
+}

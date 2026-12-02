@@ -1,0 +1,355 @@
+{
+  "brand": "power-and-capital",
+  "edition": "it",
+  "show": "THE DAILY BRIEF",
+  "dateline": "mercoledì 2 dicembre",
+  "date": "2026-12-02",
+  "risk": "medium",
+  "week": 1,
+  "research": "power-and-capital/research/2026-12-02_daily-brief.json",
+  "voice": "if_sara",
+  "mood": "pc_news",
+  "duration_range": [
+    45,
+    90
+  ],
+  "headline": "Addio a Buffett, e i tassi USA superano il 5%",
+  "hook_technique": "frase ad effetto",
+  "hooks": [
+    "Il mondo della finanza ha perso Warren Buffett. Ma per i mercati, stamattina, il numero da guardare è un altro: 5%.",
+    "Oltre il 5%: ieri il debito americano a 10 anni ha superato questa soglia.",
+    "Buffett se n'è andato, ma Berkshire aveva già un nuovo capo."
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "graphic": {
+        "type": "hook",
+        "src": [
+          "brk_dec0126",
+          "mf_treasury"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Il mondo della finanza ha perso *Warren* *Buffett*.",
+          "say": "Il mondo della finanza ha perso Uòrren Bàffet."
+        },
+        {
+          "text": "Ma per i mercati il numero da guardare è un altro: *5%*."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "source",
+        "kind": "Comunicato ufficiale",
+        "issuer": "Berkshire Hathaway",
+        "date": "1 dicembre 2026",
+        "domain": "berkshirehathaway.com",
+        "doc_title": "La scomparsa di Warren E. Buffett",
+        "points": [
+          "Morto il 1° dicembre, a 96 anni",
+          "Era presidente emerito del gruppo",
+          "Sarà ricordato alla prossima assemblea dei soci"
+        ],
+        "src": [
+          "brk_dec0126",
+          "ansa_buffett"
+        ]
+      },
+      "lines": [
+        {
+          "text": "L'annuncio è arrivato stanotte dalla sua società, Berkshire Hathaway.",
+          "say": "L'annuncio è arrivato stanotte dalla sua società, Bèrkscer Hàtauei."
+        },
+        {
+          "text": "Aveva 96 anni."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "points",
+        "title": "Chi guida Berkshire oggi",
+        "src": "brk_dec0126",
+        "items": [
+          "Amministratore delegato: Greg Abel",
+          "Presidente: il figlio, Howard Buffett",
+          "Warren aveva lasciato la presidenza a settembre"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Ma il gruppo era già in altre mani: lo guida Greg Abel, il presidente è il figlio Howard.",
+          "say": "Ma il gruppo era già in altre mani: lo guida Greg Èibel, il presidente è il figlio Hàuard."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 5,
+        "decimals": 0,
+        "suffix": "%",
+        "label": "Titolo di Stato USA a 10 anni: ieri il rendimento è salito sopra questa soglia",
+        "src": "mf_treasury"
+      },
+      "lines": [
+        {
+          "text": "Ieri il rendimento del debito americano a 10 anni ha superato il 5%."
+        },
+        {
+          "text": "Il mercato dà per scontato un rialzo della Fed il 9 dicembre."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "timeline",
+        "title": "La Fed fino al 9 dicembre",
+        "src": [
+          "fed_fomc261028",
+          "fed_dec26",
+          "mf_treasury"
+        ],
+        "step": 0.7,
+        "items": [
+          {
+            "date": "28 ottobre",
+            "text": "Tassi fermi tra 3,75% e 4%. Due voti per alzarli",
+            "state": "done"
+          },
+          {
+            "date": "Ieri",
+            "text": "Rendimento USA a 10 anni sopra il 5%",
+            "state": "now"
+          },
+          {
+            "date": "9 dicembre, ore 20",
+            "text": "Nuova decisione sui tassi (ora italiana)",
+            "state": "next"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "A ottobre la Fed era ferma, ma due membri volevano già alzare i tassi."
+        },
+        {
+          "text": "Il 9 dicembre si decide."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "analisi",
+      "graphic": {
+        "type": "points",
+        "title": "Perché conta anche per noi",
+        "src": "mf_treasury",
+        "items": [
+          "Il debito USA è il riferimento per i tassi di tutto il mondo",
+          "Ieri anche il BTP a 10 anni è salito: 4,36%",
+          "Tassi più alti significano prestiti più cari"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Il debito americano è il riferimento per tutti."
+        },
+        {
+          "text": "Ieri è salito anche il BTP a 10 anni: 4,36%.",
+          "say": "Ieri è salito anche il Btp a dieci anni: quattro virgola trentasei per cento."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "fatti",
+      "graphic": {
+        "type": "bars",
+        "title": "Inflazione dell'area euro",
+        "src": [
+          "eurostat_nov26",
+          "teleborsa_ea",
+          "ecb_mp261029"
+        ],
+        "items": [
+          {
+            "label": "Ottobre",
+            "value": 4.0,
+            "display": "4,0%"
+          },
+          {
+            "label": "Novembre",
+            "value": 3.7,
+            "display": "3,7%",
+            "tone": "gold"
+          },
+          {
+            "label": "Obiettivo BCE",
+            "value": 2.0,
+            "display": "2%"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "In Europa invece l'inflazione frena: 3,7% a novembre, dal 4%."
+        },
+        {
+          "text": "Meglio delle attese, ma quasi il doppio dell'obiettivo della BCE."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "analisi",
+      "graphic": {
+        "type": "points",
+        "title": "Cosa dice il dato",
+        "src": "ansa_intesa",
+        "items": [
+          "Inflazione di fondo: 2,4%",
+          "Energia: ancora +18,1%",
+          "Intesa Sanpaolo: coerente con un rialzo BCE il 17 dicembre"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Rallentano i prezzi di fondo, ma l'energia corre ancora."
+        },
+        {
+          "text": "Per Intesa Sanpaolo il dato è coerente con un rialzo BCE il 17 dicembre."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "fatti",
+      "graphic": {
+        "type": "agenda",
+        "title": "Oggi in agenda",
+        "src": "radiocor_week",
+        "items": [
+          {
+            "time": "10:00",
+            "what": "Istat: occupati e disoccupati",
+            "note": "Ottobre"
+          },
+          {
+            "time": "11:00",
+            "what": "Area euro: disoccupazione",
+            "note": "Ottobre"
+          },
+          {
+            "time": "14:15",
+            "what": "Stati Uniti: occupati ADP",
+            "note": "Settore privato, novembre"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Oggi conta il lavoro: disoccupazione in Italia alle 10, nell'area euro alle 11."
+        },
+        {
+          "text": "Alle 14:15 i posti di lavoro privati americani, stimati da ADP.",
+          "say": "Alle quattordici e quindici i posti di lavoro privati americani, stimati da A Di Pi."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "scenari",
+      "graphic": {
+        "type": "paths",
+        "title": "Verso il 9 dicembre",
+        "src": [
+          "mf_treasury",
+          "fed_dec26"
+        ],
+        "a": {
+          "if": "Se il lavoro americano resta forte",
+          "then": "un rialzo della Fed resta probabile e i rendimenti potrebbero salire ancora"
+        },
+        "b": {
+          "if": "Se il lavoro rallenta",
+          "then": "la Fed potrebbe fermarsi prima di quanto il mercato si aspetta"
+        }
+      },
+      "lines": [
+        {
+          "text": "Se il lavoro americano tiene, i rendimenti potrebbero salire ancora."
+        },
+        {
+          "text": "Se rallenta, la Fed potrebbe fermarsi prima del previsto."
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "lines": [
+        {
+          "text": "Qual è la lezione di Buffett che ti porti dietro? Scrivila nei commenti.",
+          "say": "Qual è la lezione di Bàffet che ti porti dietro? Scrivila nei commenti."
+        },
+        {
+          "text": "Stasera alle 20:30, il Daily Recap."
+        }
+      ]
+    }
+  ],
+  "end": {
+    "sources": [
+      "brk_dec0126",
+      "ansa_buffett",
+      "mf_treasury",
+      "fed_fomc261028",
+      "eurostat_nov26",
+      "teleborsa_ea",
+      "radiocor_week"
+    ],
+    "cta": "Segui per capire cosa c'è dietro le notizie"
+  },
+  "closing": "commento",
+  "caption": "Il mondo della finanza ha perso Warren Buffett, ma stamattina il numero che conta per i mercati è un altro: 5%. Buffett, la Fed, l'inflazione europea e cosa seguire oggi.\n\nFonti: Berkshire Hathaway, comunicato del 1 dicembre 2026; ANSA, 2 dicembre 2026; Milano Finanza, 1 dicembre 2026; Fed, comunicato del 28 ottobre 2026; Fed, calendario di dicembre; Eurostat, 1 dicembre 2026; Teleborsa, 1 dicembre 2026; Teleborsa/ANSA, 1 dicembre 2026; Radiocor, agenda della settimana.\nNon è consulenza finanziaria.",
+  "hashtags": [
+    "#economia",
+    "#WarrenBuffett",
+    "#Fed",
+    "#inflazione",
+    "#mercati"
+  ],
+  "hook_review": {
+    "cattura": true,
+    "motivo_3s": true,
+    "specifico": true,
+    "curiosita": true,
+    "nulla_di_superfluo": true,
+    "fonti_verificate": true,
+    "finale": true
+  },
+  "qc_score": {
+    "accuracy": 24,
+    "sources": 13,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 8,
+    "visual": 9,
+    "language": 4,
+    "audio": 4,
+    "destination": 5,
+    "total": 90,
+    "note": "84,6 s: un po' lungo per 4 notizie, tagliato di 10 s dopo il primo render (94,7 s). Pagina Eurostat non apribile (blocco automatico): cifre confermate da Teleborsa e Teleborsa/ANSA. Livello esatto del Treasury non citato (solo 'sopra il 5%'). Pronuncia dei nomi inglesi impostata con 'say', non ascoltata. Rischio medio (Buffett): in settimana 1 va in bozza."
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "show": "THE DAILY BRIEF",
+  "date": "2026-12-02",
+  "editions": [
+    "it",
+    "en"
+  ],
+  "prepared_at": "2026-12-02T06:50+01:00",
+  "week": 1,
+  "note": "Prima edizione reale. La morte di Warren Buffett e' un annuncio societario importante (rischio medio): in settimana 1 il video va in bozza Buffer per l'approvazione di Matteo.",
+  "stories": [
+    {
+      "id": "fed-yields",
+      "title": "Treasury a 10 anni sopra il 5%: il mercato sconta un rialzo della Fed il 9 dicembre",
+      "category": "Banking, markets and investors",
+      "risk": "low",
+      "sources": ["mf_treasury", "fed_fomc261028", "fed_dec26", "mf_close"],
+      "priority": {
+        "economic_impact": 22,
+        "strategic_relevance": 17,
+        "audience_relevance": 12,
+        "freshness": 15,
+        "source_quality": 13,
+        "storytelling": 8,
+        "total": 87
+      }
+    },
+    {
+      "id": "ea-inflation",
+      "title": "Inflazione dell'area euro scesa al 3,7% a novembre; la BCE decide il 17 dicembre",
+      "category": "Global economy",
+      "risk": "low",
+      "sources": ["eurostat_nov26", "teleborsa_ea", "ansa_intesa", "ecb_mp261029", "ecb_cal"],
+      "priority": {
+        "economic_impact": 22,
+        "strategic_relevance": 16,
+        "audience_relevance": 14,
+        "freshness": 13,
+        "source_quality": 14,
+        "storytelling": 7,
+        "total": 86
+      }
+    },
+    {
+      "id": "buffett",
+      "title": "Morto Warren Buffett a 96 anni: Berkshire era gia' guidata da Greg Abel",
+      "category": "CEO and corporate governance",
+      "risk": "medium",
+      "risk_reason": "Annuncio societario importante su una persona reale (morte), confermato da comunicato ufficiale e da ANSA. editorial.md: annunci importanti = rischio medio; in settimana 1 vanno in bozza.",
+      "sources": ["brk_dec0126", "ansa_buffett"],
+      "priority": {
+        "economic_impact": 14,
+        "strategic_relevance": 14,
+        "audience_relevance": 15,
+        "freshness": 15,
+        "source_quality": 15,
+        "storytelling": 10,
+        "total": 83
+      }
+    },
+    {
+      "id": "agenda",
+      "title": "Oggi: disoccupazione Italia e area euro, occupati ADP negli Stati Uniti",
+      "category": "Global economy",
+      "risk": "low",
+      "sources": ["radiocor_week", "fed_dec26"],
+      "priority": {
+        "economic_impact": 12,
+        "strategic_relevance": 8,
+        "audience_relevance": 12,
+        "freshness": 15,
+        "source_quality": 14,
+        "storytelling": 5,
+        "total": 66
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "nvidia-huang",
+      "reason": "Reintegro di Jensen Huang come CEO del 23 novembre: non nuovo nelle ultime 24 ore e legato a indagini (rischio alto)."
+    },
+    {
+      "id": "hormuz-oil",
+      "reason": "Petrolio legato ad attacchi nello Stretto di Hormuz: conflitto, geopolitica incerta (rischio alto); nessuna fonte primaria aperta."
+    },
+    {
+      "id": "anthropic",
+      "reason": "Notizie su Anthropic escluse: possibile conflitto d'interessi (lo strumento di produzione e' sviluppato da Anthropic)."
+    },
+    {
+      "id": "italy-deals",
+      "reason": "Prysmian-Deca Cables, Saipem-Subsea7 (14 autorizzazioni su 16), Amplifon-GN Hearing: priorita' circa 62-64, sotto le quattro scelte; possibili per il Recap."
+    }
+  ],
+  "sources": [
+    {
+      "id": "brk_dec0126",
+      "name": "Berkshire Hathaway — Berkshire Hathaway Announces the Passing of Warren E. Buffett",
+      "tier": 1,
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+      "published": "2026-12-01",
+      "event_date": "2026-12-01",
+      "retrieved": "2026-12-02T06:40+01:00",
+      "claims": [
+        "Warren E. Buffett, Chairman Emeritus di Berkshire Hathaway, e' morto serenamente il 1 dicembre 2026 all'eta' di 96 anni",
+        "Howard Buffett e' presidente del consiglio di amministrazione; Greg Abel e' amministratore delegato",
+        "Secondo Howard Buffett, Warren aveva lasciato la presidenza a settembre 2026 dicendo che la societa' era 'in excellent hands'",
+        "Berkshire e la famiglia lo ricorderanno alla prossima assemblea annuale degli azionisti"
+      ],
+      "status": "verificata",
+      "access": "PDF ufficiale aperto e letto (Omaha, comunicato del 1 dicembre 2026).",
+      "label": {
+        "it": "Berkshire Hathaway, comunicato del 1 dicembre 2026",
+        "en": "Berkshire Hathaway release, 1 Dec 2026"
+      }
+    },
+    {
+      "id": "ansa_buffett",
+      "name": "ANSA — E' morto Warren Buffett, aveva 96 anni",
+      "tier": 2,
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/e-morto-warren-buffett-aveva-96-anni_a681723b-b2a5-42e5-b5b7-5e1757119086.html",
+      "published": "2026-12-02T00:15+01:00",
+      "event_date": "2026-12-01",
+      "retrieved": "2026-12-02T06:41+01:00",
+      "claims": [
+        "E' morto Warren Buffett, aveva 96 anni",
+        "Lo ha annunciato la sua societa' Berkshire Hathaway",
+        "Ex presidente e ceo di Berkshire Hathaway"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta.",
+      "label": {
+        "it": "ANSA, 2 dicembre 2026",
+        "en": "ANSA, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "mf_treasury",
+      "name": "MF Milano Finanza — Treasury decennale sopra il 5%",
+      "tier": 2,
+      "url": "https://www.milanofinanza.it/investimenti-trading/treasury-decennale-sopra-il-5-202612011621594789",
+      "published": "2026-12-01T16:20+01:00",
+      "event_date": "2026-12-01",
+      "retrieved": "2026-12-02T06:47+01:00",
+      "claims": [
+        "Il rendimento del Treasury USA a 10 anni supera il 5%, soglia psicologica",
+        "Il mercato sconta interamente un rialzo di 25 punti base della Fed il 9 dicembre; probabilita' di 50 punti base al 6% (dati Lseg)",
+        "I mercati prevedono rialzi complessivi di 78 punti base entro meta' 2027",
+        "ISM manifatturiero USA di novembre a 55,4, sopra le attese",
+        "BTP decennale al 4,36%, in rialzo di 10 punti base sul giorno precedente"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta (articolo delle 16:20, aggiornato alle 16:22). Il livello esatto del Treasury non e' indicato: nel video si dice solo 'sopra il 5%'. Conferma indipendente del superamento del 5% e delle attese di rialzo Fed: AP (Elaine Lai, 1 dicembre), letta su un sito che ripubblica l'agenzia e non su apnews.com, quindi non citata.",
+      "label": {
+        "it": "Milano Finanza, 1 dicembre 2026",
+        "en": "Milano Finanza, 1 Dec 2026"
+      }
+    },
+    {
+      "id": "mf_close",
+      "name": "MF Milano Finanza — BORSA: commento di chiusura (1 dicembre 2026)",
+      "tier": 2,
+      "url": "https://www.milanofinanza.it/news/borsa-commento-di-chiusura-202612011828014386",
+      "published": "2026-12-01T18:28+01:00",
+      "event_date": "2026-12-01",
+      "retrieved": "2026-12-02T06:38+01:00",
+      "claims": [
+        "Piazza Affari archivia la seduta in rialzo dell'1,3%",
+        "Spread BTP-Bund a 10 anni a 102,11 punti",
+        "Saipem +7,89% dopo il via libera dell'antitrust australiano alla fusione con Subsea7 (14 autorizzazioni su 16)"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta.",
+      "label": {
+        "it": "Milano Finanza, chiusura del 1 dicembre",
+        "en": "Milano Finanza, close of 1 Dec"
+      }
+    },
+    {
+      "id": "fed_fomc261028",
+      "name": "Federal Reserve — Federal Reserve issues FOMC statement (28 ottobre 2026)",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "published": "2026-10-28",
+      "event_date": "2026-10-28",
+      "retrieved": "2026-12-02T06:46+01:00",
+      "claims": [
+        "Il FOMC mantiene il tasso dei fed funds tra il 3,75% e il 4%",
+        "'Inflation remains elevated'",
+        "Voto 10-2: Lisa D. Cook e Beth M. Hammack preferivano un rialzo di 0,25 punti"
+      ],
+      "status": "verificata",
+      "access": "Pagina ufficiale aperta e letta.",
+      "label": {
+        "it": "Fed, comunicato del 28 ottobre 2026",
+        "en": "Federal Reserve, 28 Oct 2026"
+      }
+    },
+    {
+      "id": "fed_dec26",
+      "name": "Federal Reserve — Calendario eventi, dicembre 2026",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "published": "2026-12",
+      "event_date": "2026-12-08/09",
+      "retrieved": "2026-12-02T06:48+01:00",
+      "claims": [
+        "Riunione del FOMC l'8 e 9 dicembre 2026; decisione il 9 dicembre alle 14:00 di Washington (20:00 in Italia)",
+        "Conferenza stampa il 9 dicembre alle 14:30 di Washington"
+      ],
+      "status": "verificata",
+      "access": "Pagina ufficiale aperta e letta.",
+      "label": {
+        "it": "Fed, calendario di dicembre",
+        "en": "Federal Reserve, December calendar"
+      }
+    },
+    {
+      "id": "eurostat_nov26",
+      "name": "Eurostat — Euro area annual inflation down to 3.7% (stima flash di novembre 2026)",
+      "tier": 1,
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "published": "2026-12-01T11:00+01:00",
+      "event_date": "2026-11 (mese di riferimento)",
+      "retrieved": "2026-12-02T06:44+01:00",
+      "claims": [
+        "Inflazione annua dell'area euro a novembre 2026 (stima flash): 3,7%, in calo"
+      ],
+      "status": "verificata",
+      "access": "Apertura diretta non riuscita: il sito rimanda a sorry.ec.europa.eu (blocco automatico). Letto solo il titolo del comunicato nell'indice della ricerca web su ec.europa.eu; il dettaglio delle cifre viene da Teleborsa e Teleborsa/ANSA, che lo confermano in modo indipendente.",
+      "label": {
+        "it": "Eurostat, 1 dicembre 2026",
+        "en": "Eurostat, 1 Dec 2026"
+      }
+    },
+    {
+      "id": "teleborsa_ea",
+      "name": "Teleborsa — Eurozona, inflazione attesa in frenata al 3,7% a novembre",
+      "tier": 2,
+      "url": "https://www.teleborsa.it/News/2026/12/01/eurozona-inflazione-attesa-in-frenata-al-3-7percent-a-novembre-69.html",
+      "published": "2026-12-01T11:21+01:00",
+      "event_date": "2026-12-01",
+      "retrieved": "2026-12-02T06:45+01:00",
+      "claims": [
+        "Inflazione dell'area euro a novembre al 3,7%, dal 4% di ottobre",
+        "Attese degli analisti: 3,8%",
+        "Inflazione core (senza energia e alimentari) al 2,4%, in calo inatteso"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta.",
+      "label": {
+        "it": "Teleborsa, 1 dicembre 2026",
+        "en": "Teleborsa, 1 Dec 2026"
+      }
+    },
+    {
+      "id": "ansa_intesa",
+      "name": "Teleborsa su ANSA — Eurozona, Intesa: inflazione scende piu' delle attese, ma resta coerente con rialzo BCE a dicembre",
+      "tier": 2,
+      "url": "https://teleborsa.ansa.it/notiziario/economia/eurozona-intesa-inflazione-scende-piu-delle-attese-ma-resta-coerente-con-rialzo-bce-a-dicembre/",
+      "published": "2026-12-01",
+      "event_date": "2026-12-01",
+      "retrieved": "2026-12-02T06:45+01:00",
+      "claims": [
+        "Inflazione area euro 3,7% a novembre dal 4% di ottobre, calo piu' marcato delle attese",
+        "Core al 2,4% dal 2,6%; servizi al 3,1% dal 3,3%; energia al 18,1% dal 21%",
+        "Intesa Sanpaolo (Paolo Mameli): dinamica coerente con un rialzo BCE di 25 punti base il 17 dicembre",
+        "Intesa vede l'inflazione risalire al 4-4,1% tra dicembre e febbraio"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta (ora di pubblicazione non indicata). Le valutazioni sono di Intesa Sanpaolo e vengono attribuite come tali.",
+      "label": {
+        "it": "Teleborsa/ANSA, 1 dicembre 2026",
+        "en": "Teleborsa/ANSA, 1 Dec 2026"
+      }
+    },
+    {
+      "id": "ecb_mp261029",
+      "name": "BCE — Decisioni di politica monetaria, 29 ottobre 2026",
+      "tier": 1,
+      "url": "https://www.bancaditalia.it/media/bce-comunicati/documenti/2026/ecb.mp261029.it.pdf",
+      "published": "2026-10-29",
+      "event_date": "2026-10-29",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "claims": [
+        "Tassi invariati: depositi 2,50%",
+        "Obiettivo: inflazione al 2% a medio termine"
+      ],
+      "status": "verificata",
+      "access": "PDF ufficiale (traduzione Banca d'Italia) aperto e letto nel record del 1 dicembre; non riaperto oggi.",
+      "label": {
+        "it": "BCE, comunicato del 29 ottobre 2026",
+        "en": "ECB press release, 29 Oct 2026"
+      }
+    },
+    {
+      "id": "ecb_cal",
+      "name": "BCE — Calendario delle riunioni del Consiglio direttivo",
+      "tier": 1,
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "published": "2026",
+      "event_date": "2026-12-16/17",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "claims": [
+        "16-17 dicembre 2026: riunione di politica monetaria, decisione il 17"
+      ],
+      "status": "verificata",
+      "access": "Letto dall'indice della ricerca web nel record del 1 dicembre; oggi la riapertura non e' stata possibile (permesso non concesso in tempo). La data del 17 dicembre e' confermata oggi da Teleborsa/ANSA.",
+      "label": {
+        "it": "BCE, calendario delle riunioni",
+        "en": "ECB meeting calendar"
+      }
+    },
+    {
+      "id": "radiocor_week",
+      "name": "Radiocor — Economia e finanza: gli avvenimenti della settimana -2-",
+      "tier": 2,
+      "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/economia-e-finanza-gli-avvenimenti-della-settimana-2-nRC_29112026_1903_444893734.html",
+      "published": "2026-11-29T19:03+01:00",
+      "event_date": "2026-12-02",
+      "retrieved": "2026-12-02T06:39+01:00",
+      "claims": [
+        "Mercoledi' 2 dicembre, ore 10:00: Istat, occupati e disoccupati di ottobre",
+        "Ore 11:00: Eurozona, tasso di disoccupazione di ottobre",
+        "Ore 14:15: Stati Uniti, nuovi occupati stima ADP di novembre"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta.",
+      "label": {
+        "it": "Radiocor, agenda della settimana",
+        "en": "Radiocor weekly agenda"
+      }
+    }
+  ]
+}
