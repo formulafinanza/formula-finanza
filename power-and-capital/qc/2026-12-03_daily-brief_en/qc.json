@@ -1,0 +1,283 @@
+{
+  "passed": true,
+  "brand": "power-and-capital",
+  "edition": "en",
+  "show": "THE DAILY BRIEF",
+  "risk": "low",
+  "duration": 79.0,
+  "loudness": -14.3,
+  "true_peak": -2.19,
+  "cover_offset_ms": 1200,
+  "checks": [
+    {
+      "name": "size 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "30 fps",
+      "ok": true,
+      "detail": "30.00"
+    },
+    {
+      "name": "duration 45-90 s",
+      "ok": true,
+      "detail": "79.0s"
+    },
+    {
+      "name": "audio track",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "loudness -16..-12 LUFS",
+      "ok": true,
+      "detail": "-14.3 LUFS"
+    },
+    {
+      "name": "true peak < -1 dB",
+      "ok": true,
+      "detail": "-2.2 dBTP"
+    },
+    {
+      "name": "every line voiced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "text inside safe zones, no overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources in registry, complete records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "at least one Tier 1 source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every Fatti scene cites a verified source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources listed on the end card and in the caption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "single language (en)",
+      "ok": true,
+      "detail": "it=0 en=93"
+    },
+    {
+      "name": "scenarios worded as uncertain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opens with a kinetic hook scene that cites a source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first sentence ends within ~3 s",
+      "ok": true,
+      "detail": "2.83 s"
+    },
+    {
+      "name": "no greeting, channel intro or generic opener",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hook technique declared",
+      "ok": true,
+      "detail": "rivelazione inaspettata"
+    },
+    {
+      "name": "opening technique differs from the previous video",
+      "ok": true,
+      "detail": "previous: numero sorprendente"
+    },
+    {
+      "name": "closing: memorable line, question or call to comment",
+      "ok": true,
+      "detail": "domanda"
+    },
+    {
+      "name": "hook review passed (7 questions)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no Money Behind characters, places or sets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "voice not used by Money Behind",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "editorial_score": {
+    "accuracy": 23,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 5,
+    "audio": 4,
+    "destination": 5,
+    "total": 92,
+    "note": "Radiocor agenda read last night at 19:30 and not reopened this morning; Wall Street from Teleborsa (intraday, direction and sectors only) and ANSA (mixed close); October ECB mortgage figure via Teleborsa, October ECB release not opened, September level confirmed by the official release."
+  },
+  "lines": [
+    {
+      "scene": 0,
+      "layer": null,
+      "text": "The first person to pay in digital euros won't be you.",
+      "spoken": "The first person to pay in digital euros won't be you.",
+      "sec": 2.73
+    },
+    {
+      "scene": 0,
+      "layer": null,
+      "text": "It'll be central bank staff, in 2027.",
+      "spoken": "It'll be central bank staff, in twenty twenty-seven.",
+      "sec": 2.71
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "On Wednesday, the ECB published its progress report on the digital euro.",
+      "spoken": "On Wednesday, the ECB published its progress report on the digital euro.",
+      "sec": 4.11
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "The pilot starts in the second half of 2027, and runs for twelve months.",
+      "spoken": "The pilot starts in the second half of twenty twenty-seven, and runs for twelve months.",
+      "sec": 4.44
+    },
+    {
+      "scene": 2,
+      "layer": "fatti",
+      "text": "The users will be staff at the ECB and nineteen national central banks,",
+      "spoken": "The users will be staff at the ECB and nineteen national central banks,",
+      "sec": 3.75
+    },
+    {
+      "scene": 2,
+      "layer": "fatti",
+      "text": "paying in selected shops, with a test version that isn't legal tender.",
+      "spoken": "paying in selected shops, with a test version that isn't legal tender.",
+      "sec": 3.85
+    },
+    {
+      "scene": 3,
+      "layer": "analisi",
+      "text": "For everyone else, nothing changes yet.",
+      "spoken": "For everyone else, nothing changes yet.",
+      "sec": 2.02
+    },
+    {
+      "scene": 3,
+      "layer": "analisi",
+      "text": "The ECB will only decide on issuing it once EU law is passed, and talks are still under way.",
+      "spoken": "The ECB will only decide on issuing it once EU law is passed, and talks are still under way.",
+      "sec": 5.37
+    },
+    {
+      "scene": 4,
+      "layer": "scenari",
+      "text": "If the law comes through in time, the ECB aims to be ready in 2029.",
+      "spoken": "If the law comes through in time, the ECB aims to be ready in twenty twenty-nine.",
+      "sec": 4.14
+    },
+    {
+      "scene": 4,
+      "layer": "scenari",
+      "text": "If talks drag on, that date could slip.",
+      "spoken": "If talks drag on, that date could slip.",
+      "sec": 2.18
+    },
+    {
+      "scene": 5,
+      "layer": "fatti",
+      "text": "Meanwhile, mortgages are getting pricier.",
+      "spoken": "Meanwhile, mortgages are getting pricier.",
+      "sec": 1.93
+    },
+    {
+      "scene": 5,
+      "layer": "fatti",
+      "text": "In October, the rate on new euro-area home loans rose to 3.71%.",
+      "spoken": "In October, the rate on new euro-area home loans rose to three point seven one percent.",
+      "sec": 4.78
+    },
+    {
+      "scene": 5,
+      "layer": "fatti",
+      "text": "And the ECB sets rates again on December 17.",
+      "spoken": "And the ECB sets rates again on December seventeen.",
+      "sec": 2.86
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "On Wall Street, stocks closed mixed,",
+      "spoken": "On Wall Street, stocks closed mixed,",
+      "sec": 1.91
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "as investors sold chipmakers and bought healthcare and utilities.",
+      "spoken": "as investors sold chipmakers and bought healthcare and utilities.",
+      "sec": 3.16
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "Tokyo opened higher overnight.",
+      "spoken": "Tokyo opened higher overnight.",
+      "sec": 1.96
+    },
+    {
+      "scene": 7,
+      "layer": "fatti",
+      "text": "Today, Italy's lower house budget committee starts voting on budget amendments.",
+      "spoken": "Today, Italy's lower house budget committee starts voting on budget amendments.",
+      "sec": 3.97
+    },
+    {
+      "scene": 7,
+      "layer": "fatti",
+      "text": "At 4 pm, the ISM survey of US services: one more clue for the Fed, which decides on December 9.",
+      "spoken": "At four pm, the ISM survey of US services: one more clue for the Fed, which decides on December nine.",
+      "sec": 6.72
+    },
+    {
+      "scene": 8,
+      "layer": null,
+      "text": "Would you pay in digital euros, or stick with cards and cash? Tell me in the comments.",
+      "spoken": "Would you pay in digital euros, or stick with cards and cash? Tell me in the comments.",
+      "sec": 4.33
+    },
+    {
+      "scene": 8,
+      "layer": null,
+      "text": "Tonight, the Daily Recap.",
+      "spoken": "Tonight, the Daily Recap.",
+      "sec": 1.3
+    }
+  ]
+}

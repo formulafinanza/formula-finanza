@@ -1,0 +1,305 @@
+{
+  "edition": "en",
+  "show": "THE DAILY BRIEF",
+  "brand": "power-and-capital",
+  "dateline": "Thursday 3 December",
+  "date": "2026-12-03",
+  "risk": "low",
+  "week": 1,
+  "research": "power-and-capital/research/2026-12-03_daily-brief.json",
+  "voice": "bf_isabella",
+  "mood": "pc_news",
+  "duration_range": [
+    45,
+    90
+  ],
+  "headline": "Digital euro: the first users won't be you",
+  "hook_technique": "rivelazione inaspettata",
+  "hooks": [
+    "The first person to pay in *digital* *euros* won't be you.",
+    "Who gets to use the digital euro first? Not the public.",
+    "The digital euro arrives in 2027, but only for a few."
+  ],
+  "hook": 0,
+  "closing": "domanda",
+  "scenes": [
+    {
+      "graphic": {
+        "type": "hook",
+        "src": [
+          "ecb_de_progress",
+          "tlb_de"
+        ]
+      },
+      "lines": [
+        {
+          "text": "The first person to pay in *digital* *euros* won't be you."
+        },
+        {
+          "text": "It'll be *central* *bank* staff, in 2027."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "source",
+        "kind": "Report",
+        "issuer": "European Central Bank",
+        "date": "2 December 2026",
+        "domain": "ecb.europa.eu",
+        "doc_title": "From vision to readiness",
+        "points": [
+          "Pilot from the second half of 2027",
+          "Runs for 12 months",
+          "36 payment providers"
+        ],
+        "src": [
+          "ecb_de_progress",
+          "ecb_de_pilot"
+        ]
+      },
+      "lines": [
+        {
+          "text": "On Wednesday, the ECB published its progress report on the digital euro."
+        },
+        {
+          "text": "The pilot starts in the second half of 2027, and runs for twelve months."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "points",
+        "title": "Who tries it first",
+        "src": [
+          "tlb_de",
+          "ecb_de_pilot"
+        ],
+        "items": [
+          "Staff at the ECB and 19 central banks",
+          "36 payment providers",
+          "Selected shops, online and in store",
+          "A test version, not legal tender"
+        ]
+      },
+      "lines": [
+        {
+          "text": "The users will be staff at the ECB and nineteen national central banks,"
+        },
+        {
+          "text": "paying in selected shops, with a test version that isn't legal tender."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "analisi",
+      "graphic": {
+        "type": "points",
+        "title": "What changes for you",
+        "src": [
+          "ecb_de_progress",
+          "tlb_de"
+        ],
+        "items": [
+          "Nothing, for now",
+          "EU law has to come first",
+          "EU governments and Parliament are still negotiating"
+        ]
+      },
+      "lines": [
+        {
+          "text": "For everyone else, nothing changes yet."
+        },
+        {
+          "text": "The ECB will only decide on issuing it once EU law is passed, and talks are still under way."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "scenari",
+      "graphic": {
+        "type": "paths",
+        "title": "When it could arrive",
+        "src": [
+          "ecb_de_pilot",
+          "tlb_de"
+        ],
+        "a": {
+          "if": "If EU law passes in time",
+          "then": "the ECB aims to be ready in 2029"
+        },
+        "b": {
+          "if": "If negotiations drag on",
+          "then": "the first issue could slip"
+        }
+      },
+      "lines": [
+        {
+          "text": "If the law comes through in time, the ECB aims to be ready in 2029."
+        },
+        {
+          "text": "If talks drag on, that date could slip."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 3.71,
+        "from": 3.62,
+        "decimals": 2,
+        "suffix": "%",
+        "label": "Rate on new euro-area home loans, October. September: 3.62%",
+        "src": [
+          "tlb_mutui",
+          "ecb_mir2611",
+          "ecb_cal"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Meanwhile, mortgages are getting pricier."
+        },
+        {
+          "text": "In October, the rate on new euro-area home loans rose to 3.71%."
+        },
+        {
+          "text": "And the ECB sets rates again on December 17."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "fatti",
+      "graphic": {
+        "type": "points",
+        "title": "Overnight",
+        "src": [
+          "ansa_tokyo",
+          "tlb_ws"
+        ],
+        "items": [
+          "Wall Street ends mixed",
+          "Chipmakers sold, healthcare and utilities bought",
+          "Tokyo opens higher: +0.31%"
+        ]
+      },
+      "lines": [
+        {
+          "text": "On Wall Street, stocks closed mixed,"
+        },
+        {
+          "text": "as investors sold chipmakers and bought healthcare and utilities."
+        },
+        {
+          "text": "Tokyo opened higher overnight."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "fatti",
+      "graphic": {
+        "type": "agenda",
+        "title": "Today (Central European Time)",
+        "src": [
+          "radiocor_dec3",
+          "ansa_manovra",
+          "fed_dec26"
+        ],
+        "items": [
+          {
+            "time": "09:45",
+            "what": "Italy: services PMI",
+            "note": "November; euro area at 10:00"
+          },
+          {
+            "time": "14:30",
+            "what": "US: jobless claims",
+            "note": "Weekly"
+          },
+          {
+            "time": "16:00",
+            "what": "US: ISM services index",
+            "note": "November"
+          },
+          {
+            "time": "Today",
+            "what": "Italy: budget amendment votes",
+            "note": "Lower house budget committee"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Today, Italy's lower house budget committee starts voting on budget amendments."
+        },
+        {
+          "text": "At 4 pm, the ISM survey of US services: one more clue for the Fed, which decides on December 9."
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "lines": [
+        {
+          "text": "Would you pay in digital euros, or stick with cards and cash? Tell me in the comments."
+        },
+        {
+          "text": "Tonight, the Daily Recap."
+        }
+      ]
+    }
+  ],
+  "end": {
+    "sources": [
+      "ecb_de_progress",
+      "ecb_de_pilot",
+      "tlb_de",
+      "tlb_mutui",
+      "ansa_tokyo",
+      "tlb_ws",
+      "radiocor_dec3",
+      "ansa_manovra"
+    ],
+    "cta": "Follow to understand the forces behind the news"
+  },
+  "caption": "The first person to pay in digital euros won't be you: the ECB says who tries it first, in 2027. Plus pricier mortgages, Wall Street and what to watch today.\n\nSources: ECB progress report, 2 Dec 2026; ECB, digital euro pilot page; Teleborsa, 2 Dec 2026; Teleborsa on ECB data, 2 Dec 2026; ECB release, 2 Nov 2026; ECB meeting calendar; ANSA, 3 Dec 2026; Teleborsa, Wall Street, 2 Dec 2026; Radiocor agenda for 3 Dec; ANSA, 28 Nov 2026; Federal Reserve, December calendar.\nNot financial advice.",
+  "hashtags": [
+    "#DigitalEuro",
+    "#ECB",
+    "#mortgages",
+    "#economy",
+    "#markets"
+  ],
+  "hook_review": {
+    "cattura": true,
+    "motivo_3s": true,
+    "specifico": true,
+    "curiosita": true,
+    "nulla_di_superfluo": true,
+    "fonti_verificate": true,
+    "finale": true
+  },
+  "qc_score": {
+    "accuracy": 23,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 5,
+    "audio": 4,
+    "destination": 5,
+    "total": 92,
+    "note": "Radiocor agenda read last night at 19:30 and not reopened this morning; Wall Street from Teleborsa (intraday, direction and sectors only) and ANSA (mixed close); October ECB mortgage figure via Teleborsa, October ECB release not opened, September level confirmed by the official release."
+  }
+}

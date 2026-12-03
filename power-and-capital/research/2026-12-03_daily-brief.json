@@ -1,0 +1,353 @@
+{
+  "show": "THE DAILY BRIEF",
+  "date": "2026-12-03",
+  "editions": [
+    "it",
+    "en"
+  ],
+  "prepared_at": "2026-12-03T06:56+01:00",
+  "week": 1,
+  "note": "Giovedi' 3 dicembre. Notizia principale: il rapporto BCE sui progressi dell'euro digitale (2 dicembre), non coperto dal Daily Recap di ieri. Poi il costo dei nuovi mutui nell'area euro (dato BCE di ottobre, uscito ieri mattina e non coperto ieri), la chiusura di Wall Street e l'agenda di oggi, compreso l'avvio dei voti sulla manovra in commissione Bilancio alla Camera. Tutte le storie sono a rischio basso (comunicati e dati ufficiali, mercati). Alcune pagine non sono state aperte perche' il permesso di apertura e' scaduto senza risposta (run automatico): sono indicate nelle note dei sorgenti o tra le storie scartate.",
+  "rejected": [
+    {
+      "id": "nvidia-inquiry",
+      "reason": "Indagine USA su Nvidia e sul suo CEO allargata, audizione pubblica al Senato oggi (AP via testata locale, ANSA): indagine/accuse, rischio alto; nessuna fonte primaria aperta. Non citato nel video."
+    },
+    {
+      "id": "gulf-tankers-oil",
+      "reason": "Petrolio in rialzo dopo attacchi a petroliere nel Golfo Persico (Teleborsa, 2 dicembre): conflitto, rischio alto; nessuna fonte primaria aperta e nessun prezzo di chiusura verificato su una fonte del registro."
+    },
+    {
+      "id": "growth-value",
+      "reason": "Titoli growth a sconto sui value per la prima volta dal 2008 (titolo Teleborsa del 2 dicembre): pagina non aperta (permesso di apertura scaduto), autore dell'analisi non verificato."
+    },
+    {
+      "id": "eu-energy-security",
+      "reason": "Proposta della Commissione UE di un regolamento unico sulla sicurezza di gas ed elettricita' (titolo Teleborsa del 2 dicembre): pagina non aperta (permesso scaduto), comunicato della Commissione non trovato. Possibile per il Recap."
+    },
+    {
+      "id": "google-georgia",
+      "reason": "Google, 17 miliardi di dollari per data center in Georgia (titolo Teleborsa del 2 dicembre): fonte primaria non aperta; l'accordo con la contea risale ad agosto 2026, novita' non chiara."
+    },
+    {
+      "id": "halliburton-ceo",
+      "reason": "Halliburton nomina CEO il COO Shannon Slocum (Teleborsa, 2 dicembre): rilevanza bassa per il pubblico italiano, priorita' circa 52."
+    },
+    {
+      "id": "anthropic",
+      "reason": "Notizie su Anthropic escluse: possibile conflitto d'interessi (lo strumento di produzione e' sviluppato da Anthropic)."
+    }
+  ],
+  "stories": [
+    {
+      "id": "digital-euro",
+      "title": "Euro digitale: la BCE pubblica il rapporto sui progressi, progetto pilota di 12 mesi dalla seconda meta' del 2027 con il personale dell'Eurosistema",
+      "category": "Banking, markets and investors",
+      "risk": "low",
+      "risk_reason": "Pubblicazione ufficiale della BCE (Tier 1, aperta e letta) confermata da Teleborsa (Tier 2). Nessuna accusa, nessun conflitto.",
+      "sources": [
+        "ecb_de_progress",
+        "ecb_de_pilot",
+        "tlb_de"
+      ],
+      "priority": {
+        "economic_impact": 17,
+        "strategic_relevance": 18,
+        "audience_relevance": 14,
+        "freshness": 13,
+        "source_quality": 15,
+        "storytelling": 9,
+        "total": 86
+      }
+    },
+    {
+      "id": "mortgages",
+      "title": "Area euro: il costo dei nuovi mutui per la casa sale al 3,71% a ottobre (+9 punti base); la BCE decide il 17 dicembre",
+      "category": "Global economy",
+      "risk": "low",
+      "risk_reason": "Dato statistico ufficiale della BCE riportato da Teleborsa; il comunicato BCE di ottobre non e' stato aperto, ma quello di settembre (aperto) conferma il livello di partenza (3,62%).",
+      "sources": [
+        "tlb_mutui",
+        "ecb_mir2611",
+        "ecb_cal"
+      ],
+      "priority": {
+        "economic_impact": 18,
+        "strategic_relevance": 14,
+        "audience_relevance": 15,
+        "freshness": 12,
+        "source_quality": 13,
+        "storytelling": 7,
+        "total": 79
+      }
+    },
+    {
+      "id": "overnight",
+      "title": "Wall Street chiude contrastata con vendite sui chip; Tokyo apre in rialzo",
+      "category": "Banking, markets and investors",
+      "risk": "low",
+      "risk_reason": "Dati di mercato da due agenzie del registro.",
+      "sources": [
+        "ansa_tokyo",
+        "tlb_ws"
+      ],
+      "priority": {
+        "economic_impact": 13,
+        "strategic_relevance": 10,
+        "audience_relevance": 10,
+        "freshness": 15,
+        "source_quality": 12,
+        "storytelling": 6,
+        "total": 66
+      }
+    },
+    {
+      "id": "agenda",
+      "title": "Oggi: PMI dei servizi, sussidi di disoccupazione e ISM servizi negli USA; alla Camera partono i voti sugli emendamenti alla manovra",
+      "category": "Global economy",
+      "risk": "low",
+      "risk_reason": "Calendari pubblicati.",
+      "sources": [
+        "radiocor_dec3",
+        "ansa_manovra",
+        "fed_dec26"
+      ],
+      "priority": {
+        "economic_impact": 14,
+        "strategic_relevance": 10,
+        "audience_relevance": 13,
+        "freshness": 15,
+        "source_quality": 13,
+        "storytelling": 5,
+        "total": 70
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "ecb_de_progress",
+      "name": "BCE — Digital euro: progress (rapporto \"From vision to readiness\", 2 dicembre 2026)",
+      "tier": 1,
+      "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/index.en.html",
+      "published": "2026-12-02",
+      "event_date": "2026-12-02",
+      "retrieved": "2026-12-03T06:52+01:00",
+      "claims": [
+        "Il 2 dicembre 2026 la BCE ha pubblicato il rapporto sui progressi \"From vision to readiness\", che copre il periodo da novembre 2025 a ottobre 2026",
+        "Progetto pilota previsto nella seconda meta' del 2027",
+        "36 prestatori di servizi di pagamento selezionati",
+        "La decisione sull'emissione sara' valutata una volta completato l'iter legislativo dell'Unione europea",
+        "Il design dell'app dell'euro digitale e' pronto per i test durante il pilota del 2027"
+      ],
+      "status": "verificata",
+      "access": "Pagina ufficiale aperta e letta. I metadati della pagina riportano date incoerenti (30 ottobre 2025), ma il rapporto del 2 dicembre 2026 e' elencato e collegato al comunicato. Il PDF del rapporto non e' stato aperto.",
+      "label": {
+        "it": "BCE, rapporto del 2 dicembre 2026",
+        "en": "ECB progress report, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "ecb_de_pilot",
+      "name": "BCE — Progetto pilota sull'euro digitale (pagina ufficiale)",
+      "tier": 1,
+      "url": "https://www.ecb.europa.eu/euro/digital_euro/pilot/html/index.it.html",
+      "published": "2026 (aggiornata dopo il comunicato del 14 luglio 2026)",
+      "event_date": "2027 (seconda meta')",
+      "retrieved": "2026-12-03T06:50+01:00",
+      "claims": [
+        "Il progetto pilota e' previsto nella seconda meta' del 2027 e durera' 12 mesi",
+        "36 prestatori di servizi di pagamento selezionati tra oltre 50 domande",
+        "Si testa una versione beta dell'euro digitale in situazioni reali, come pagamenti nei negozi o tra persone, con commercianti selezionati ed esponenti dell'Eurosistema",
+        "La BCE si prefigge di essere pronta per una possibile prima emissione nel 2029, presupponendo l'adozione del regolamento sull'euro digitale nel 2026",
+        "La BCE decidera' se procedere all'emissione solo dopo l'adozione del regolamento UE"
+      ],
+      "status": "verificata",
+      "access": "Pagina ufficiale in italiano aperta e letta; la data esatta dell'ultimo aggiornamento non e' indicata.",
+      "label": {
+        "it": "BCE, pagina del progetto pilota",
+        "en": "ECB, digital euro pilot page"
+      }
+    },
+    {
+      "id": "tlb_de",
+      "name": "Teleborsa — Euro digitale, la BCE accelera: progetto pilota al via nel secondo semestre 2027",
+      "tier": 2,
+      "url": "https://www.teleborsa.it/News/2026/12/02/euro-digitale-la-bce-accelera-progetto-pilota-al-via-nel-secondo-semestre-2027-63.html",
+      "published": "2026-12-02T10:26+01:00",
+      "event_date": "2026-12-02",
+      "retrieved": "2026-12-03T06:50+01:00",
+      "claims": [
+        "Il pilota partira' nella seconda meta' del 2027",
+        "Utenti finali: dipendenti dell'Eurosistema presso la BCE e 19 banche centrali nazionali",
+        "Coinvolti 36 prestatori di servizi di pagamento ed esercenti fisici, online e mobile",
+        "Si usa una versione beta, vicina alla proposta legislativa, senza corso legale",
+        "Il regolamento provvisorio aggiornato e' stato completato dopo una consultazione con oltre 4 mila commenti",
+        "Consiglio UE e Parlamento europeo hanno adottato le loro posizioni e avviato i negoziati del trilogo",
+        "Piero Cipollone (BCE): il progetto sta diventando \"sempre piu' tangibile\""
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta.",
+      "label": {
+        "it": "Teleborsa, 2 dicembre 2026",
+        "en": "Teleborsa, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "tlb_mutui",
+      "name": "Teleborsa — BCE: mutui piu' cari a ottobre, stabili i tassi sui prestiti alle imprese",
+      "tier": 2,
+      "url": "https://www.teleborsa.it/News/2026/12/02/bce-mutui-piu-cari-a-ottobre-stabili-i-tassi-sui-prestiti-alle-imprese-73.html",
+      "published": "2026-12-02T10:43+01:00",
+      "event_date": "2026-10 (mese di riferimento)",
+      "retrieved": "2026-12-03T06:56+01:00",
+      "claims": [
+        "Area euro, ottobre 2026: costo composito dei nuovi prestiti alle famiglie per l'acquisto di abitazioni al 3,71%, in rialzo di 9 punti base",
+        "Costo composito dei nuovi prestiti alle societa': 3,91%, sostanzialmente invariato",
+        "Depositi a scadenza delle famiglie: 2,53%, +16 punti base"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta. Riporta l'analisi mensile della BCE sui tassi d'interesse bancari; il comunicato BCE di ottobre (pubblicato il 2 dicembre) non e' stato trovato ne' aperto. Il livello di settembre (3,62%) e' confermato dal comunicato ufficiale del 2 novembre (ecb_mir2611).",
+      "label": {
+        "it": "Teleborsa su dati BCE, 2 dicembre 2026",
+        "en": "Teleborsa on ECB data, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "ecb_mir2611",
+      "name": "BCE — Euro area bank interest rate statistics: September 2026 (comunicato del 2 novembre 2026)",
+      "tier": 1,
+      "url": "https://ecb.europa.eu/press/stats/mfi/html/ecb.mir2611~2502265512.en.html",
+      "published": "2026-11-02",
+      "event_date": "2026-09 (mese di riferimento)",
+      "retrieved": "2026-12-03T06:57+01:00",
+      "claims": [
+        "Settembre 2026: costo composito dei nuovi prestiti alle famiglie per l'acquisto di abitazioni al 3,62%, sostanzialmente invariato",
+        "Settembre 2026: costo composito dei nuovi prestiti alle societa' al 3,90%, +13 punti base"
+      ],
+      "status": "verificata",
+      "access": "Comunicato ufficiale aperto e letto.",
+      "label": {
+        "it": "BCE, comunicato del 2 novembre 2026",
+        "en": "ECB release, 2 Nov 2026"
+      }
+    },
+    {
+      "id": "ecb_cal",
+      "name": "BCE — Calendario delle riunioni del Consiglio direttivo",
+      "tier": 1,
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "published": "2026",
+      "event_date": "2026-12-16/17",
+      "retrieved": "2026-12-01T01:35+01:00",
+      "claims": [
+        "16-17 dicembre 2026: riunione di politica monetaria a Francoforte, conferenza stampa il 17"
+      ],
+      "status": "verificata",
+      "access": "Letto dall'indice della ricerca web su ecb.europa.eu nel record del 1 dicembre; non riaperto oggi.",
+      "label": {
+        "it": "BCE, calendario delle riunioni",
+        "en": "ECB meeting calendar"
+      }
+    },
+    {
+      "id": "tlb_ws",
+      "name": "Teleborsa — Wall Street prosegue in denaro, deflussi dal tech",
+      "tier": 2,
+      "url": "https://www.teleborsa.it/News/2026/12/02/wall-street-prosegue-in-denaro-deflussi-dal-tech-239.html",
+      "published": "2026-12-02T19:35+01:00",
+      "event_date": "2026-12-02",
+      "retrieved": "2026-12-03T06:44+01:00",
+      "claims": [
+        "In seduta (ore 19:35 italiane) il Dow Jones saliva dello 0,82%, settimo rialzo consecutivo dal 23 novembre; Nasdaq 100 -0,19%",
+        "Gli investitori hanno ruotato dai produttori di chip verso un paniere piu' ampio di titoli",
+        "Nell'S&P 500 in rialzo utility (+1,66%) e sanita' (+1,56%), in calo l'informatica (-0,58%)"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta. Dati intraday delle 19:35, non di chiusura: nel video si usano solo la direzione della seduta e i settori, non i livelli.",
+      "label": {
+        "it": "Teleborsa, Wall Street del 2 dicembre",
+        "en": "Teleborsa, Wall Street, 2 Dec 2026"
+      }
+    },
+    {
+      "id": "ansa_tokyo",
+      "name": "ANSA — Borsa: Tokyo, apertura in rialzo (+0,31%)",
+      "tier": 2,
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/03/borsa-tokyo-apertura-in-rialzo-031_c0c2817a-cd12-47c2-89f6-86964e9988db.html",
+      "published": "2026-12-03T01:52+01:00",
+      "event_date": "2026-12-03",
+      "retrieved": "2026-12-03T06:42+01:00",
+      "claims": [
+        "Il Nikkei apre in rialzo dello 0,31% a 60.821,29 punti",
+        "Tokyo apre in leggero rialzo nonostante la chiusura contrastata di Wall Street",
+        "Yen a 160,70 sul dollaro e 174,20 sull'euro",
+        "Gli operatori attendono i dati sul lavoro statunitense"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta. Cross-check non citato: il riepilogo AP ripreso da una testata locale USA (fuori registro) indica Dow +0,6%, S&P 500 sotto -0,1%, Nasdaq -0,4% in chiusura, coerente con 'chiusura contrastata'.",
+      "label": {
+        "it": "ANSA, 3 dicembre 2026",
+        "en": "ANSA, 3 Dec 2026"
+      }
+    },
+    {
+      "id": "radiocor_dec3",
+      "name": "Radiocor — Economia e finanza: gli avvenimenti di GIOVEDI' 3 dicembre",
+      "tier": 2,
+      "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/economia-e-finanza-gli-avvenimenti-di-giovedi--3-dicembre-nRC_30112026_1937_662139505.html",
+      "published": "2026-11-30T19:37+01:00",
+      "event_date": "2026-12-03",
+      "retrieved": "2026-12-02T19:30+01:00",
+      "claims": [
+        "Ore 10:00: Eurozona, PMI servizi e composito finali di novembre (Italia alle 9:45)",
+        "Ore 11:00: Eurozona, prezzi alla produzione di ottobre",
+        "Ore 14:30: Stati Uniti, richieste settimanali di sussidi di disoccupazione",
+        "Ore 16:00: Stati Uniti, ISM dei servizi (non manifatturiero) di novembre; ordini all'industria di ottobre"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta ieri sera alle 19:30 (record del Daily Recap del 2 dicembre). Stamattina la riapertura non e' stata possibile: il permesso di apertura e' scaduto senza risposta.",
+      "label": {
+        "it": "Radiocor, agenda del 3 dicembre",
+        "en": "Radiocor agenda for 3 Dec"
+      }
+    },
+    {
+      "id": "ansa_manovra",
+      "name": "ANSA — Manovra al voto dal 3 dicembre, i prossimi appuntamenti",
+      "tier": 2,
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/manovra-al-voto-dal-3-dicembre-i-prossimi-appuntamenti_b666279c-ec11-4b67-a690-245ca6891401.html",
+      "published": "2026-11-28T17:05+01:00",
+      "event_date": "2026-12-03",
+      "retrieved": "2026-12-03T06:52+01:00",
+      "claims": [
+        "Giovedi' 3 dicembre inizia la votazione degli emendamenti alla manovra in commissione Bilancio della Camera",
+        "18 dicembre: approdo previsto in Aula alla Camera",
+        "Obiettivo: approvazione definitiva entro il 31 dicembre, per evitare l'esercizio provvisorio"
+      ],
+      "status": "verificata",
+      "access": "Pagina aperta e letta (pubblicata alle 17:05, aggiornata alle 17:15). Calendario annunciato il 28 novembre: non verificato se sia cambiato dopo.",
+      "label": {
+        "it": "ANSA, 28 novembre 2026",
+        "en": "ANSA, 28 Nov 2026"
+      }
+    },
+    {
+      "id": "fed_dec26",
+      "name": "Federal Reserve — Calendario eventi, dicembre 2026",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "published": "2026-12",
+      "event_date": "2026-12-08/09",
+      "retrieved": "2026-12-02T06:48+01:00",
+      "claims": [
+        "Riunione del FOMC l'8 e 9 dicembre 2026; decisione il 9 dicembre alle 14:00 di Washington (20:00 in Italia)"
+      ],
+      "status": "verificata",
+      "access": "Pagina ufficiale aperta e letta nel record del Daily Brief del 2 dicembre; non riaperta oggi.",
+      "label": {
+        "it": "Fed, calendario di dicembre",
+        "en": "Federal Reserve, December calendar"
+      }
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "passed": true,
+  "brand": "power-and-capital",
+  "edition": "it",
+  "show": "THE DAILY BRIEF",
+  "risk": "low",
+  "duration": 82.77,
+  "loudness": -14.25,
+  "true_peak": -2.17,
+  "cover_offset_ms": 1200,
+  "checks": [
+    {
+      "name": "size 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "30 fps",
+      "ok": true,
+      "detail": "30.00"
+    },
+    {
+      "name": "duration 45-90 s",
+      "ok": true,
+      "detail": "82.8s"
+    },
+    {
+      "name": "audio track",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "loudness -16..-12 LUFS",
+      "ok": true,
+      "detail": "-14.2 LUFS"
+    },
+    {
+      "name": "true peak < -1 dB",
+      "ok": true,
+      "detail": "-2.2 dBTP"
+    },
+    {
+      "name": "every line voiced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "text inside safe zones, no overlap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources in registry, complete records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "at least one Tier 1 source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every Fatti scene cites a verified source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sources listed on the end card and in the caption",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "single language (it)",
+      "ok": true,
+      "detail": "it=82 en=11"
+    },
+    {
+      "name": "scenarios worded as uncertain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "opens with a kinetic hook scene that cites a source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first sentence ends within ~3 s",
+      "ok": true,
+      "detail": "2.73 s"
+    },
+    {
+      "name": "no greeting, channel intro or generic opener",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hook technique declared",
+      "ok": true,
+      "detail": "rivelazione inaspettata"
+    },
+    {
+      "name": "opening technique differs from the previous video",
+      "ok": true,
+      "detail": "previous: numero sorprendente"
+    },
+    {
+      "name": "closing: memorable line, question or call to comment",
+      "ok": true,
+      "detail": "domanda"
+    },
+    {
+      "name": "hook review passed (7 questions)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no Money Behind characters, places or sets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "voice not used by Money Behind",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "editorial_score": {
+    "accuracy": 23,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 4,
+    "audio": 4,
+    "destination": 5,
+    "total": 91,
+    "note": "Agenda Radiocor letta ieri sera alle 19:30 e non riaperta stamattina; Wall Street da Teleborsa (intraday, usata solo per direzione e settori) e ANSA (chiusura contrastata); dato BCE dei mutui di ottobre via Teleborsa, comunicato BCE di ottobre non aperto, livello di settembre confermato dal comunicato ufficiale."
+  },
+  "lines": [
+    {
+      "scene": 0,
+      "layer": null,
+      "text": "Il primo a pagare in euro digitale non sarai tu.",
+      "spoken": "Il primo a pagare in euro digitale non sarai tu.",
+      "sec": 2.63
+    },
+    {
+      "scene": 0,
+      "layer": null,
+      "text": "Saranno i dipendenti delle banche centrali, nel 2027.",
+      "spoken": "Saranno i dipendenti delle banche centrali, nel duemilaventisette.",
+      "sec": 3.44
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "Ieri la BCE ha pubblicato il rapporto sui progressi dell'euro digitale.",
+      "spoken": "Ieri la Bi Ci E ha pubblicato il rapporto sui progressi dell'euro digitale.",
+      "sec": 3.86
+    },
+    {
+      "scene": 1,
+      "layer": "fatti",
+      "text": "La prova parte nella seconda metà del 2027, e dura dodici mesi.",
+      "spoken": "La prova parte nella seconda metà del duemilaventisette, e dura dodici mesi.",
+      "sec": 4.4
+    },
+    {
+      "scene": 2,
+      "layer": "fatti",
+      "text": "A pagare saranno i dipendenti della BCE e di 19 banche centrali nazionali,",
+      "spoken": "A pagare saranno i dipendenti della Bi Ci E e di diciannove banche centrali nazionali,",
+      "sec": 4.53
+    },
+    {
+      "scene": 2,
+      "layer": "fatti",
+      "text": "in negozi selezionati, con una versione di prova senza corso legale.",
+      "spoken": "in negozi selezionati, con una versione di prova senza corso legale.",
+      "sec": 3.98
+    },
+    {
+      "scene": 3,
+      "layer": "analisi",
+      "text": "Per chi paga oggi, non cambia nulla.",
+      "spoken": "Per chi paga oggi, non cambia nulla.",
+      "sec": 1.88
+    },
+    {
+      "scene": 3,
+      "layer": "analisi",
+      "text": "La BCE deciderà sull'emissione solo dopo la legge europea, e il negoziato è ancora aperto.",
+      "spoken": "La Bi Ci E deciderà sull'emissione solo dopo la legge europea, e il negoziato è ancora aperto.",
+      "sec": 5.2
+    },
+    {
+      "scene": 4,
+      "layer": "scenari",
+      "text": "Se la legge arriva in tempo, la BCE punta a essere pronta nel 2029.",
+      "spoken": "Se la legge arriva in tempo, la Bi Ci E punta a essere pronta nel duemilaventinove.",
+      "sec": 4.13
+    },
+    {
+      "scene": 4,
+      "layer": "scenari",
+      "text": "Se il negoziato si allunga, la data potrebbe slittare.",
+      "spoken": "Se il negoziato si allunga, la data potrebbe slittare.",
+      "sec": 2.99
+    },
+    {
+      "scene": 5,
+      "layer": "fatti",
+      "text": "Intanto i mutui costano di più.",
+      "spoken": "Intanto i mutui costano di più.",
+      "sec": 1.62
+    },
+    {
+      "scene": 5,
+      "layer": "fatti",
+      "text": "A ottobre il tasso sui nuovi mutui dell'area euro è salito al 3,71%.",
+      "spoken": "A ottobre il tasso sui nuovi mutui dell'area euro è salito al tre virgola settantuno per cento.",
+      "sec": 4.76
+    },
+    {
+      "scene": 5,
+      "layer": "fatti",
+      "text": "E il 17 dicembre la BCE decide di nuovo sui tassi.",
+      "spoken": "E il diciassette dicembre la Bi Ci E decide di nuovo sui tassi.",
+      "sec": 3.55
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "Sui mercati, Wall Street ha chiuso contrastata:",
+      "spoken": "Sui mercati, Wall Street ha chiuso contrastata:",
+      "sec": 2.7
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "vendite sui semiconduttori, acquisti su sanità e servizi pubblici.",
+      "spoken": "vendite sui semiconduttori, acquisti su sanità e servizi pubblici.",
+      "sec": 3.69
+    },
+    {
+      "scene": 6,
+      "layer": "fatti",
+      "text": "Stanotte Tokyo ha aperto in rialzo.",
+      "spoken": "Stanotte Tokyo ha aperto in rialzo.",
+      "sec": 1.88
+    },
+    {
+      "scene": 7,
+      "layer": "fatti",
+      "text": "Oggi, in commissione Bilancio alla Camera, partono i voti sugli emendamenti alla manovra.",
+      "spoken": "Oggi, in commissione Bilancio alla Camera, partono i voti sugli emendamenti alla manovra.",
+      "sec": 4.35
+    },
+    {
+      "scene": 7,
+      "layer": "fatti",
+      "text": "Alle 16 l'indice ISM sui servizi americani: un altro indizio per la Fed, che decide il 9 dicembre.",
+      "spoken": "Alle sedici l'indice I esse emme sui servizi americani: un altro indizio per la Fed, che decide il nove dicembre.",
+      "sec": 6.26
+    },
+    {
+      "scene": 8,
+      "layer": null,
+      "text": "Pagheresti con l'euro digitale, o resti con carta e contanti? Scrivilo nei commenti.",
+      "spoken": "Pagheresti con l'euro digitale, o resti con carta e contanti? Scrivilo nei commenti.",
+      "sec": 4.34
+    },
+    {
+      "scene": 8,
+      "layer": null,
+      "text": "Stasera alle 20:30, il Daily Recap.",
+      "spoken": "Stasera alle venti e trenta, il Daily Recap.",
+      "sec": 2.53
+    }
+  ]
+}

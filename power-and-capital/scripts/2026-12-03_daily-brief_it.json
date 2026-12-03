@@ -1,0 +1,305 @@
+{
+  "edition": "it",
+  "show": "THE DAILY BRIEF",
+  "brand": "power-and-capital",
+  "dateline": "giovedì 3 dicembre",
+  "date": "2026-12-03",
+  "risk": "low",
+  "week": 1,
+  "research": "power-and-capital/research/2026-12-03_daily-brief.json",
+  "voice": "if_sara",
+  "mood": "pc_news",
+  "duration_range": [
+    45,
+    90
+  ],
+  "headline": "Euro digitale: il primo a usarlo non sarai tu",
+  "hook_technique": "rivelazione inaspettata",
+  "hooks": [
+    "Il primo a pagare in *euro* *digitale* non sarai tu.",
+    "Chi userà per primo l'euro digitale? Non i cittadini.",
+    "Euro digitale nel 2027, ma solo per pochi."
+  ],
+  "hook": 0,
+  "closing": "domanda",
+  "scenes": [
+    {
+      "graphic": {
+        "type": "hook",
+        "src": [
+          "ecb_de_progress",
+          "tlb_de"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Il primo a pagare in *euro* *digitale* non sarai tu."
+        },
+        {
+          "text": "Saranno i dipendenti delle *banche* *centrali*, nel 2027."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "source",
+        "kind": "Rapporto",
+        "issuer": "Banca centrale europea",
+        "date": "2 dicembre 2026",
+        "domain": "ecb.europa.eu",
+        "doc_title": "Euro digitale: i progressi",
+        "points": [
+          "Progetto pilota dalla seconda metà del 2027",
+          "Durata: 12 mesi",
+          "36 operatori dei pagamenti"
+        ],
+        "src": [
+          "ecb_de_progress",
+          "ecb_de_pilot"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Ieri la BCE ha pubblicato il rapporto sui progressi dell'euro digitale."
+        },
+        {
+          "text": "La prova parte nella seconda metà del 2027, e dura dodici mesi."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "fatti",
+      "graphic": {
+        "type": "points",
+        "title": "Chi lo prova",
+        "src": [
+          "tlb_de",
+          "ecb_de_pilot"
+        ],
+        "items": [
+          "Personale della BCE e di 19 banche centrali",
+          "36 operatori dei pagamenti",
+          "Negozi fisici e online selezionati",
+          "Versione di prova, senza corso legale"
+        ]
+      },
+      "lines": [
+        {
+          "text": "A pagare saranno i dipendenti della BCE e di 19 banche centrali nazionali,"
+        },
+        {
+          "text": "in negozi selezionati, con una versione di prova senza corso legale."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "analisi",
+      "graphic": {
+        "type": "points",
+        "title": "Cosa cambia per te",
+        "src": [
+          "ecb_de_progress",
+          "tlb_de"
+        ],
+        "items": [
+          "Per ora nulla",
+          "Prima serve la legge europea",
+          "Consiglio e Parlamento UE trattano ancora"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Per chi paga oggi, non cambia nulla."
+        },
+        {
+          "text": "La BCE deciderà sull'emissione solo dopo la legge europea, e il negoziato è ancora aperto."
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "layer": "scenari",
+      "graphic": {
+        "type": "paths",
+        "title": "Quando potrebbe arrivare",
+        "src": [
+          "ecb_de_pilot",
+          "tlb_de"
+        ],
+        "a": {
+          "if": "Se la legge europea arriva in tempo",
+          "then": "la BCE punta a essere pronta nel 2029"
+        },
+        "b": {
+          "if": "Se il negoziato si allunga",
+          "then": "la prima emissione potrebbe slittare"
+        }
+      },
+      "lines": [
+        {
+          "text": "Se la legge arriva in tempo, la BCE punta a essere pronta nel 2029."
+        },
+        {
+          "text": "Se il negoziato si allunga, la data potrebbe slittare."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "layer": "fatti",
+      "graphic": {
+        "type": "stat",
+        "value": 3.71,
+        "from": 3.62,
+        "decimals": 2,
+        "suffix": "%",
+        "label": "Tasso sui nuovi mutui per la casa, area euro, ottobre. A settembre: 3,62%",
+        "src": [
+          "tlb_mutui",
+          "ecb_mir2611",
+          "ecb_cal"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Intanto i mutui costano di più."
+        },
+        {
+          "text": "A ottobre il tasso sui nuovi mutui dell'area euro è salito al 3,71%."
+        },
+        {
+          "text": "E il 17 dicembre la BCE decide di nuovo sui tassi."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "layer": "fatti",
+      "graphic": {
+        "type": "points",
+        "title": "Nella notte",
+        "src": [
+          "ansa_tokyo",
+          "tlb_ws"
+        ],
+        "items": [
+          "Wall Street chiude contrastata",
+          "Vendite sui chip, acquisti su sanità e servizi pubblici",
+          "Tokyo apre in rialzo: +0,31%"
+        ]
+      },
+      "lines": [
+        {
+          "text": "Sui mercati, Wall Street ha chiuso contrastata:"
+        },
+        {
+          "text": "vendite sui semiconduttori, acquisti su sanità e servizi pubblici."
+        },
+        {
+          "text": "Stanotte Tokyo ha aperto in rialzo."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "layer": "fatti",
+      "graphic": {
+        "type": "agenda",
+        "title": "Oggi in agenda",
+        "src": [
+          "radiocor_dec3",
+          "ansa_manovra",
+          "fed_dec26"
+        ],
+        "items": [
+          {
+            "time": "09:45",
+            "what": "Italia: PMI dei servizi",
+            "note": "Novembre; area euro alle 10"
+          },
+          {
+            "time": "14:30",
+            "what": "USA: sussidi di disoccupazione",
+            "note": "Richieste settimanali"
+          },
+          {
+            "time": "16:00",
+            "what": "USA: indice ISM dei servizi",
+            "note": "Novembre"
+          },
+          {
+            "time": "Oggi",
+            "what": "Camera: voti sulla manovra",
+            "note": "Emendamenti in commissione Bilancio"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Oggi, in commissione Bilancio alla Camera, partono i voti sugli emendamenti alla manovra."
+        },
+        {
+          "text": "Alle 16 l'indice ISM sui servizi americani: un altro indizio per la Fed, che decide il 9 dicembre."
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "lines": [
+        {
+          "text": "Pagheresti con l'euro digitale, o resti con carta e contanti? Scrivilo nei commenti."
+        },
+        {
+          "text": "Stasera alle 20:30, il Daily Recap."
+        }
+      ]
+    }
+  ],
+  "end": {
+    "sources": [
+      "ecb_de_progress",
+      "ecb_de_pilot",
+      "tlb_de",
+      "tlb_mutui",
+      "ansa_tokyo",
+      "tlb_ws",
+      "radiocor_dec3",
+      "ansa_manovra"
+    ],
+    "cta": "Segui per capire cosa c'è dietro le notizie"
+  },
+  "caption": "Il primo a pagare in euro digitale non sarai tu: la BCE ha detto chi lo proverà nel 2027. Poi i mutui più cari, Wall Street e cosa seguire oggi, dalla manovra alla Fed.\n\nFonti: BCE, rapporto del 2 dicembre 2026; BCE, pagina del progetto pilota; Teleborsa, 2 dicembre 2026; Teleborsa su dati BCE, 2 dicembre 2026; BCE, comunicato del 2 novembre 2026; BCE, calendario delle riunioni; ANSA, 3 dicembre 2026; Teleborsa, Wall Street del 2 dicembre; Radiocor, agenda del 3 dicembre; ANSA, 28 novembre 2026; Fed, calendario di dicembre.\nNon è consulenza finanziaria.",
+  "hashtags": [
+    "#eurodigitale",
+    "#BCE",
+    "#mutui",
+    "#economia",
+    "#manovra"
+  ],
+  "hook_review": {
+    "cattura": true,
+    "motivo_3s": true,
+    "specifico": true,
+    "curiosita": true,
+    "nulla_di_superfluo": true,
+    "fonti_verificate": true,
+    "finale": true
+  },
+  "qc_score": {
+    "accuracy": 23,
+    "sources": 14,
+    "clarity": 14,
+    "hook": 9,
+    "pacing": 9,
+    "visual": 9,
+    "language": 4,
+    "audio": 4,
+    "destination": 5,
+    "total": 91,
+    "note": "Agenda Radiocor letta ieri sera alle 19:30 e non riaperta stamattina; Wall Street da Teleborsa (intraday, usata solo per direzione e settori) e ANSA (chiusura contrastata); dato BCE dei mutui di ottobre via Teleborsa, comunicato BCE di ottobre non aperto, livello di settembre confermato dal comunicato ufficiale."
+  }
+}
